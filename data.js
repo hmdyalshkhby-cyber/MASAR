@@ -140,21 +140,21 @@ const platformData = {
                 },
                 {
                     "id": 4,
-                    "title": "المحاضرة 4: الأرقام والتواريخ",
+                    "title": "المحاضرة 4",
                     "vocabulary": [],
                     "quiz": [
                     ]
                 },
                 {
                     "id": 5,
-                    "title": "المحاضرة 5: الأسئلة الأساسية",
+                    "title": "المحاضرة 5:  ",
                     "vocabulary": [],
                     "quiz": [
                     ]
                 },
                 {
                     "id": 6,
-                    "title": "المحاضرة 6: صيغ الإثبات والنفي",
+                    "title": "المحاضرة 6",
                     "vocabulary": [],
                     "quiz": [
                     {"question": "Duration of Visit Pyramids and Sphinx ","options": ["3 hours", " From 1 to 3 hours", " From 2 to 5 hours",  "From 3 to 5 hours"],"correct": 3},
@@ -193,17 +193,11 @@ const platformData = {
                 },
                 {
                     "id": 7,
-                    "title": "المحاضرة 7: أدوات التعريف والتنكير",
+                    "title": "المحاضرة 7",
                     "vocabulary": [],
                     "quiz": [
                     ]
                 },
-                {
-                    "id": 8,
-                    "vocabulary": [],
-                    "quiz": [
-                    ]
-                }
             ]
         },
         {
@@ -214,7 +208,7 @@ const platformData = {
             "lectures": [
                 {
                     "id": 1,
-                    "title": "المحاضرة 1: التحية والتعارف",
+                    "title": "المحاضرة 1  ",
                     "content": "في هذه المحاضرة سنتناول موضوع \"التحية والتعارف\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
                     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture1/view",
                     "vocabulary": [
