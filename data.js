@@ -31,10 +31,10 @@ const platformData = {
                     {"question": "these types of travel agencies are a successful extension of small-scale travel agencies with an employee range of 50-150","options": ["Small Scale agencies", "Large-scale travel agencies", "Domestic agencies",  "Medium Scale Travel Agency"],"correct": 3},
                     {"question": "..... sells tour packages and other travel-related OFFLINE services or products in a traditional business setting,","options": ["Small Scale agencies", "Large-scale travel agencies", "Offline travel agency",  "Retail agencies"],"correct": 2},
                     {"question": "....... sell tourism products and services to the end-users through the internet","options": ["Online travel agencies", "Wholesale travel agencies", "Domestic travel agencies",  "Retail travel agencies"],"correct": 0},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
                     
 
                     ],
