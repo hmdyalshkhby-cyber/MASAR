@@ -208,786 +208,103 @@ const platformData = {
             "lectures": [
                 {
                     "id": 1,
-                    "title": "المحاضرة 1  ",
-                    "content": "في هذه المحاضرة سنتناول موضوع \"التحية والتعارف\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                    "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture1/view",
-                    "vocabulary": [
-                        {
-                            "word": "Opportunity",
-                            "translation": "فرصة",
-                            "example": "This job is a great opportunity for growth."
-                        },
-                        {
-                            "word": "Responsible",
-                            "translation": "مسؤول",
-                            "example": "He is responsible for the whole project."
-                        },
-                        {
-                            "word": "Communicate",
-                            "translation": "يتواصل",
-                            "example": "It's important to communicate clearly."
-                        }
-                    ],
-                    "importantPoints": [
-                        "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-                        "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-                    ],
-                    "flashcards": [
-                        {
-                            "term": "Opportunity",
-                            "definition": "مصطلح متعلق بموضوع التحية والتعارف يُستخدم في السياقات التعليمية والعملية.",
-                            "translation": "فرصة",
-                            "example": "This job is a great opportunity for growth."
-                        },
-                        {
-                            "term": "Responsible",
-                            "definition": "مفهوم أساسي ضمن درس التحية والتعارف يساعد على الفهم العميق للموضوع.",
-                            "translation": "مسؤول",
-                            "example": "He is responsible for the whole project."
-                        }
-                    ],
+                    "title": "المحاضرة 1",
+                    "vocabulary": [],
                     "quiz": [
-                     {"question": "Focuses on detailed planning for a specific tourism site","options": ["International Level", "National Level", "Regional Level", "Local / Site Level"],"correct": 3}, 
-                     {"question": "Formulated at the sovereign nation state level by ministries of tourism and national planning authorities.","options": ["International Level", "National Level", "Regional Level", "Local / Site Level"],"correct": 1},  
-                     {"question": "Defining the state's general tourism policy, legislation, budget allocation, macro-marketing strategies, and major infrastructure projects (airports, highways)","options": ["International Level", "National Level", "Regional Level", "Local / Site Level"],"correct": 1},  
-                     {"question": "Facilitating travel procedures and visas, global environmental protection, cross-border regional tourism","options": ["International Level", "National Level", "Regional Level", "Local / Site Level"],"correct": 0},  
-                     {"question": "Restore and document historical landmarks and museums and ensure their preservation.","options": ["Social Objectives", "Environmental Objectives", "Economic Objectives", "Cultural Objectives"],"correct": 3},  
-                     {"question": "Attract greater levels of domestic and foreign investment to the tourism sector","options": ["Social Objectives", "Environmental Objectives", "Economic Objectives", "Cultural Objectives"],"correct": 2},  
-                     {"question": "Rehabilitate and sustainably maintain archaeological and historical sites.","options": ["Social Objectives", "Environmental Objectives", "Economic Objectives", "Cultural Objectives"],"correct": 1},  
-                     {"question": "Emphasis on Sustainable Tourism Development","options": ["Stage four", "Stage three", "Stage two", "Stage one"],"correct": 0},  
-                     {"question": "Emergence of environmental assessment concepts and regional destination planning","options": ["Stage Three", "Stage Two", "Stage One", "Stage Four"],"correct": 0}, 
-                     {"question": "Shifted from physical/urban planning to comprehensive tourism planning that addresses environmental and social impacts","options": ["Stage Four", "Stage One", "Stage Two", "Stage Three"],"correct": 3}, 
-                     {"question": "Nations recognized the economic significance of tourism as a source of foreign exchange and job creation.","options": ["Stage Four", "Stage Two", "Stage Three", "Stage One"],"correct": 1}, 
-                     {"question": "Witnessed a travel boom driven by advancements in transportation (civil aviation and automobiles)","options": ["Stage One", "Stage Four", "Stage Three", "Stage two"],"correct": 3}, 
-                     {"question": "Planning was confined to organizing basic facilities and natural reserves (such as national parks in the United States)","options": ["Stage One", "Stage Two", "Stage Three", "Stage Four"],"correct": 0}, 
-                     
-                     {
-                        "question": "Which term describes a systematic scientific methodology concerned with the optimal utilization of available natural, human, and historical tourism resources within a designated period and geographic area?",
-                        "options": [
-                        "Urban Expansion",
-                        "Tourism Planning",
-                        "Economic Inflation",
-                        "Resource Depletion"
-                        ],
-                        "correct": 1
-                        },
-                        {
-                        "question": "According to the UN Tourism (UNWTO) definition, tourism planning aims to ensure resource preservation, improve local quality of life, and achieve which of the following?",
-                        "options": [
-                        "Restrict cultural exchanges between communities.",
-                        "Provide a superior visitor experience.",
-                        "Eliminate foreign investments completely.",
-                        "Focus solely on short-term financial gains."
-                        ],
-                        "correct": 1
-                        },
-                        {
-                        "question": "Which of the following is explicitly listed as a primary reason for the importance of tourism planning?",
-                        "options": [
-                        "Preventing Haphazard Growth",
-                        "Encouraging Uncontrolled Development",
-                        "Maximizing Regional Tax Rates",
-                        "Restricting Transportation Networks"
-                        ],
-                        "correct": 0
-                        },
-                        {
-                        "question": "In Stage One (Pre-World War II) of tourism planning, how was tourism activity primarily conducted?",
-                        "options": [
-                        "Through centralized state planning.",
-                        "Through international corporate monopolies.",
-                        "Through individual and spontaneous initiatives.",
-                        "Through automated digital platforms."
-                        ],
-                        "correct": 2
-                        },
-                        {
-                        "question": "What major development drove the travel boom seen during Stage Two (Mid-20th Century / Post-WWII Era)?",
-                        "options": [
-                        "Advancements in civil aviation and automobiles.",
-                        "The invention of virtual reality tourism.",
-                        "Global border closures and restrictions.",
-                        "The adoption of Big Data analytics."
-                        ],
-                        "correct": 0
-                        },
-                        {
-                        "question": "During which historical stage did tourism planning shift from purely 'physical/urban planning' to 'comprehensive tourism planning' addressing environmental and social impacts?",
-                        "options": [
-                        "Stage One (Pre-World War II)",
-                        "Stage Two (Mid-20th Century)",
-                        "Stage Three (1970s and 1980s)",
-                        "Stage Four (1990s to Present)"
-                        ],
-                        "correct": 2
-                        },
-                        {
-                        "question": "Which tools are highlighted as key features of Stage Four (1990s to Present) of tourism planning?",
-                        "options": [
-                        "Steam engines and mechanical telegraphs",
-                        "Manual drafting and paper mapping",
-                        "GIS, Artificial Intelligence, and Big Data",
-                        "Basic civil aviation records"
-                        ],
-                        "correct": 2
-                        },
-                        {
-                        "question": "Which of the following is categorized as an Economic Objective of tourism planning?",
-                        "options": [
-                        "Reducing rural-to-urban migration.",
-                        "Increasing the contribution of tourism to Gross Domestic Product (GDP).",
-                        "Protecting marine coral reefs.",
-                        "Preserving local folklore and heritage."
-                        ],
-                        "correct": 1
-                        },
-                        {
-                        "question": "What type of objective is 'reducing migration from rural and remote areas to major cities'?",
-                        "options": [
-                        "Economic Objective",
-                        "Social Objective",
-                        "Environmental Objective",
-                        "Cultural Objective"
-                        ],
-                        "correct": 1
-                        },
-                        {
-                        "question": "Determining the environmental carrying capacity of tourist destinations belongs to which planning dimension?",
-                        "options": [
-                        "Environmental Objectives",
-                        "Economic Objectives",
-                        "Cultural Objectives",
-                        "Financial Objectives"
-                        ],
-                        "correct": 0
-                        },
-                        {
-                        "question": "Supporting traditional industries and handicrafts to protect them from extinction is classified under which objective category?",
-                        "options": [
-                        "Environmental Objectives",
-                        "Economic Objectives",
-                        "Cultural Objectives",
-                        "Administrative Objectives"
-                        ],
-                        "correct": 2
-                        },
-                        {
-                        "question": "Which level of tourism planning focuses on facilitating travel procedures and visas, global environmental protection, and cross-border regional tourism?",
-                        "options": [
-                        "Local / Site Level",
-                        "Regional Level",
-                        "National Level",
-                        "International Level"
-                        ],
-                        "correct": 3
-                        },
-                        {
-                        "question": "Setting general state tourism policies, national legislation, budget allocations, and major infrastructure projects (such as airports and highways) occurs at which level?",
-                        "options": [
-                        "International Level",
-                        "National Level",
-                        "Regional Level",
-                        "Local / Site Level"
-                        ],
-                        "correct": 1
-                        },
-                        {
-                        "question": "Planning that targets a specific province with distinct characteristics (such as the Red Sea Region or South Sinai Region) to connect products and allocate land use represents which level?",
-                        "options": [
-                        "International Level",
-                        "National Level",
-                        "Regional Level",
-                        "Local / Site Level"
-                        ],
-                        "correct": 2
-                        },
-                        {
-                        "question": "Architectural design, internal circulation routes, spatial distribution of hotels, and setting direct operational standards are main tasks of which planning level?",
-                        "options": [
-                        "International Level",
-                        "National Level",
-                        "Regional Level",
-                        "Local / Site Level"
-                        ],
-                        "correct": 3
-                        }
                     ]
                 },
-                // {
-                //     "id": 2,
-                //     "title": "المحاضرة 2: التسوق",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"التسوق\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture2/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Improve",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "word": "Confidence",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         },
-                //         {
-                //             "word": "Schedule",
-                //             "translation": "جدول زمني",
-                //             "example": "Please check the schedule for the meeting."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "لا تخف من ارتكاب الأخطاء أثناء التدرب.",
-                //         "افهم القاعدة أولاً قبل حفظ الأمثلة."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Improve",
-                //             "definition": "مصطلح متعلق بموضوع التسوق يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "term": "Confidence",
-                //             "definition": "مفهوم أساسي ضمن درس التسوق يساعد على الفهم العميق للموضوع.",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'التسوق' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'التسوق'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'التسوق'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'التسوق'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 3,
-                //     "title": "المحاضرة 3: في المطعم",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"في المطعم\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture3/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Negotiate",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "word": "Essential",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         },
-                //         {
-                //             "word": "Deadline",
-                //             "translation": "الموعد النهائي",
-                //             "example": "The deadline for the report is Friday."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "افهم القاعدة أولاً قبل حفظ الأمثلة.",
-                //         "مارس المفردات الجديدة في جمل من إنشائك."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Negotiate",
-                //             "definition": "مصطلح متعلق بموضوع في المطعم يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "term": "Essential",
-                //             "definition": "مفهوم أساسي ضمن درس في المطعم يساعد على الفهم العميق للموضوع.",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'في المطعم' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'في المطعم'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'في المطعم'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'في المطعم'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 4,
-                //     "title": "المحاضرة 4: السؤال عن الاتجاهات",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"السؤال عن الاتجاهات\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture4/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Efficient",
-                //             "translation": "فعّال / كفؤ",
-                //             "example": "This method is more efficient."
-                //         },
-                //         {
-                //             "word": "Destination",
-                //             "translation": "الوجهة",
-                //             "example": "Paris is a popular travel destination."
-                //         },
-                //         {
-                //             "word": "Reservation",
-                //             "translation": "حجز",
-                //             "example": "I made a reservation for two people."
-                //         }
-                //     ],
-                //     "importantPoints": [],
-                //     "flashcards": [
-                //         {
-                //             "term": "Efficient",
-                //             "definition": "مصطلح متعلق بموضوع السؤال عن الاتجاهات يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "فعّال / كفؤ",
-                //             "example": "This method is more efficient."
-                //         },
-                //         {
-                //             "term": "Destination",
-                //             "definition": "مفهوم أساسي ضمن درس السؤال عن الاتجاهات يساعد على الفهم العميق للموضوع.",
-                //             "translation": "الوجهة",
-                //             "example": "Paris is a popular travel destination."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'السؤال عن الاتجاهات' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'السؤال عن الاتجاهات'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'السؤال عن الاتجاهات'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'السؤال عن الاتجاهات'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 5,
-                //     "title": "المحاضرة 5: الحديث عن الطقس",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"الحديث عن الطقس\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture5/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Currency",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "word": "Achieve",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         },
-                //         {
-                //             "word": "Environment",
-                //             "translation": "البيئة",
-                //             "example": "Protecting the environment is important."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "استمع للنطق الصحيح قبل التكرار.",
-                //         "راجع المحتوى بشكل دوري لتثبيت المعلومة."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Currency",
-                //             "definition": "مصطلح متعلق بموضوع الحديث عن الطقس يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "term": "Achieve",
-                //             "definition": "مفهوم أساسي ضمن درس الحديث عن الطقس يساعد على الفهم العميق للموضوع.",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'الحديث عن الطقس' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الحديث عن الطقس'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'الحديث عن الطقس'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الحديث عن الطقس'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 6,
-                //     "title": "المحاضرة 6: المواعيد والاتصالات الهاتفية",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"المواعيد والاتصالات الهاتفية\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture6/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Opportunity",
-                //             "translation": "فرصة",
-                //             "example": "This job is a great opportunity for growth."
-                //         },
-                //         {
-                //             "word": "Responsible",
-                //             "translation": "مسؤول",
-                //             "example": "He is responsible for the whole project."
-                //         },
-                //         {
-                //             "word": "Communicate",
-                //             "translation": "يتواصل",
-                //             "example": "It's important to communicate clearly."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-                //         "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Opportunity",
-                //             "definition": "مصطلح متعلق بموضوع المواعيد والاتصالات الهاتفية يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "فرصة",
-                //             "example": "This job is a great opportunity for growth."
-                //         },
-                //         {
-                //             "term": "Responsible",
-                //             "definition": "مفهوم أساسي ضمن درس المواعيد والاتصالات الهاتفية يساعد على الفهم العميق للموضوع.",
-                //             "translation": "مسؤول",
-                //             "example": "He is responsible for the whole project."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'المواعيد والاتصالات الهاتفية' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المواعيد والاتصالات الهاتفية'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'المواعيد والاتصالات الهاتفية'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'المواعيد والاتصالات الهاتفية'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 7,
-                //     "title": "المحاضرة 7: الصحة والزيارة للطبيب",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"الصحة والزيارة للطبيب\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture7/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Improve",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "word": "Confidence",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         },
-                //         {
-                //             "word": "Schedule",
-                //             "translation": "جدول زمني",
-                //             "example": "Please check the schedule for the meeting."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "لا تخف من ارتكاب الأخطاء أثناء التدرب.",
-                //         "افهم القاعدة أولاً قبل حفظ الأمثلة."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Improve",
-                //             "definition": "مصطلح متعلق بموضوع الصحة والزيارة للطبيب يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "term": "Confidence",
-                //             "definition": "مفهوم أساسي ضمن درس الصحة والزيارة للطبيب يساعد على الفهم العميق للموضوع.",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'الصحة والزيارة للطبيب' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الصحة والزيارة للطبيب'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'الصحة والزيارة للطبيب'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الصحة والزيارة للطبيب'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 8,
-                //     "title": "المحاضرة 8: مراجعة المحادثة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"مراجعة المحادثة\" ضمن قسم \"المحادثة اليومية\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section2_lecture8/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Negotiate",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "word": "Essential",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         },
-                //         {
-                //             "word": "Deadline",
-                //             "translation": "الموعد النهائي",
-                //             "example": "The deadline for the report is Friday."
-                //         }
-                //     ],
-                //     "importantPoints": [],
-                //     "flashcards": [
-                //         {
-                //             "term": "Negotiate",
-                //             "definition": "مصطلح متعلق بموضوع مراجعة المحادثة يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "term": "Essential",
-                //             "definition": "مفهوم أساسي ضمن درس مراجعة المحادثة يساعد على الفهم العميق للموضوع.",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'مراجعة المحادثة' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مراجعة المحادثة'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'مراجعة المحادثة'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مراجعة المحادثة'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // }
+                {
+                    "id": 2,
+                    "title": "المحاضرة 2",
+                    "vocabulary": [],
+                    "quiz": [
+                    ]
+                },
+                {
+                    "id": 3,
+                    "title": "المحاضرة 3",
+                    "vocabulary": [],
+                    "quiz": [
+                        
+                    ]
+                },
+                {
+                    "id": 4,
+                    "title": "المحاضرة 4",
+                    "vocabulary": [],
+                    "quiz": [
+                        
+                    ]
+                },
+                {
+                    "id": 5,
+                    "title": "المحاضرة 5",
+                    "vocabulary": [],
+                    "quiz": [
+                        
+                    ]
+                },
+                {
+                    "id": 6,
+                    "title": "المحاضرة 6",
+                    "vocabulary": [],
+                    "quiz": [
+                    {"question": "Hosting town halls, public hearings, and workshops that bring together planners, government officials, local leaders, elders, and youth to address community aspirations and concerns. What is this mechanism called?", "options": ["Economic Empowerment", "Community-Based Tourism (CBT)", "Participatory Planning", "Supporting Traditional Crafts and Artisanal Industries"], "correct": 2},
+                    {"question": "Tourism models where the local community retains ownership, leadership, and management, such as converting traditional heritage homes into tourist homestays or providing local guiding services. What is this mechanism called?", "options": ["Community-Based Tourism (CBT)", "Participatory Planning", "Economic Empowerment", "Environmental Management"], "correct": 0},
+                    {"question": "Delineating precise boundaries for protected areas and managing visitor flows through structured access networks. What is this strategy called?", "options": ["Zoning System", "Managing Visitor Behavior", "Establishing and Managing Nature Reserves", "Reinvesting Tourism Revenues in Conservation"], "correct": 2},
+                    {"question": "A core zone where all tourism activities and construction are strictly prohibited and reserved exclusively for scientific research and rare species conservation. What is this zone called?", "options": ["Buffer Zone", "Development / Service Zone", "Strict Protection Zone", "Tourism Zone"], "correct": 2},
+                    {"question": "A zone that permits low-intensity, non-consumptive tourism activities such as hiking, photography, and bird watching. What is this zone called?", "options": ["Strict Protection Zone", "Buffer Zone", "Development / Service Zone", "Core Zone"], "correct": 1},
+                    {"question": "A zone designated for visitor centers, eco-lodges, and amenities under strict architectural and environmental regulations. What is this zone called?", "options": ["Buffer Zone", "Strict Protection Zone", "Development / Service Zone", "Scientific Research Zone"], "correct": 2},
+                    {"question": "Enforcing mandatory codes of conduct for tourists, such as banning the collection of corals, prohibiting littering, and using low-intensity lighting. What is this strategy called?", "options": ["Managing Visitor Behavior", "Zoning System", "Establishing Nature Reserves", "Economic Empowerment"], "correct": 0},
+                    {"question": "Earmarking a portion of park entry fees and concession dues directly for habitat restoration, anti-poaching units, and endangered species research. What is this strategy called?", "options": ["Managing Visitor Behavior", "Reinvesting Tourism Revenues in Conservation", "Buffer Zone Management", "Participatory Planning"], "correct": 1},
+                    {"question": "Providing vocational training programs to qualify residents for managerial and skilled positions within the tourism sector, moving beyond marginal or entry-level employment. What is this mechanism called?", "options": ["Participatory Planning", "Supporting Traditional Crafts and Artisanal Industries", "Community-Based Tourism (CBT)", "Economic Empowerment"], "correct": 3},
+                    {"question": "Establishing dedicated markets and commercial channels for local artisans to preserve heritage arts and trades while guaranteeing direct financial returns. What is this mechanism called?", "options": ["Economic Empowerment", "Supporting Traditional Crafts and Artisanal Industries", "Participatory Planning", "Community-Based Tourism (CBT)"], "correct": 1},
+                    {"question": "Determines whether a tourism project requires a full or partial Environmental Impact Assessment based on its scale, nature, and geographic location. What is this step called?", "options": ["Scoping", "Screening", "Baseline Data Collection", "Impact Prediction & Evaluation"], "correct": 1},
+                    {"question": "Identifies the key environmental issues and impacts that must be prioritized during the study. What is this step called?", "options": ["Screening", "Monitoring & Auditing", "Scoping", "Mitigation & Environmental Management Plan"], "correct": 2},
+                    {"question": "Monitors and documents the pre-project state of the environment by measuring air and water quality, soil integrity, and existing biodiversity levels. What is this step called?", "options": ["Baseline Data Collection", "Impact Prediction & Evaluation", "Screening", "Scoping"], "correct": 0},
+                    {"question": "Estimates the magnitude, severity, and temporal duration of expected environmental impacts, distinguishing between temporary and permanent impacts. What is this step called?", "options": ["Scoping", "Baseline Data Collection", "Monitoring & Auditing", "Impact Prediction & Evaluation"], "correct": 3},
+                    {"question": "Designs engineering and operational measures to minimize environmental damage, such as installing wastewater treatment plants and utilizing solar energy. What is this step called?", "options": ["Screening", "Mitigation & Environmental Management Plan (EMP)", "Baseline Data Collection", "Impact Prediction & Evaluation"], "correct": 1},
+                    {"question": "Ensures local community support, mitigates resistance to tourism developments, and prevents feelings of exclusion or marginalization. What is this called?", "options": ["Project Sustainability", "Legitimacy and Acceptance", "Authenticity and Superior Visitor Experience", "Environmental Protection"], "correct": 1},
+                    {"question": "Enables residents to deliver authentic cultural experiences that reflect the true spirit and history of the destination. What is this called?", "options": ["Legitimacy and Acceptance", "Project Sustainability", "Authenticity and Superior Visitor Experience", "Community Resistance"], "correct": 2},
+                    {"question": "The local community serves as the primary custodian of natural and cultural heritage and actively protects its resources when residents directly experience the benefits of tourism. What is this called?", "options": ["Project Sustainability", "Legitimacy and Acceptance", "Visitor Satisfaction", "Economic Development"], "correct": 0},
+                    {"question": "What is the purpose of Screening in the EIA process?", "options": ["To identify key environmental issues.", "To determine whether a project requires a full or partial EIA based on its scale, nature, and location.", "To monitor environmental conditions during project operation.", "To design measures to reduce environmental damage."], "correct": 1},
+                    {"question": "What is the purpose of Scoping in the EIA process?", "options": ["To identify the key environmental issues and impacts that must be prioritized during the study.", "To measure the financial costs of the project.", "To monitor the project after completion.", "To collect data about the project's employees."], "correct": 0},
+                    {"question": "What does Baseline Data Collection involve in the EIA process?", "options": ["Predicting future tourism demand.", "Evaluating the project's financial performance.", "Monitoring and documenting the environmental conditions before the project begins.", "Designing marketing strategies for the project."], "correct": 2},
+                    {"question": "What is the purpose of Impact Prediction & Evaluation?", "options": ["To determine the project's location.", "To estimate the magnitude, severity, and duration of expected environmental impacts.", "To identify the project's investors.", "To monitor customer satisfaction."], "correct": 1},
+                    {"question": "What is the purpose of the Mitigation & Environmental Management Plan (EMP)?", "options": ["To increase the number of tourists.", "To identify the project's financial risks.", "To design engineering and operational measures to minimize environmental damage.", "To evaluate employee performance."], "correct": 2},
+                    {"question": "What is the purpose of Monitoring & Auditing in the EIA process?", "options": ["To continuously track the project during its operational phase and ensure compliance with approved environmental measures.", "To select the project's construction materials.", "To predict the number of future visitors.", "To collect baseline environmental data before construction."], "correct": 0},
+                    {"question": "What is the definition of Environmental Impact Assessment (EIA)?", "options": ["A procedure used to evaluate the financial costs of tourism projects.", "A systematic scientific procedure conducted before approving a tourism development project to identify, predict, and evaluate its potential environmental impacts.", "A method used to increase the number of tourists visiting a destination.", "A process used to manage hotel employees and improve customer service."], "correct": 1},
+                    {"question": "What are some examples of Environmental Impact Management for Tourism Projects?","options": ["coastal highway", "airport", "a resort",  "All of the above"],"correct": 3},
+                    {"question": "Steps for Conducting an EIA for Tourism Projects","options": ["Impact Prediction & Evaluation ", "Baseline Data Collection ", "Scoping and Screening",  "All of them"],"correct": 3},
+                    {"question": "Determines whether a tourism project requires a full or partial environmental impact assessment based on its scale, nature, and geographic location (e.g., building a resort within a nature reserve versus constructing a boutique hotel within an established urban center).","options": ["", "", "",  ""],"correct": 1},
+                    {"question": "What is the meaning of Legitimacy and Acceptance in community participation in tourism planning?", "options": ["Ensuring local community support, reducing resistance to tourism developments and preventing feelings of exclusion or marginalization.", "Providing tourists with luxury accommodation.", "Increasing the financial costs of tourism projects.", "Protecting only the economic resources of a destination."], "correct": 0},
+                    {"question": "How does community participation contribute to Authenticity and Superior Visitor Experience?", "options": ["By increasing the number of hotels in the destination.", "By allowing residents to deliver authentic cultural experiences that reflect the true spirit and history of the destination.", "By reducing interaction between tourists and local residents.", "By focusing only on international tourism services."], "correct": 1},
+                    {"question": "Why is local community involvement important for Project Sustainability?", "options": ["Because residents are responsible for increasing hotel prices.", "Because local communities control all tourism investments.", "Because residents act as custodians of natural and cultural heritage and protect resources when they directly benefit from tourism.", "Because it eliminates the need for tourism planning."], "correct": 2},{"question": "What is the meaning of Legitimacy and Acceptance in community participation in tourism planning?", "options": ["Ensuring local community support, reducing resistance to tourism developments and preventing feelings of exclusion or marginalization.", "Providing tourists with luxury accommodation.", "Increasing the financial costs of tourism projects.", "Protecting only the economic resources of a destination."], "correct": 0},
+                    {"question": "How does community participation contribute to Authenticity and Superior Visitor Experience?", "options": ["By increasing the number of hotels in the destination.", "By allowing residents to deliver authentic cultural experiences that reflect the true spirit and history of the destination.", "By reducing interaction between tourists and local residents.", "By focusing only on international tourism services."], "correct": 1},
+                    {"question": "Why is local community involvement important for Project Sustainability?", "options": ["Because residents are responsible for increasing hotel prices.", "Because local communities control all tourism investments.", "Because residents act as custodians of natural and cultural heritage and protect resources when they directly benefit from tourism.", "Because it eliminates the need for tourism planning."], "correct": 2},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    ]
+                },
+                {
+                    "id": 7,
+                    "title": "المحاضرة 7",
+                    "vocabulary": [],
+                    "quiz": [
+                        
+                    ]
+                }
             ]
         },
         {
@@ -5082,110 +4399,110 @@ const platformData = {
                     {"question": "Our schools' curricula urgently.....................................changing.", "options": ["needs", "need", "is needing", "were needed"], "correct": 1},
                     {"question": "If you meet anywhere someone whom you don't know, you may be shocked by his nice looking at you. What do you think of this one? Is s/he probably someone who…………?", "options": ["knows you, but you don't know him or her", "wants to rob you", "wants to kill you", "looks for help"], "correct": 0},
                     {"question": "When you turn on the shower in your room, the water may come out very………………..", "options": ["slowly.", "slow.", "slowness.", "quick."], "correct": 0},
-                    {"question": "Whenever anybody does you a favor, he always expects you to………", "options": ["give him some money.", "thank him.", "talk with him for a while.", "thank you."], "correct": 3},
+                    {"question": "Whenever anybody does you a favor, he always expects you to………", "options": ["give him some money.", "thank him.", "talk with him for a while.", "thank you."], "correct": 1},
                     {"question": "Once T. S. Eliot said that \"Every traveler should..............................................\"", "options": ["take care of himself or herself.", "have much money to give foreigners some tips.", "sleep well before leaving home.", "take a train, but never take an airplane, as it is safer."], "correct": 1},
                     {"question": "Many farmers use ………. fertilizers to improve their crops and make much money, but disregard their impact on man's health.", "options": ["useful", "expensive", "harmful", "most recent"], "correct": 2},
                     {"question": "It is the national duty of every citizen in a country to…………... to it.", "options": ["to have to work hard", "take from it and never give", "have to sing", "have a deep sense of belonging"], "correct": 3},
                     {"question": "Many of the poor Egyptians often harass tourists from different foreign countries to give them some money or even talking with them forcibly, which indeed sounds……………", "options": ["very polite", "a mark of their being friendly", "a good sign of civility", "very impolite"], "correct": 3},
                     {"question": "William Shakespeare was a great British…………….…", "options": ["carpenter", "musician", "dramatist", "philosopher"], "correct": 2},
                     {"question": "Some of us may feel guilty ………..…….they come to hurt someone unintentionally.", "options": ["where", "when", "whose", "how"], "correct": 1},
-                    // {"question": "By midnight my brother still ....................... home.", "options": ["didn't come", "hasn't come", "hadn't come", "wasn't coming"], "correct": 2},
-                    // {"question": "They .......... their dinner until their father had come.", "options": ["didn't take", "haven't taken", "hadn't taken", "weren't taking"], "correct": 0},
-                    // {"question": "The doctor didn't do anything as the patient .................... when he arrived.", "options": ["died", "has died", "was died", "had died"], "correct": 3},
-                    // {"question": "I was not hungry because I .................... a lot of fruit.", "options": ["eat", "have eaten", "have been eating", "had eaten"], "correct": 3},
-                    // {"question": "I didn't find the pen as I ........................ it.", "options": ["lose", "had lost", "was lost", "had been lost"], "correct": 1},
-                    // {"question": "He....... a reporter before he became a businessman.", "options": ["has been", "had been", "would be", "was being"], "correct": 1},
-                    // {"question": "She went into the petrol station because she ........... out of petrol.", "options": ["run", "has run", "was run", "had run"], "correct": 3},
-                    // {"question": "There were no lights on when I came in. Everybody .................. to bed.", "options": ["goes", "was gone", "had gone", "had been going"], "correct": 2},
-                    // {"question": "By two o'clock everybody ...........; then they had lunch.", "options": ["had arrived", "arrives", "was arriving", "arrive"], "correct": 0},
-                    // {"question": "The police arrived at the house soon after they ............ them.", "options": ["had phoned", "were phoning", "were phoned", "would have phoned"], "correct": 0},
-                    // {"question": "When I switched on the TV, I realized that the film ..................... started.", "options": ["has already", "had already", "was", "has already been"], "correct": 1},
-                    // {"question": "By midnight my brother still .................... .", "options": ["didn't come", "hasn't come", "hadn't come", "wasn't coming"], "correct": 2},
-                    // {"question": "They .......... their dinner until their father had come.", "options": ["didn't take", "haven't taken", "hadn't taken", "weren't taking"], "correct": 0},
-                    // {"question": "The doctor didn't do anything as the patient ................ when he arrived.", "options": ["died", "has died", "was died", "had died"], "correct": 3},
-                    // {"question": "I was not hungry because I .................... a lot of fruit.", "options": ["eat", "have eaten", "have been eating", "had eaten"], "correct": 3},
-                    // {"question": "I didn't find the pen as I ........................ it.", "options": ["lose", "had lost", "was lost", "had been lost"], "correct": 1},
-                    // {"question": "He....... a reporter before he became a businessman.", "options": ["has been", "had been", "would be", "was being"], "correct": 1},
-                    // {"question": "He ............ a Mercedes when he had the accident.", "options": ["was driven", "drove", "was driving", "drives"], "correct": 2},
-                    // {"question": "I understood what the teacher ........................ .", "options": ["is saying", "was saying", "might say", "was said"], "correct": 1},
-                    // {"question": "He ................... television when his father came.", "options": ["is watched", "is watching", "was watched", "was watching"], "correct": 3},
-                    // {"question": "He was reading the paper while the children in the garden.", "options": ["were playing", "were played", "are played", "are playing"], "correct": 0},
-                    // {"question": "Why ....................... all that time?", "options": ["was she cried", "was she crying", "would she cry", "she cried"], "correct": 1},
-                    // {"question": "The teacher ................ me some useful advice about how to write composition.", "options": ["made", "gave", "had", "put"], "correct": 1},
-                    // {"question": "He ................... an important discovery in zoology.", "options": ["made", "gave", "played", "set"], "correct": 0},
-                    // {"question": "The trick the magician ..................... was marvelous.", "options": ["made", "gave", "played", "set"], "correct": 2},
-                    // {"question": "They ................ a lot of discussions that could not end in a decision.", "options": ["made", "played", "advised", "had"], "correct": 3},
-                    // {"question": "He...... a technique for getting the best results quickly.", "options": ["played", "advised", "put", "gave"], "correct": 2},
-                    // {"question": "We usually ...................... the evening watching TV.", "options": ["advise", "put", "get", "spend"], "correct": 3},
-                    // {"question": "I took the book back to the library when I ................ it.", "options": ["would read", "have read", "had read", "was reading"], "correct": 2},
-                    // {"question": "When the students ............. the experiment, they wrote a report on it.", "options": ["doing", "had done", "were doing", "were done"], "correct": 1},
-                    // {"question": "He didn’t buy the car until he ............... enough money.", "options": ["has saved", "had saved", "was saving", "was saved"], "correct": 1},
-                    // {"question": "Her work looks neat because she ......... the computer.", "options": ["using", "had used", "was used", "had been used"], "correct": 1},
-                    // {"question": "Jan is a wonderful singer. Her mother tells me that she ...................... professionally since she was four.", "options": ["has been sung", "was singing", "is singing", "has been singing"], "correct": 3},
-                    // {"question": "Ellen’s grades have been really bad, but this semester, Jack’s were undoubtedly .......................... .", "options": ["more bad", "badder", "worse", "so worse"], "correct": 2},
-                    // {"question": "I can’t find my wallet. ....................... it at home.", "options": ["I must leave", "Might I have left", "Maybe I leave", "I might have left"], "correct": 3},
-                    // {"question": "All the students went to the magic show, which we all thought was really ........................, yesterday.", "options": ["amusingly", "amuse", "amusing", "amused"], "correct": 2},
-                    // {"question": "We were angry about the situation and insisted..............by the president.", "options": ["to see", "on being seen", "on seeing", "to be seen"], "correct": 1},
-                    // {"question": "“I’m always willing to help you. Just tell me what .................me to do.”", "options": ["want", "you do want", "do you want", "you want"], "correct": 3},
-                    // {"question": "It is strange that for the past few days we haven’t heard.................. news about that accident.", "options": ["many", "a lot", "much", "much of"], "correct": 2},
-                    // {"question": "Communication has always been important. Ancient ...........were simple.", "options": ["message systems", "messages systems", "message-systems", "messages-systems"], "correct": 0},
-                    // {"question": "The report concluded that ............... man, woman, and child in the US should wear a seat belt when driving or riding in a car.", "options": ["all", "each of", "no", "every"], "correct": 3},
-                    // {"question": "I need ............... to finish a bench, and I’ll go and look in a garage.", "options": ["one more wood", "much woods", "many woods", "a piece of wood"], "correct": 3},
-                    // {"question": "Fifty years ago, we needed .............. than we do today.", "options": ["less mathematic", "less mathematics", "fewer mathematics", "fewer mathematic"], "correct": 1},
-                    // {"question": "All the food in the refrigerator ............. eaten, and it is empty now.", "options": ["is been", "has been", "have been", "had been"], "correct": 1},
-                    // {"question": "Economics .... nearly as interesting to me as literature.", "options": ["doesn't", "haven’t", "isn’t", "aren’t"], "correct": 2},
-                    // {"question": "There is some disagreement between my parents and...................about which job I should take.", "options": ["I", "we", "me", "us"], "correct": 2},
-                    // {"question": "A basket of apples, oranges, and bananas...............sent to my husband by his grandparents last Christmas.", "options": ["has been", "have been", "was", "were"], "correct": 2},
-                    // {"question": "That the committee members could not agree with each other about solving that problem .............. caused a serious problem.", "options": ["their", "was", "has", "have"], "correct": 1},
-                    // {"question": "Every state in the United States makes...............own laws about education, marriage, divorce, and so on.", "options": ["their", "his/her", "its", "his"], "correct": 2},
-                    // {"question": "My husband and I went to Montreal last May and greedily.............many lobsters because they were very cheap.", "options": ["eat", "ate", "have eaten", "had eaten"], "correct": 1},
-                    // {"question": "Mary and Tom lived in San Francisco, but they ………....... to Detroit.", "options": ["will just move", "are just moved", "have just moved", "had just moved"], "correct": 2},
-                    // {"question": "I was very sick, but I’ve been feeling better since I .................. the doctor.", "options": ["have visited", "visit", "had visited", "visited"], "correct": 3},
-                    // {"question": "I .................. for Quick Business Company for ten years in May.", "options": ["will have worked", "was working", "will work", "has worked"], "correct": 0},
-                    // {"question": ".............. a lot before you took the exam which many people failed?", "options": ["Have you studied", "Will you have studied", "Had you studied", "Do you study"], "correct": 2},
-                    // {"question": "I ................. eagerly to go to Yellowstone, but my wife got sick three days before the departure.", "options": ["have been planning", "have planned", "had been planning", "was planned"], "correct": 2},
-                    // {"question": "Those two pictures hanging on the gallery wall ............. in France, and they are very well known.", "options": ["were painted", "were paint", "painted", "were painting"], "correct": 0},
-                    // {"question": "Since I did not feel good, I wanted very much ............ the doctor, but it was not possible.", "options": ["to see", "to be seen", "seeing", "being seen"], "correct": 0},
-                    // {"question": "The former newspaper boy ................. to a new neighborhood to work.", "options": ["has sent", "was send", "was sent", "sent"], "correct": 2},
-                    // {"question": "Nancy’s dress is really beautiful. I hear that it .............. especially for her by a French designer.", "options": ["made", "has made", "is made", "was made"], "correct": 3},
-                    // {"question": "This soup is very hot, but I always think the ................. better.", "options": ["hotter the", "hottest", "hotter", "hot the"], "correct": 2},
-                    // {"question": "Do you know that ice cream has about .............. calories as three glasses of milk?", "options": ["so many", "so much", "as many", "as much"], "correct": 2},
-                    // {"question": "I’m planning to go fishing this weekend, but I have so much work to do that I .................... stay home.", "options": ["may have", "will", "should", "can"], "correct": 3},
-                    // {"question": "“Do you like to play ping-pong?” “I ................ , but now I prefer tennis, because it is better exercise.”", "options": ["used to do", "used to playing", "used playing", "used to"], "correct": 3},
-                    // {"question": "“Which do you prefer the blue dress or the red dress?” “The blue dress is ........................ .”", "options": ["definitely better", "better definitely", "definite better", "better definite"], "correct": 0},
-                    // {"question": "“Were you pleased with Mary’s typing?” “Yes, the job was ..................... .”", "options": ["surprising good", "surprisingly good", "surprising well", "surprisingly well"], "correct": 1},
-                    // {"question": "………are sweet biscuits having a fairly soft, chewy texture and typically containing pieces of chocolate or fruit.", "options": ["Cakes", "Lemonades", "Ice creams", "Cookies"], "correct": 3},
-                    // {"question": "…………… is a set of construction for preparing a particular dish, including a list of ingredients required.", "options": ["Dish", "Menu", "Recipe", "Plate"], "correct": 2},
-                    // {"question": "………….... is a list of dishes (or food) available in a restaurant.", "options": ["Menu", "Lobby", "Bar", "Recipe"], "correct": 0},
-                    // {"question": "Menus should contain ……………. to make items served in a restaurant look delicious and convince the guests to order more food.", "options": ["clever cooks", "a special language or languages", "various colors", "perfume"], "correct": 1},
-                    // {"question": "The person who is employed in a hotel, pub, nightclub or resort to mix and serve liquors (soft drinks) behind a bar is known as?", "options": ["barber", "bar attendant", "barbarian", "bar service"], "correct": 1},
-                    // {"question": "“………………” is a person who provides tourists on organized sightseeing and individual clients with information about certain cultural and historical heritages.", "options": ["The receptionist", "The hotel manager", "The Antiquities director", "The tour guide"], "correct": 3},
-                    // {"question": "……… is one who understands the details, techniques, or principles of an art and is competent to act as a critical judge.", "options": ["Connoisseur", "Commission", "Mission", "Missioner"], "correct": 0},
-                    // {"question": "“…………...” means doing the same things for a long time, such as getting up at 7 in the morning, making a cup of tea, ironing clothes and dressing the same items.", "options": ["Habits", "Daily routine", "Customs", "Traditions"], "correct": 1},
-                    // {"question": "“…………...” is a place that is founded for holidays, recreation or a particular purpose.", "options": ["A resort", "A town", "A village", "A city"], "correct": 0},
-                    // {"question": "Mountain climbing is a hobby or job where people climb mountains. It may involve hiking, rock climbing, as well as crossing glaciers. Mountain climbers are sage to use the strength of their arms and legs to climb up mountains. Someone who does mountain climbing is called a “………….”", "options": ["mountain boy", "mountaineer", "mounter", "scribbler"], "correct": 1},
-                    // {"question": "She went into the petrol station because she ........... out of petrol.", "options": ["run", "has run", "was run", "had run"], "correct": 3},
-                    // {"question": "There were no lights on when I came in. Everybody .................. to bed.", "options": ["goes", "was gone", "had gone", "had been going"], "correct": 2},
-                    // {"question": "By two o’clock everybody ...........; then they had lunch.", "options": ["had arrived", "arrives", "was arriving", "arrive"], "correct": 0},
-                    // {"question": "The police arrived at the house soon after they ............ them.", "options": ["had phoned", "were phoning", "were phoned", "would have phoned"], "correct": 0},
-                    // {"question": "When I switched on the TV, I realized that the film ..................... started.", "options": ["has already", "had already", "was", "has already been"], "correct": 1},
-                    // {"question": "“What a nice fireplace you have.” “I like my house really ........................ during the winter.”", "options": ["warmly and comfortably", "warmly and comfortable", "warm and comfortably", "warm and comfortable"], "correct": 3},
-                    // {"question": "Many advertisements claim that new contact lenses made of soft plastic are ..................., and easy to use.", "options": ["safe, comfortable", "safely, comfortably", "safety, comfortably", "unsafe, comfortably"], "correct": 0},
-                    // {"question": "That ……......... film entitled “Workers” deals with workers in China.", "options": ["document", "documentary", "documented", "documenting"], "correct": 1},
-                    // {"question": "I can’t eat out tonight, because I have ….............. to do.", "options": ["too many homework", "much too much homework", "too much homework", "much too many homework"], "correct": 2},
-                    // {"question": "I imagine that there is .............. of money left to share.", "options": ["a small number", "a little number", "a small amount", "a few amount"], "correct": 2},
-                    // {"question": "Did you say that you .......... there only three days ago?", "options": ["went", "had being", "have been", "had went"], "correct": 0},
-                    // {"question": "“Are we about to have dinner, Mom?” “Yes, it .......... in the dinner room.”", "options": ["serves", "is serving", "is being served", "was served"], "correct": 2},
-                    // {"question": "............... that medical insurance is extremely high.", "options": ["It feels", "we are felt", "We feel that it is", "It is felt"], "correct": 3},
-                    // {"question": "“How tall is Jack?” “He’s about ................... as I am.”", "options": ["as same height", "as higher", "the same height", "so tall"], "correct": 3},
-                    // {"question": "“I couldn’t go to class yesterday, because my car broke down” “You ........ .......... mine I wasn’t using it”", "options": ["could borrow", "may borrow", "could have borrowed", "may have borrowed"], "correct": 2},
-                    // {"question": "Nourseen ................ to finish her homework tomorrow morning because the deadline is tomorrow noon.", "options": ["have", "must", "need", "is going"], "correct": 1},
-                    // {"question": "You two have to finish that work ................. No one is going to help you.", "options": ["themselves", "yourselves", "yourself", "himself"], "correct": 1},
-                    // {"question": "My boss is ..................... old as Mr. Miller.", "options": ["as", "different", "the same", "not"], "correct": 0},
-                    // {"question": "This type of machine ........................... in 1950.", "options": ["invented", "has been invented", "had invented", "was invented"], "correct": 3},
-                    // {"question": "................... my friends like to sing.", "options": ["The most", "Most", "The most of", "most of"], "correct": 1},
-                    // {"question": "Our president has .......... many problems that he doesn't know what to do.", "options": ["very", "such", "so", "such a"], "correct": 2},
-                    // {"question": "Mr. Tomlinson is a lawyer, ....................... ?", "options": ["is he", "is it", "isn’t he", "isn’t it"], "correct": 2},
+                    {"question": "By midnight my brother still ....................... home.", "options": ["didn't come", "hasn't come", "hadn't come", "wasn't coming"], "correct": 2},
+                    {"question": "They .......... their dinner until their father had come.", "options": ["didn't take", "haven't taken", "hadn't taken", "weren't taking"], "correct": 0},
+                    {"question": "The doctor didn't do anything as the patient .................... when he arrived.", "options": ["died", "has died", "was died", "had died"], "correct": 3},
+                    {"question": "I was not hungry because I .................... a lot of fruit.", "options": ["eat", "have eaten", "have been eating", "had eaten"], "correct": 3},
+                    {"question": "I didn't find the pen as I ........................ it.", "options": ["lose", "had lost", "was lost", "had been lost"], "correct": 1},
+                    {"question": "He....... a reporter before he became a businessman.", "options": ["has been", "had been", "would be", "was being"], "correct": 1},
+                    {"question": "She went into the petrol station because she ........... out of petrol.", "options": ["run", "has run", "was run", "had run"], "correct": 3},
+                    {"question": "There were no lights on when I came in. Everybody .................. to bed.", "options": ["goes", "was gone", "had gone", "had been going"], "correct": 2},
+                    {"question": "By two o'clock everybody ...........; then they had lunch.", "options": ["had arrived", "arrives", "was arriving", "arrive"], "correct": 0},
+                    {"question": "The police arrived at the house soon after they ............ them.", "options": ["had phoned", "were phoning", "were phoned", "would have phoned"], "correct": 0},
+                    {"question": "When I switched on the TV, I realized that the film ..................... started.", "options": ["has already", "had already", "was", "has already been"], "correct": 1},
+                    {"question": "By midnight my brother still .................... .", "options": ["didn't come", "hasn't come", "hadn't come", "wasn't coming"], "correct": 2},
+                    {"question": "They .......... their dinner until their father had come.", "options": ["didn't take", "haven't taken", "hadn't taken", "weren't taking"], "correct": 0},
+                    {"question": "The doctor didn't do anything as the patient ................ when he arrived.", "options": ["died", "has died", "was died", "had died"], "correct": 3},
+                    {"question": "I was not hungry because I .................... a lot of fruit.", "options": ["eat", "have eaten", "have been eating", "had eaten"], "correct": 3},
+                    {"question": "I didn't find the pen as I ........................ it.", "options": ["lose", "had lost", "was lost", "had been lost"], "correct": 1},
+                    {"question": "He....... a reporter before he became a businessman.", "options": ["has been", "had been", "would be", "was being"], "correct": 1},
+                    {"question": "He ............ a Mercedes when he had the accident.", "options": ["was driven", "drove", "was driving", "drives"], "correct": 2},
+                    {"question": "I understood what the teacher ........................ .", "options": ["is saying", "was saying", "might say", "was said"], "correct": 1},
+                    {"question": "He ................... television when his father came.", "options": ["is watched", "is watching", "was watched", "was watching"], "correct": 3},
+                    {"question": "He was reading the paper while the children in the garden.", "options": ["were playing", "were played", "are played", "are playing"], "correct": 0},
+                    {"question": "Why ....................... all that time?", "options": ["was she cried", "was she crying", "would she cry", "she cried"], "correct": 1},
+                    {"question": "The teacher ................ me some useful advice about how to write composition.", "options": ["made", "gave", "had", "put"], "correct": 1},
+                    {"question": "He ................... an important discovery in zoology.", "options": ["made", "gave", "played", "set"], "correct": 0},
+                    {"question": "The trick the magician ..................... was marvelous.", "options": ["made", "gave", "played", "set"], "correct": 2},
+                    {"question": "They ................ a lot of discussions that could not end in a decision.", "options": ["made", "played", "advised", "had"], "correct": 3},
+                    {"question": "He...... a technique for getting the best results quickly.", "options": ["played", "advised", "put", "gave"], "correct": 2},
+                    {"question": "We usually ...................... the evening watching TV.", "options": ["advise", "put", "get", "spend"], "correct": 3},
+                    {"question": "I took the book back to the library when I ................ it.", "options": ["would read", "have read", "had read", "was reading"], "correct": 2},
+                    {"question": "When the students ............. the experiment, they wrote a report on it.", "options": ["doing", "had done", "were doing", "were done"], "correct": 1},
+                    {"question": "He didn’t buy the car until he ............... enough money.", "options": ["has saved", "had saved", "was saving", "was saved"], "correct": 1},
+                    {"question": "Her work looks neat because she ......... the computer.", "options": ["using", "had used", "was used", "had been used"], "correct": 1},
+                    {"question": "Jan is a wonderful singer. Her mother tells me that she ...................... professionally since she was four.", "options": ["has been sung", "was singing", "is singing", "has been singing"], "correct": 3},
+                    {"question": "Ellen’s grades have been really bad, but this semester, Jack’s were undoubtedly .......................... .", "options": ["more bad", "badder", "worse", "so worse"], "correct": 2},
+                    {"question": "I can’t find my wallet. ....................... it at home.", "options": ["I must leave", "Might I have left", "Maybe I leave", "I might have left"], "correct": 3},
+                    {"question": "All the students went to the magic show, which we all thought was really ........................, yesterday.", "options": ["amusingly", "amuse", "amusing", "amused"], "correct": 2},
+                    {"question": "We were angry about the situation and insisted..............by the president.", "options": ["to see", "on being seen", "on seeing", "to be seen"], "correct": 1},
+                    {"question": "“I’m always willing to help you. Just tell me what .................me to do.”", "options": ["want", "you do want", "do you want", "you want"], "correct": 3},
+                    {"question": "It is strange that for the past few days we haven’t heard.................. news about that accident.", "options": ["many", "a lot", "much", "much of"], "correct": 2},
+                    {"question": "Communication has always been important. Ancient ...........were simple.", "options": ["message systems", "messages systems", "message-systems", "messages-systems"], "correct": 0},
+                    {"question": "The report concluded that ............... man, woman, and child in the US should wear a seat belt when driving or riding in a car.", "options": ["all", "each of", "no", "every"], "correct": 3},
+                    {"question": "I need ............... to finish a bench, and I’ll go and look in a garage.", "options": ["one more wood", "much woods", "many woods", "a piece of wood"], "correct": 3},
+                    {"question": "Fifty years ago, we needed .............. than we do today.", "options": ["less mathematic", "less mathematics", "fewer mathematics", "fewer mathematic"], "correct": 1},
+                    {"question": "All the food in the refrigerator ............. eaten, and it is empty now.", "options": ["is been", "has been", "have been", "had been"], "correct": 1},
+                    {"question": "Economics .... nearly as interesting to me as literature.", "options": ["doesn't", "haven’t", "isn’t", "aren’t"], "correct": 2},
+                    {"question": "There is some disagreement between my parents and...................about which job I should take.", "options": ["I", "we", "me", "us"], "correct": 2},
+                    {"question": "A basket of apples, oranges, and bananas...............sent to my husband by his grandparents last Christmas.", "options": ["has been", "have been", "was", "were"], "correct": 2},
+                    {"question": "That the committee members could not agree with each other about solving that problem .............. caused a serious problem.", "options": ["their", "was", "has", "have"], "correct": 1},
+                    {"question": "Every state in the United States makes...............own laws about education, marriage, divorce, and so on.", "options": ["their", "his/her", "its", "his"], "correct": 2},
+                    {"question": "My husband and I went to Montreal last May and greedily.............many lobsters because they were very cheap.", "options": ["eat", "ate", "have eaten", "had eaten"], "correct": 1},
+                    {"question": "Mary and Tom lived in San Francisco, but they ………....... to Detroit.", "options": ["will just move", "are just moved", "have just moved", "had just moved"], "correct": 2},
+                    {"question": "I was very sick, but I’ve been feeling better since I .................. the doctor.", "options": ["have visited", "visit", "had visited", "visited"], "correct": 3},
+                    {"question": "I .................. for Quick Business Company for ten years in May.", "options": ["will have worked", "was working", "will work", "has worked"], "correct": 0},
+                    {"question": ".............. a lot before you took the exam which many people failed?", "options": ["Have you studied", "Will you have studied", "Had you studied", "Do you study"], "correct": 2},
+                    {"question": "I ................. eagerly to go to Yellowstone, but my wife got sick three days before the departure.", "options": ["have been planning", "have planned", "had been planning", "was planned"], "correct": 2},
+                    {"question": "Those two pictures hanging on the gallery wall ............. in France, and they are very well known.", "options": ["were painted", "were paint", "painted", "were painting"], "correct": 0},
+                    {"question": "Since I did not feel good, I wanted very much ............ the doctor, but it was not possible.", "options": ["to see", "to be seen", "seeing", "being seen"], "correct": 0},
+                    {"question": "The former newspaper boy ................. to a new neighborhood to work.", "options": ["has sent", "was send", "was sent", "sent"], "correct": 2},
+                    {"question": "Nancy’s dress is really beautiful. I hear that it .............. especially for her by a French designer.", "options": ["made", "has made", "is made", "was made"], "correct": 3},
+                    {"question": "This soup is very hot, but I always think the ................. better.", "options": ["hotter the", "hottest", "hotter", "hot the"], "correct": 2},
+                    {"question": "Do you know that ice cream has about .............. calories as three glasses of milk?", "options": ["so many", "so much", "as many", "as much"], "correct": 2},
+                    {"question": "I’m planning to go fishing this weekend, but I have so much work to do that I .................... stay home.", "options": ["may have", "will", "should", "can"], "correct": 3},
+                    {"question": "“Do you like to play ping-pong?” “I ................ , but now I prefer tennis, because it is better exercise.”", "options": ["used to do", "used to playing", "used playing", "used to"], "correct": 3},
+                    {"question": "“Which do you prefer the blue dress or the red dress?” “The blue dress is ........................ .”", "options": ["definitely better", "better definitely", "definite better", "better definite"], "correct": 0},
+                    {"question": "“Were you pleased with Mary’s typing?” “Yes, the job was ..................... .”", "options": ["surprising good", "surprisingly good", "surprising well", "surprisingly well"], "correct": 1},
+                    {"question": "………are sweet biscuits having a fairly soft, chewy texture and typically containing pieces of chocolate or fruit.", "options": ["Cakes", "Lemonades", "Ice creams", "Cookies"], "correct": 3},
+                    {"question": "…………… is a set of construction for preparing a particular dish, including a list of ingredients required.", "options": ["Dish", "Menu", "Recipe", "Plate"], "correct": 2},
+                    {"question": "………….... is a list of dishes (or food) available in a restaurant.", "options": ["Menu", "Lobby", "Bar", "Recipe"], "correct": 0},
+                    {"question": "Menus should contain ……………. to make items served in a restaurant look delicious and convince the guests to order more food.", "options": ["clever cooks", "a special language or languages", "various colors", "perfume"], "correct": 1},
+                    {"question": "The person who is employed in a hotel, pub, nightclub or resort to mix and serve liquors (soft drinks) behind a bar is known as?", "options": ["barber", "bar attendant", "barbarian", "bar service"], "correct": 1},
+                    {"question": "“………………” is a person who provides tourists on organized sightseeing and individual clients with information about certain cultural and historical heritages.", "options": ["The receptionist", "The hotel manager", "The Antiquities director", "The tour guide"], "correct": 3},
+                    {"question": "……… is one who understands the details, techniques, or principles of an art and is competent to act as a critical judge.", "options": ["Connoisseur", "Commission", "Mission", "Missioner"], "correct": 0},
+                    {"question": "“…………...” means doing the same things for a long time, such as getting up at 7 in the morning, making a cup of tea, ironing clothes and dressing the same items.", "options": ["Habits", "Daily routine", "Customs", "Traditions"], "correct": 1},
+                    {"question": "“…………...” is a place that is founded for holidays, recreation or a particular purpose.", "options": ["A resort", "A town", "A village", "A city"], "correct": 0},
+                    {"question": "Mountain climbing is a hobby or job where people climb mountains. It may involve hiking, rock climbing, as well as crossing glaciers. Mountain climbers are sage to use the strength of their arms and legs to climb up mountains. Someone who does mountain climbing is called a “………….”", "options": ["mountain boy", "mountaineer", "mounter", "scribbler"], "correct": 1},
+                    {"question": "She went into the petrol station because she ........... out of petrol.", "options": ["run", "has run", "was run", "had run"], "correct": 3},
+                    {"question": "There were no lights on when I came in. Everybody .................. to bed.", "options": ["goes", "was gone", "had gone", "had been going"], "correct": 2},
+                    {"question": "By two o’clock everybody ...........; then they had lunch.", "options": ["had arrived", "arrives", "was arriving", "arrive"], "correct": 0},
+                    {"question": "The police arrived at the house soon after they ............ them.", "options": ["had phoned", "were phoning", "were phoned", "would have phoned"], "correct": 0},
+                    {"question": "When I switched on the TV, I realized that the film ..................... started.", "options": ["has already", "had already", "was", "has already been"], "correct": 1},
+                    {"question": "“What a nice fireplace you have.” “I like my house really ........................ during the winter.”", "options": ["warmly and comfortably", "warmly and comfortable", "warm and comfortably", "warm and comfortable"], "correct": 3},
+                    {"question": "Many advertisements claim that new contact lenses made of soft plastic are ..................., and easy to use.", "options": ["safe, comfortable", "safely, comfortably", "safety, comfortably", "unsafe, comfortably"], "correct": 0},
+                    {"question": "That ……......... film entitled “Workers” deals with workers in China.", "options": ["document", "documentary", "documented", "documenting"], "correct": 1},
+                    {"question": "I can’t eat out tonight, because I have ….............. to do.", "options": ["too many homework", "much too much homework", "too much homework", "much too many homework"], "correct": 2},
+                    {"question": "I imagine that there is .............. of money left to share.", "options": ["a small number", "a little number", "a small amount", "a few amount"], "correct": 2},
+                    {"question": "Did you say that you .......... there only three days ago?", "options": ["went", "had being", "have been", "had went"], "correct": 0},
+                    {"question": "“Are we about to have dinner, Mom?” “Yes, it .......... in the dinner room.”", "options": ["serves", "is serving", "is being served", "was served"], "correct": 2},
+                    {"question": "............... that medical insurance is extremely high.", "options": ["It feels", "we are felt", "We feel that it is", "It is felt"], "correct": 3},
+                    {"question": "“How tall is Jack?” “He’s about ................... as I am.”", "options": ["as same height", "as higher", "the same height", "so tall"], "correct": 3},
+                    {"question": "“I couldn’t go to class yesterday, because my car broke down” “You ........ .......... mine I wasn’t using it”", "options": ["could borrow", "may borrow", "could have borrowed", "may have borrowed"], "correct": 2},
+                    {"question": "Nourseen ................ to finish her homework tomorrow morning because the deadline is tomorrow noon.", "options": ["have", "must", "need", "is going"], "correct": 1},
+                    {"question": "You two have to finish that work ................. No one is going to help you.", "options": ["themselves", "yourselves", "yourself", "himself"], "correct": 1},
+                    {"question": "My boss is ..................... old as Mr. Miller.", "options": ["as", "different", "the same", "not"], "correct": 0},
+                    {"question": "This type of machine ........................... in 1950.", "options": ["invented", "has been invented", "had invented", "was invented"], "correct": 3},
+                    {"question": "................... my friends like to sing.", "options": ["The most", "Most", "The most of", "most of"], "correct": 1},
+                    {"question": "Our president has .......... many problems that he doesn't know what to do.", "options": ["very", "such", "so", "such a"], "correct": 2},
+                    {"question": "Mr. Tomlinson is a lawyer, ....................... ?", "options": ["is he", "is it", "isn’t he", "isn’t it"], "correct": 2},
                 ]
             }
         ]
