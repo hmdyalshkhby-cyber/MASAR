@@ -296,7 +296,26 @@ const platformData = {
                     "title": "المحاضرة 4",
                     "vocabulary": [],
                     "quiz": [
-                        
+                    {"question": "Evaluates the destination's current position by classifying and analyzing collected data using the SWOT matrix.", "options": ["Preparation Stage", "Analysis and Framing Stage", "Implementation Stage", "Monitoring Stage"], "correct": 1},
+                    {"question": "Represents internal competitive advantages of the destination, such as unique heritage sites, strategic geographical location, moderate climate, and diverse marine environments.", "options": ["Weaknesses", "Opportunities", "Strengths", "Threats"], "correct": 2},
+                    {"question": "Represents internal challenges and shortcomings, such as underdeveloped infrastructure, shortage of trained tourism personnel, and poor hotel service quality.", "options": ["Strengths", "Weaknesses", "Opportunities", "Threats"], "correct": 1},
+                    {"question": "Represents external factors that can be leveraged to drive tourism growth, such as opening new flight routes, rising global demand for ecotourism, and regional stability.", "options": ["Threats", "Strengths", "Weaknesses", "Opportunities"], "correct": 3},
+                    {"question": "Represents uncontrollable external factors that negatively impact the destination, such as global economic crises, climate volatility, and intense competition from neighboring destinations.", "options": ["Opportunities", "Weaknesses", "Threats", "Strengths"], "correct": 2},
+                    {"question": "Leverages internal strengths to capitalize on external market opportunities.", "options": ["Strengths–Opportunities (SO)", "Weaknesses–Opportunities (WO)", "Strengths–Threats (ST)", "Weaknesses–Threats (WT)"], "correct": 0},
+                    {"question": "Overcomes internal weaknesses by exploiting external opportunities.", "options": ["Strengths–Threats (ST)", "Weaknesses–Opportunities (WO)", "Weaknesses–Threats (WT)", "Strengths–Opportunities (SO)"], "correct": 1},
+                    {"question": "Uses internal strengths to mitigate the impacts of external threats.", "options": ["Weaknesses–Threats (WT)", "Strengths–Opportunities (SO)", "Strengths–Threats (ST)", "Weaknesses–Opportunities (WO)"], "correct": 2},
+                    {"question": "Minimizes internal weaknesses and wards off external threats through defensive risk-reduction strategies.", "options": ["Strengths–Opportunities (SO)", "Weaknesses–Opportunities (WO)", "Strengths–Threats (ST)", "Weaknesses–Threats (WT)"], "correct": 3},
+                    {"question": "Analyzes the internal competitive advantages and shortcomings of a tourism destination.", "options": ["External Environment Analysis", "Internal Environment Analysis", "Combined Strategies", "Data Collection"], "correct": 1},
+                    {"question": "Analyzes external factors that can create opportunities or threats for tourism development.", "options": ["Internal Environment Analysis", "Combined Strategies", "External Environment Analysis", "Data Collection"], "correct": 2},
+                    {"question": "The most widely used and effective analytical tool during the Analysis and Framing Stage, consisting of four primary components.", "options": ["PESTEL Analysis", "Benchmarking", "SWOT Analysis", "Market Segmentation"], "correct": 2},
+                    {"question": "Delineates the geographical and administrative boundaries of the planning project, whether at the local, regional, or national level.", "options": ["Multidisciplinary Team", "Scope Definition", "Primary Data", "Tourism Supply Side"], "correct": 1},
+                    {"question": "Assembles an interdisciplinary team comprising tourism experts, urban planners, economists, environmental specialists, and geographers.", "options": ["Multidisciplinary Team", "Local Community Survey", "Scope Definition", "Desk Research"], "correct": 0},
+                    {"question": "Reviews existing laws and regulations, historical statistical reports, urban master plans, climatic studies, and economic studies.", "options": ["Primary Data", "Fieldwork", "Secondary Data (Desk Research)", "Tourism Demand Side"], "correct": 2},
+                    {"question": "Conducts a comprehensive field survey of tourism resources, infrastructure, and superstructure.", "options": ["Secondary Data", "Primary Data (Fieldwork)", "Socio-Economic Data", "Tourism Demand Side"], "correct": 1},
+                    {"question": "Includes natural and historical resources, hotel capacity, and the quality of roads and public utilities.", "options": ["Tourism Demand Side", "Socio-Economic Data", "Tourism Supply Side", "Primary Data"], "correct": 2},
+                    {"question": "Includes visitor arrivals, nationalities, average length of stay, expenditure rates, and seasonality patterns.", "options": ["Tourism Supply Side", "Tourism Demand Side", "Socio-Economic Data", "Secondary Data"], "correct": 1},
+                    {"question": "Includes local community demographics, unemployment rates, employment opportunities, and competing economic activities.", "options": ["Socio-Economic Data", "Tourism Demand Side", "Tourism Supply Side", "Fieldwork"], "correct": 0},
+                    {"question": "Forms the cornerstone of tourism planning by building an accurate and comprehensive database about the current state of a tourism destination.", "options": ["Execution Stage", "Preparation, Orientation, and Data Collection Stage", "Evaluation Stage", "Implementation Stage"], "correct": 1}
                     ]
                 },
                 {
@@ -304,14 +323,17 @@ const platformData = {
                     "title": "المحاضرة 5",
                     "vocabulary": [],
                     "quiz": [
-                        
-                    ]
-                },
-                {
-                    "id": 6,
-                    "title": "المحاضرة 6",
-                    "vocabulary": [],
-                    "quiz": [
+                    {"question": "The preservation of essential ecological processes and environmental resources that support tourism development is known as:", "options": ["Optimal Resource Utilization", "Employment Creation", "Equitable Revenue Distribution", "Respecting Cultural Identity"], "correct": 0},
+                    {"question": "Maintaining ecological balance across coastal, mountainous, and desert environments is the definition of:", "options": ["Biodiversity Protection", "Ecosystem Conservation", "Energy and Water Efficiency", "Long-Term Economic Viability"], "correct": 1},
+                    {"question": "Safeguarding wildlife, marine habitats, and rare flora from degradation or pollution is known as:", "options": ["Ecosystem Conservation", "Mitigating Tourism Leakage", "Biodiversity Protection", "Improving Quality of Life"], "correct": 2},
+                    {"question": "Minimizing energy and water consumption while managing solid and liquid waste according to recycling and sustainability standards is the definition of:", "options": ["Optimal Resource Utilization", "Long-Term Economic Viability", "Energy and Water Efficiency", "Promoting Cross-Cultural Understanding"], "correct": 2},
+                    {"question": "Ensuring stable economic operations and tourism projects that provide lasting and equitable economic benefits to all stakeholders is known as:", "options": ["Employment Creation", "Equitable Revenue Distribution", "Long-Term Economic Viability", "Mitigating Tourism Leakage"], "correct": 2},
+                    {"question": "Generating stable, skill-based, and viable long-term job opportunities instead of depending only on temporary seasonal work is the definition of:", "options": ["Employment Creation", "Long-Term Economic Viability", "Improving Quality of Life", "Equitable Revenue Distribution"], "correct": 0},
+                    {"question": "Ensuring tourism revenues benefit all segments of the host community and directly contribute to reducing poverty is known as:", "options": ["Equitable Revenue Distribution", "Mitigating Tourism Leakage", "Employment Creation", "Long-Term Economic Viability"], "correct": 0},
+                    {"question": "Reducing the outflow of tourism revenue abroad by supporting local enterprises, supply chains, and domestic products is known as:", "options": ["Equitable Revenue Distribution", "Mitigating Tourism Leakage", "Long-Term Economic Viability", "Optimal Resource Utilization"], "correct": 1},
+                    {"question": "Honoring the socio-cultural authenticity of host communities while safeguarding their architectural, built, and intangible cultural heritage is the definition of:", "options": ["Promoting Cross-Cultural Understanding", "Improving Quality of Life", "Respecting Cultural Identity", "Ecosystem Conservation"], "correct": 2},
+                    {"question": "Fostering positive interaction and cultural exchange between visitors and local residents to prevent cultural shock and friction is known as:", "options": ["Respecting Cultural Identity", "Promoting Cross-Cultural Understanding", "Improving Quality of Life", "Biodiversity Protection"], "correct": 1},
+                    {"question": "Delivering infrastructure and community services that directly benefit residents through tourism, ensuring tourism acts as a catalyst rather than a burden, is known as:", "options": ["Improving Quality of Life", "Respecting Cultural Identity", "Promoting Cross-Cultural Understanding", "Employment Creation"], "correct": 0},
                     {"question": "Hosting town halls, public hearings, and workshops that bring together planners, government officials, local leaders, elders, and youth to address community aspirations and concerns. What is this mechanism called?", "options": ["Economic Empowerment", "Community-Based Tourism (CBT)", "Participatory Planning", "Supporting Traditional Crafts and Artisanal Industries"], "correct": 2},
                     {"question": "Tourism models where the local community retains ownership, leadership, and management, such as converting traditional heritage homes into tourist homestays or providing local guiding services. What is this mechanism called?", "options": ["Community-Based Tourism (CBT)", "Participatory Planning", "Economic Empowerment", "Environmental Management"], "correct": 0},
                     {"question": "Delineating precise boundaries for protected areas and managing visitor flows through structured access networks. What is this strategy called?", "options": ["Zoning System", "Managing Visitor Behavior", "Establishing and Managing Nature Reserves", "Reinvesting Tourism Revenues in Conservation"], "correct": 2},
@@ -339,16 +361,87 @@ const platformData = {
                     {"question": "What is the definition of Environmental Impact Assessment (EIA)?", "options": ["A procedure used to evaluate the financial costs of tourism projects.", "A systematic scientific procedure conducted before approving a tourism development project to identify, predict, and evaluate its potential environmental impacts.", "A method used to increase the number of tourists visiting a destination.", "A process used to manage hotel employees and improve customer service."], "correct": 1},
                     {"question": "What are some examples of Environmental Impact Management for Tourism Projects?","options": ["coastal highway", "airport", "a resort",  "All of the above"],"correct": 3},
                     {"question": "Steps for Conducting an EIA for Tourism Projects","options": ["Impact Prediction & Evaluation ", "Baseline Data Collection ", "Scoping and Screening",  "All of them"],"correct": 3},
-                    {"question": "Determines whether a tourism project requires a full or partial environmental impact assessment based on its scale, nature, and geographic location (e.g., building a resort within a nature reserve versus constructing a boutique hotel within an established urban center).","options": ["", "", "",  ""],"correct": 1},
                     {"question": "What is the meaning of Legitimacy and Acceptance in community participation in tourism planning?", "options": ["Ensuring local community support, reducing resistance to tourism developments and preventing feelings of exclusion or marginalization.", "Providing tourists with luxury accommodation.", "Increasing the financial costs of tourism projects.", "Protecting only the economic resources of a destination."], "correct": 0},
                     {"question": "How does community participation contribute to Authenticity and Superior Visitor Experience?", "options": ["By increasing the number of hotels in the destination.", "By allowing residents to deliver authentic cultural experiences that reflect the true spirit and history of the destination.", "By reducing interaction between tourists and local residents.", "By focusing only on international tourism services."], "correct": 1},
                     {"question": "Why is local community involvement important for Project Sustainability?", "options": ["Because residents are responsible for increasing hotel prices.", "Because local communities control all tourism investments.", "Because residents act as custodians of natural and cultural heritage and protect resources when they directly benefit from tourism.", "Because it eliminates the need for tourism planning."], "correct": 2},{"question": "What is the meaning of Legitimacy and Acceptance in community participation in tourism planning?", "options": ["Ensuring local community support, reducing resistance to tourism developments and preventing feelings of exclusion or marginalization.", "Providing tourists with luxury accommodation.", "Increasing the financial costs of tourism projects.", "Protecting only the economic resources of a destination."], "correct": 0},
                     {"question": "How does community participation contribute to Authenticity and Superior Visitor Experience?", "options": ["By increasing the number of hotels in the destination.", "By allowing residents to deliver authentic cultural experiences that reflect the true spirit and history of the destination.", "By reducing interaction between tourists and local residents.", "By focusing only on international tourism services."], "correct": 1},
                     {"question": "Why is local community involvement important for Project Sustainability?", "options": ["Because residents are responsible for increasing hotel prices.", "Because local communities control all tourism investments.", "Because residents act as custodians of natural and cultural heritage and protect resources when they directly benefit from tourism.", "Because it eliminates the need for tourism planning."], "correct": 2},
-                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    {
+                        "question": "The total number of people who travel or wish to travel outside their normal residence and workplace to use tourism services within a specific period is called:",
+                        "options": ["Tourism Supply", "Tourism Demand", "Tourism Planning", "Tourism Capacity"],
+                        "correct": 1
+                    },
+                    {
+                        "question": "The actual number of tourists arriving at a destination and using its tourism services is known as:",
+                        "options": ["Potential Demand", "Deferred Demand", "Effective / Actual Demand", "Future Demand"],
+                        "correct": 2
+                    },
+                    {
+                        "question": "People who wish to travel but postpone their decision because of temporary problems, such as a lack of hotel capacity or short-term crises, represent:",
+                        "options": ["Deferred Demand", "Actual Demand", "Potential Demand", "Seasonal Demand"],
+                        "correct": 0
+                    },
+                    {
+                        "question": "Market segments that have enough money and time to travel but need targeted marketing to become actual visitors are known as:",
+                        "options": ["Actual Demand", "Deferred Demand", "Potential Demand", "Local Demand"],
+                        "correct": 2
+                    },
+                    {
+                        "question": "Factors involving disposable income, exchange rates, travel expenses, and competitive prices between destinations are classified as:",
+                        "options": ["Political Factors", "Economic Factors", "Technological Factors", "Demographic Factors"],
+                        "correct": 1
+                    },
+                    {
+                        "question": "Factors involving population structure, median age, available leisure time, and lifestyle trends are called:",
+                        "options": ["Economic Factors", "Political Factors", "Demographic and Socio-Cultural Factors", "Technological Factors"],
+                        "correct": 2
+                    },
+                    {
+                        "question": "Factors involving geopolitical stability, visa facilitation, safety perception, and entry requirements are known as:",
+                        "options": ["Political and Security Factors", "Economic Factors", "Technological Factors", "Environmental Factors"],
+                        "correct": 0
+                    },
+                    {
+                        "question": "Factors related to online booking engines, digital travel platforms, and access to real-time destination information are called:",
+                        "options": ["Demographic Factors", "Economic Factors", "Political Factors", "Technological Factors"],
+                        "correct": 3
+                    },
+                    {
+                        "question": "A forecasting method that uses historical statistical data to project future tourism growth trends is called:",
+                        "options": ["Delphi Technique", "Time Series Analysis", "Travel Intentions Surveys", "Econometric Models"],
+                        "correct": 1
+                    },
+                    {
+                        "question": "A forecasting method that examines mathematical relationships between tourist arrivals and variables such as income, prices, and exchange rates is known as:",
+                        "options": ["Econometric Models", "Time Series Analysis", "Delphi Technique", "Travel Intentions Surveys"],
+                        "correct": 0
+                    },
+                    {
+                        "question": "A qualitative forecasting method that collects expert opinions through repeated panels until a consensus forecast is reached is called:",
+                        "options": ["Time Series Analysis", "Econometric Models", "Delphi Technique", "Travel Intentions Surveys"],
+                        "correct": 2
+                    },
+                    {
+                        "question": "A qualitative forecasting method that uses field and digital questionnaires to evaluate consumers' future travel plans in source markets is known as:",
+                        "options": ["Econometric Models", "Travel Intentions Surveys", "Time Series Analysis", "Delphi Technique"],
+                        "correct": 1
+                    },
+                    {"question": "Introducing new tourism niches, such as adding MICE and conference tourism alongside traditional beach tourism, is known as:", "options": ["Product Standardization", "Horizontal and Vertical Diversification", "Tourism Leakage", "Destination Branding"], "correct": 1},
+                    {"question": "Shifting from basic service delivery to immersive experiences that engage tourists' senses and encourage interaction with local culture is called:", "options": ["Experiential Tourism", "Mass Tourism", "High-Yield Tourism", "Traditional Tourism"], "correct": 0},
+                    {"question": "Developing premium, high-end tourism products for wealthy market segments to maximize revenue per visitor is known as:", "options": ["Sustainable Tourism", "Mass Tourism Strategy", "High-Yield Tourism Strategy", "Horizontal Diversification"], "correct": 2},
+                    {"question": "The requirement for substantial, long-term financial commitments, especially during the initial development of tourism infrastructure and facilities, is called:", "options": ["Market Sensitivity", "Capital Intensity", "Multiplier Effect", "Operational Efficiency"], "correct": 1},
+                    {"question": "The high vulnerability of tourism investment to political and economic changes compared with traditional industrial sectors is known as:", "options": ["Capital Intensity", "Multiplier Effect", "Market Sensitivity", "Revenue Distribution"], "correct": 2},
+                    {"question": "The generation of economic activity and liquidity across industries such as construction, agriculture, transport, and retail through tourism investment is called:", "options": ["Multiplier Effect", "Market Sensitivity", "Capital Intensity", "Tourism Leakage"], "correct": 0},
+                    {"question": "The government responsibility for preparing master plans, strategic policies, and regulatory frameworks is part of the:", "options": ["Private Sector Role", "Public Sector Role", "PPP Operator Role", "Tourist Role"], "correct": 1},
+                    {"question": "Financing and developing primary infrastructure such as highways, airports, water networks, and power grids is mainly the responsibility of the:", "options": ["Private Sector", "Tourists", "Public Sector", "International Tour Operators"], "correct": 2},
+                    {"question": "Providing investment incentives, tax exemptions, and simplified land tenure procedures is a responsibility of the:", "options": ["Public Sector", "Private Sector", "Hotel Operators", "Tourism Suppliers"], "correct": 0},
+                    {"question": "Financing, constructing, and operating hotels, resorts, theme parks, and restaurants is mainly the responsibility of the:", "options": ["Public Sector", "Private Sector", "Local Community", "Government Regulators"], "correct": 1},
+                    {"question": "Introducing modern management systems, digital technology, international marketing networks, and operational innovation is a major contribution of the:", "options": ["Public Sector", "Local Administration", "Private Sector", "Tourists"], "correct": 2},
+                    {"question": "A partnership model in which a private investor finances, constructs, and operates a tourism project for a limited concession period before transferring it to the state is called:", "options": ["Build-Own-Operate (BOO)", "Build-Operate-Transfer (BOT)", "Public Ownership Model", "Joint Marketing Agreement"], "correct": 1},
+                    {"question": "A partnership model in which a private investor maintains permanent ownership and operational control while following government regulations is known as:", "options": ["Build-Operate-Transfer (BOT)", "Public-Private Partnership (PPP)", "Build-Own-Operate (BOO)", "Government Operation"], "correct": 2},
+                    {"question": "Reducing pressure on government budgets, using private-sector efficiency, and speeding up large tourism projects are considered:", "options": ["Challenges of Tourism Investment", "Benefits of PPPs", "Characteristics of Tourism Demand", "Destination Branding Goals"], "correct": 1},
+                    {"question": "The unique identity, distinct attributes, and value promises created by tourism planning authorities to express a destination's core essence and values are called:", "options": ["Destination Image", "Brand Identity", "Tourist Perception", "Market Position"], "correct": 1},
+                    {"question": "The total impressions, ideas, beliefs, and emotional and cognitive perceptions that tourists develop about a destination over time are known as:", "options": ["Brand Identity", "Tourism Product", "Destination Image", "Brand Promise"], "correct": 2},                    
                     // {"question": "","options": ["", "", "",  ""],"correct": 3},
                     // {"question": "","options": ["", "", "",  ""],"correct": 3},
                     // {"question": "","options": ["", "", "",  ""],"correct": 3},
@@ -360,14 +453,14 @@ const platformData = {
                     // {"question": "","options": ["", "", "",  ""],"correct": 3},
                     ]
                 },
-                {
-                    "id": 7,
-                    "title": "المحاضرة 7",
-                    "vocabulary": [],
-                    "quiz": [
+                // {
+                //     "id": 7,
+                //     "title": "المحاضرة 7",
+                //     "vocabulary": [],
+                //     "quiz": [
                         
-                    ]
-                }
+                //     ]
+                // }
             ]
         },
         {
