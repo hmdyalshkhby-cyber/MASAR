@@ -31,10 +31,10 @@ const platformData = {
                     {"question": "these types of travel agencies are a successful extension of small-scale travel agencies with an employee range of 50-150","options": ["Small Scale agencies", "Large-scale travel agencies", "Domestic agencies",  "Medium Scale Travel Agency"],"correct": 3},
                     {"question": "..... sells tour packages and other travel-related OFFLINE services or products in a traditional business setting,","options": ["Small Scale agencies", "Large-scale travel agencies", "Offline travel agency",  "Retail agencies"],"correct": 2},
                     {"question": "....... sell tourism products and services to the end-users through the internet","options": ["Online travel agencies", "Wholesale travel agencies", "Domestic travel agencies",  "Retail travel agencies"],"correct": 0},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
-                    {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
+                    // {"question": "","options": ["", "", "",  ""],"correct": 3},
                     
 
                     ],
@@ -218,6 +218,31 @@ const platformData = {
                     "title": "المحاضرة 2",
                     "vocabulary": [],
                     "quiz": [
+                    {"question": "What is the typical time horizon of Long-Term Tourism Planning?", "options": ["1 to 2 years", "3 to 5 years", "10 to 20 years", "5 to 8 years"], "correct": 2},
+                    {"question": "Which type of tourism planning establishes the grand strategic vision for tourism development across the nation?", "options": ["Short-Term Planning", "Medium-Term Planning", "Annual Operational Planning", "Long-Term Planning"], "correct": 3},
+                    {"question": "Which of the following is an example of a mega-project associated with Long-Term Tourism Planning?", "options": ["Constructing a new airport", "Running a seasonal promotional campaign", "Maintaining existing hotel facilities", "Preparing a daily work schedule"], "correct": 0},
+                    {"question": "Which characteristics are associated with Long-Term Tourism Planning?", "options": ["Establishing a national strategic vision", "Developing mega-projects requiring massive capital investment", "Defining day-to-day procedural tasks", "Maintaining flexibility to adapt to global tourism market shifts"], "correct": 0},
+                    {"question": "What is the typical time horizon of Medium-Term Tourism Planning?", "options": ["10 to 20 years", "3 to 5 years", "1 to 2 years", "20 to 25 years"], "correct": 1},
+                    {"question": "What is the main role of Medium-Term Planning in relation to Long-Term Planning?", "options": ["Replacing the national strategic vision", "Addressing only urgent daily problems", "Breaking long-term plans into manageable phases", "Focusing exclusively on seasonal promotions"], "correct": 2},
+                    {"question": "Which activities are associated with Medium-Term Tourism Planning?", "options": ["Developing marketing plans", "Enhancing human resource capacities", "Constructing medium-scale hotels and resorts", "Preparing daily procedural tasks only"], "correct": 0},
+                    {"question": "Which type of tourism planning typically extends from 1 to 2 years and is frequently formulated as annual operational plans?", "options": ["Long-Term Planning", "Medium-Term Planning", "Strategic National Planning", "Short-Term Planning"], "correct": 3},
+                    {"question": "A tourism organization launches a seasonal promotional campaign to attract visitors during a slow season. Which planning type does this represent?", "options": ["Long-Term Planning", "Short-Term Planning", "Medium-Term Planning", "National Master Planning"], "correct": 1},
+                    {"question": "Medium-Term Planning involves defining precise budgets and target-driven development programs.", "options": ["True", "False"], "correct": 0},   
+                    {"question": "Which organizations plan and manage tourism at the governorate, city, or direct destination level?", "options": ["International Tourism Organizations", "Regional Tourism Organizations", "Local / Destination Level Tourism Organizations", "National Tourism Organizations"], "correct": 2},
+                    {"question": "Which organization is the local entity overseeing tourism planning and economic growth for Dubai?", "options": ["NYC Tourism + Conventions", "Dubai Economy and Tourism (DET)", "Tourism Development Authority (TDA)", "VisitBritain"], "correct": 1},
+                    {"question": "Which organization is the official destination marketing and planning organization for New York City?", "options": ["Dubai Economy and Tourism (DET)", "WTTC", "NYC Tourism + Conventions", "PATA"], "correct": 2},
+                    {"question": "Which local administrations coordinate detailed tourism plans with the hotel sector and local communities in Egypt?", "options": ["Governorate / Municipal Tourism Offices", "Ministries of Tourism", "International Tourism Organizations", "Regional Tourism Organizations"], "correct": 0},
+                    {"question": "Which examples represent Governorate / Municipal Tourism Offices in Egypt?", "options": ["Cairo and Giza", "Red Sea and Luxor", "Alexandria and Aswan", "Sharm El-Sheikh and Hurghada"], "correct": 1},
+                    {"question": "Which organization is the specialized United Nations agency that promotes responsible, sustainable, and universally accessible tourism?", "options": ["WTTC", "PATA", "UN Tourism", "ETC"], "correct": 2},
+                    {"question": "Which organization is composed of CEOs from the global travel and tourism private sector and focuses on economic research and macro-investment planning?", "options": ["WTTC", "UN Tourism", "ATO", "CTO"], "correct": 0},
+                    {"question": "Which non-profit organization acts as a catalyst for tourism planning and sustainable development in the Asia-Pacific region?", "options": ["ETC", "CTO", "PATA", "ATO"], "correct": 2},
+                    {"question": "Which organization operates under the Arab League and prepares strategic plans to develop and integrate tourism across Arab nations?", "options": ["WTTC", "UN Tourism", "ATO", "PATA"], "correct": 2},
+                    {"question": "Which organization brings together national tourism organizations in Europe to promote Europe as one unified destination?", "options": ["CTO", "PATA", "ATO", "ETC"], "correct": 3},
+                    {"question": "Which regional entity leads tourism planning and development for Caribbean countries and islands?", "options": ["ATO", "ETC", "PATA", "CTO"], "correct": 3},
+                    {"question": "Which national institutions are responsible for preparing a country's comprehensive tourism master plan and governing legislation?", "options": ["Ministries of Tourism", "Regional tourism organizations", "WTTC", "PATA"], "correct": 0},
+                    {"question": "Which Egyptian body prepares land utilization master plans and comprehensive tourism development?", "options": ["STA", "Tourism Development Authority (TDA)", "VisitBritain", "UN Tourism"], "correct": 1},
+                    {"question": "Which organization executes Saudi Arabia's national tourism strategy and drives sector expansion?", "options": ["TDA", "ETC", "WTTC", "Saudi Tourism Authority (STA)"], "correct": 3},
+                    {"question": "Which national tourism agency is responsible for tourism planning and promotion for Great Britain?", "options": ["VisitBritain", "PATA", "ATO", "CTO"], "correct": 0},
                     ]
                 },
                 {
@@ -225,7 +250,45 @@ const platformData = {
                     "title": "المحاضرة 3",
                     "vocabulary": [],
                     "quiz": [
-                        
+                    {"question": "Which resources represent natural features and assets that exist without human involvement and strongly influence a tourism destination's identity?", "options": ["Human and Historical Resources", "Natural Resources", "Infrastructure Resources", "Economic Resources"], "correct": 1},
+                    {"question": "Which natural resource is the most decisive factor in determining tourism seasonality, including peak and off-peak seasons?", "options": ["Topography & Landforms", "Climate", "Coastal & Water Resources", "Nature Reserves & Biodiversity"], "correct": 1},
+                    {"question": "Which parameters are used to describe climate as a tourism resource?", "options": ["Water quality, sand purity, and marine biodiversity", "Mountains, plateaus, plains, and caves", "Traditional music, dances, and handicrafts", "Temperatures, sunshine hours, humidity, and precipitation"], "correct": 3},
+                    {"question": "Which type of tourism is directly associated with warm climates and suitable weather conditions?", "options": ["Coastal and Leisure Tourism", "Ski and Winter Tourism", "Mountain Climbing Only", "Wildlife Watching Only"], "correct": 0},
+                    {"question": "Which resources encompass seas, oceans, lakes, and rivers?", "options": ["Topography & Landforms", "Climate", "Coastal & Water Resources", "Nature Reserves & Biodiversity"], "correct": 2},
+                    {"question": "Which factors determine the attractiveness of coastal and water resources for tourists?", "options": ["Temperature, humidity, and sunshine hours", "Mountains, plateaus, and caves", "Water quality, sand purity, marine biodiversity, and water activities", "Legal protection and ecological balance only"], "correct": 2},
+                    {"question": "Which natural resource includes mountains, plateaus, plains, deserts, and caves?", "options": ["Climate", "Coastal & Water Resources", "Nature Reserves & Biodiversity", "Topography & Landforms"], "correct": 3},
+                    {"question": "Which tourism activities are supported by mountainous terrain?", "options": ["Safari tourism, tranquility, and camping only", "Adventure tourism, mountaineering, and scenic landscape viewing", "Swimming, diving, and water sports", "Bird watching and wildlife watching only"], "correct": 1},
+                    {"question": "Which areas are legally protected to preserve biodiversity and fragile ecosystems?", "options": ["Coastal Resorts", "Desert Camps", "Nature Reserves", "Historic Cities"], "correct": 2},
+                    {"question": "Which statement describes the role of nature reserves and biodiversity in tourism planning?", "options": ["They form the foundation of ecotourism and wildlife watching while prohibiting harmful development.", "They encourage unrestricted construction and tourism development.", "They determine peak and off-peak tourism seasons.", "They mainly support swimming and water sports."], "correct": 0},
+                    {"question": "Which resources highlight the cultural identity of the host community and give a tourism destination a unique character that distinguishes it from competing destinations?", "options": ["Natural Resources", "Human and Historical Resources", "Infrastructure Resources", "Economic Resources"], "correct": 1},
+                    {"question": "Which category includes archaeological sites, museums, citadels, ancient mosques and churches, and historic cities?", "options": ["Culture & Lifestyle", "Folklore & Arts", "Heritage & Monuments", "Events & Festivals"], "correct": 2},
+                    {"question": "Which concept forms the backbone of cultural tourism and attracts visitors seeking educational and intellectual exploration?", "options": ["Cultural Core", "Economic Contribution", "Modern Planning", "Strategic Tool"], "correct": 0},
+                    {"question": "Which category encompasses customs and traditions, local architecture, traditional food and beverages, and language?", "options": ["Heritage & Monuments", "Culture & Lifestyle", "Folklore & Arts", "Events & Festivals"], "correct": 1},
+                    {"question": "Which planning approach seeks to integrate the local community's cultural experience to create an authentic experience for visitors?", "options": ["Cultural Core", "Economic Contribution", "Modern Planning", "Strategic Tool"], "correct": 2},
+                    {"question": "Which category includes traditional music, folk dances, national attire, handicrafts, and traditional industries such as handmade carpets, pottery, and brassware?", "options": ["Folklore & Arts", "Culture & Lifestyle", "Heritage & Monuments", "Events & Festivals"], "correct": 0},
+                    {"question": "Which contribution supports the local economy directly through tourists purchasing souvenirs?", "options": ["Cultural Core", "Economic Contribution", "Modern Planning", "Visitor Redistribution"], "correct": 1},
+                    {"question": "Which category includes annual or biennial cultural, musical, athletic events, and trade exhibitions?", "options": ["Heritage & Monuments", "Folklore & Arts", "Events & Festivals", "Culture & Lifestyle"], "correct": 2},
+                    {"question": "Which planning mechanism stimulates tourism activity during off-peak seasons and helps redistribute visitor flows?", "options": ["Strategic Tool", "Cultural Core", "Economic Contribution", "Modern Planning"], "correct": 0},
+                    {"question": "Which concept refers to the public and basic services that serve both the tourism destination and local residents, usually developed by the public sector?", "options": ["Infrastructure", "Superstructure", "Transportation Networks", "Basic Utilities"], "correct": 0},
+                    {"question": "Which concept refers to specialized facilities and services constructed specifically to cater to tourists, typically invested in by the private sector?", "options": ["Infrastructure", "Superstructure", "Basic Utilities", "Health & Security Services"], "correct": 1},
+                    {"question": "Which term describes airports, seaports, highways, railways, and internal transit systems?", "options": ["Basic Utilities", "Health & Security Services", "Transportation Networks", "Accommodation Sector"], "correct": 2},
+                    {"question": "Which term refers to potable water networks, sewage systems, electricity, and clean energy grids?", "options": ["Basic Utilities", "Transportation Networks", "Telecommunications & Technology", "Food & Beverage Services"], "correct": 0},
+                    {"question": "Which term refers to modern internet networks, mobile coverage, and digital services?", "options": ["Health & Security Services", "Telecommunications & Technology", "Basic Utilities", "Recreation & Leisure Facilities"], "correct": 1},
+                    {"question": "Which term refers to hospitals, police facilities, and civil defense units?", "options": ["Transportation Networks", "Basic Utilities", "Health & Security Services", "Accommodation Sector"], "correct": 2},
+                    {"question": "Which term refers to hotels of all ratings, resorts, hotel apartments, and campsites?", "options": ["Accommodation Sector", "Food & Beverage Services", "Superstructure", "Infrastructure"], "correct": 0},
+                    {"question": "Which term refers to tourist restaurants, cafes, and catering services?", "options": ["Recreation & Leisure Facilities", "Food & Beverage Services", "Accommodation Sector", "Intermediary & Support Services"], "correct": 1},
+                    {"question": "Which term refers to theme parks, sports arenas, shopping centers, and health spas?", "options": ["Food & Beverage Services", "Accommodation Sector", "Recreation & Leisure Facilities", "Basic Utilities"], "correct": 2},
+                    {"question": "Which type of tourism is associated with warm climates?", "options": ["Ski and Winter Tourism", "Coastal and Leisure Tourism", "Safari Tourism", "Mountaineering"], "correct": 1},
+                    {"question": "Which type of tourism is associated with cold climates?", "options": ["Coastal Tourism", "Leisure Tourism", "Ski and Winter Tourism", "Safari Tourism"], "correct": 2},
+                    {"question": "Which examples represent precipitation as a climate parameter?", "options": ["Rain and Snowfall", "Sunshine and Humidity", "Temperature and Wind", "Coral Reefs and Marine Life"], "correct": 0},
+                    {"question": "Which examples represent coastal and water resources?", "options": ["Mountains, Plateaus, and Plains", "Seas, Oceans, Lakes, and Rivers", "Deserts, Caves, and Valleys", "Forests, Birds, and Wildlife"], "correct": 1},
+                    {"question": "Which examples represent marine biodiversity?", "options": ["Mountains and Caves", "Rain and Snowfall", "Coral Reefs and Marine Life", "Deserts and Plateaus"], "correct": 2},
+                    {"question": "Which activities are examples of tourism activities supported by coastal and water resources?", "options": ["Swimming, Diving, and Water Sports", "Mountaineering and Camping", "Safari and Hiking", "Skiing and Snowboarding"], "correct": 0},
+                    {"question": "Which examples represent topography and landforms?", "options": ["Seas, Oceans, and Rivers", "Mountains, Plateaus, Plains, Deserts, and Caves", "Coral Reefs and Marine Life", "Rainfall and Sunshine"], "correct": 1},
+                    {"question": "Which activities are supported by mountainous terrain?", "options": ["Safari Tourism and Camping", "Swimming and Diving", "Adventure Tourism, Mountaineering, and Scenic Landscape Viewing", "Bird Watching and Water Sports"], "correct": 2},
+                    {"question": "Which activities are supported by desert environments?", "options": ["Safari Tourism, Tranquility, and Camping", "Ski Tourism and Mountaineering", "Swimming, Diving, and Water Sports", "Scenic Mountain Viewing and Skiing"], "correct": 0},
+                    {"question": "Which examples represent wildlife watching activities in nature reserves?", "options": ["Watching domestic animals only", "Bird and Wildlife Watching, including Rare or Predatory Species", "Swimming and Diving", "Mountaineering and Safari Driving"], "correct": 1},
+                    {"question": "Which term refers to travel agencies, tour operators, tourist information offices, and car rental agencies?", "options": ["Intermediary & Support Services", "Food & Beverage Services", "Accommodation Sector", "Health & Security Services"], "correct": 0}    
                     ]
                 },
                 {
@@ -475,6 +538,7 @@ const platformData = {
                     "title": "المحاضرة 2",
                     "vocabulary": [],
                     "quiz": [
+                    
                     ]
                 },
                 {
@@ -482,7 +546,457 @@ const platformData = {
                     "title": "المحاضرة 3",
                     "vocabulary": [],
                     "quiz": [
-                              
+
+  {
+    "question": "What does customer participation in service delivery mean?",
+    "options": [
+      "The tourist only receives the service without involvement.",
+      "The tourist participates in producing the service through choices, interaction, and behavior.",
+      "The employee has no role in service delivery.",
+      "The tourist controls the entire tourism establishment."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "The outcome of a tourism trip may differ depending on:",
+    "options": [
+      "The hotel's building design only.",
+      "The tourist's nationality only.",
+      "The tourist's commitment to the program and interaction with the tour guide.",
+      "The number of employees in the establishment."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "A tourist who actively interacts with the tour guide demonstrates:",
+    "options": [
+      "Service heterogeneity.",
+      "Customer participation in service delivery.",
+      "Service failure recovery.",
+      "The effect of time and place."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "What does the difficulty of separating the service provider from the service mean?",
+    "options": [
+      "The employee is part of the service itself.",
+      "The service can be stored for future use.",
+      "Customers do not interact with employees.",
+      "The service is always identical."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Which of the following may become part of the tourism product?",
+    "options": [
+      "The employee's appearance and manner of speaking.",
+      "The tourist's personal belongings.",
+      "The hotel's location only.",
+      "The price of transportation only."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Why are employee selection, training, and motivation important in tourism establishments?",
+    "options": [
+      "To reduce the number of tourists.",
+      "To increase the price of services.",
+      "To maintain the quality of service.",
+      "To eliminate customer participation."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "What is service heterogeneity?",
+    "options": [
+      "The service is always provided at the same quality.",
+      "The service may differ from one delivery to another.",
+      "The service can be stored for later use.",
+      "The customer does not participate in service delivery."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Differences in service performance may result from:",
+    "options": [
+      "Employees, customers, operating conditions, and timing.",
+      "Prices and advertising only.",
+      "The size of the establishment only.",
+      "The tourist's age only."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Why do tourism establishments use operating procedures and standards?",
+    "options": [
+      "To increase differences in performance.",
+      "To reduce undesirable differences in service performance.",
+      "To prevent employees from interacting with tourists.",
+      "To eliminate tourism activities."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Which characteristic explains why the same hotel may provide different service experiences on different occasions?",
+    "options": [
+      "Customer participation.",
+      "Difficulty of service recovery.",
+      "Service heterogeneity.",
+      "Service storage."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "What does the effect of time and place on service mean?",
+    "options": [
+      "Service quality is never affected by location.",
+      "Service quality may be influenced by timing and location conditions.",
+      "Services are always available at the same level.",
+      "Tourists cannot evaluate services."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Which factors may influence the tourist's evaluation of a tourism service?",
+    "options": [
+      "Timing, location conditions, season, and demand level.",
+      "Employee salary only.",
+      "Tourist nationality only.",
+      "Hotel ownership only."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "The effect of time and place is particularly clear in:",
+    "options": [
+      "Libraries and factories only.",
+      "Airports, hotels, tourism destinations, and entertainment areas during peak periods.",
+      "Offices without customer interaction.",
+      "Manufacturing industries only."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Why might tourism service quality decrease during peak periods?",
+    "options": [
+      "Because demand levels and operating conditions may affect service delivery.",
+      "Because tourists stop participating.",
+      "Because services become physical products.",
+      "Because employees no longer need training."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "What does the difficulty of recovering the service after failure mean?",
+    "options": [
+      "Financial compensation always restores the original experience.",
+      "A service failure can always be completely reversed.",
+      "Compensation may not restore the customer's original experience.",
+      "Customers cannot complain about service failures."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "A tourist misses an important activity because of a delay. Even if the company provides financial compensation, the original experience may not be restored. This illustrates:",
+    "options": [
+      "Service heterogeneity.",
+      "Difficulty of recovering the service after failure.",
+      "Customer participation.",
+      "Employee motivation."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Why is preventing errors particularly important in tourism service management?",
+    "options": [
+      "Because tourists do not evaluate service quality.",
+      "Because service failures may cause experiences that cannot be fully restored.",
+      "Because compensation is always unnecessary.",
+      "Because employees are not part of the service."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Which of the following is the best example of customer participation?",
+    "options": [
+      "A tourist follows the tour program and interacts with the tour guide.",
+      "A hotel stores empty rooms for future customers.",
+      "An employee receives a salary.",
+      "An airport changes its operating hours."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Which characteristic makes employee behavior an important part of the tourism product?",
+    "options": [
+      "Service heterogeneity.",
+      "Customer participation.",
+      "Difficulty of separating the service provider from the service.",
+      "Difficulty of service recovery."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Which of the following is the most appropriate way to maintain tourism service quality?",
+    "options": [
+      "Ignore customer complaints.",
+      "Depend only on financial compensation after failures.",
+      "Use standards, train employees, and prevent service errors.",
+      "Allow every employee to follow completely different procedures."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "What does Reliability refer to?",
+    "options": [
+      "The physical appearance of the establishment.",
+      "The ability to perform promised services accurately and consistently.",
+      "The willingness to help customers quickly.",
+      "Giving tourists individual attention."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Tourists expect to receive the service they booked:",
+    "options": [
+      "At any available time.",
+      "According to the employee's preferences.",
+      "At the agreed time and according to the agreed specifications.",
+      "Without any booking confirmation."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Which of the following is an example of Reliability?",
+    "options": [
+      "Providing the requested type of room as booked.",
+      "Decorating the hotel lobby.",
+      "Listening carefully to customer complaints.",
+      "Greeting tourists politely."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Why is Reliability one of the most important dimensions of service quality?",
+    "options": [
+      "Because it increases the physical appearance of hotels.",
+      "Because it is directly related to tourists' trust in the establishment.",
+      "Because it eliminates the need for employees.",
+      "Because it focuses only on employee appearance."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "What does Responsiveness refer to?",
+    "options": [
+      "The ability to provide accurate booking information.",
+      "The willingness and speed of employees in assisting tourists and responding to requests.",
+      "The physical condition of hotel facilities.",
+      "Protecting tourists' personal information."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Responsiveness includes:",
+    "options": [
+      "Speed only.",
+      "Employee appearance only.",
+      "Taking initiative to solve problems and not leaving customers waiting without explanation.",
+      "Providing the same service to all customers without flexibility."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "When is Responsiveness particularly important?",
+    "options": [
+      "When there is a complaint or an urgent request.",
+      "When designing hotel furniture.",
+      "When selecting hotel decorations.",
+      "When preparing promotional brochures."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "A tourist may become more upset when:",
+    "options": [
+      "The establishment explains the problem clearly.",
+      "Employees solve the problem immediately.",
+      "The establishment ignores the problem or takes too long to respond.",
+      "Employees offer personal assistance."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "What does Assurance refer to?",
+    "options": [
+      "The physical appearance of the establishment.",
+      "The extent to which tourists feel safe and confident because of employees' competence and behavior.",
+      "The ability to perform services at the agreed time.",
+      "Providing special arrangements for children."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Which of the following is included in Assurance?",
+    "options": [
+      "Professional knowledge, politeness, and protecting customer privacy.",
+      "Furniture quality and hotel decoration.",
+      "Personal attention and individual needs only.",
+      "Meeting travel schedules only."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "The ability of employees to answer tourists' questions correctly demonstrates:",
+    "options": [
+      "Empathy.",
+      "Tangibles.",
+      "Assurance.",
+      "Reliability."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Why is Assurance particularly important in tourism?",
+    "options": [
+      "Because tourists may be in an unfamiliar environment and depend greatly on service providers.",
+      "Because tourists always know the destination.",
+      "Because tourism services are physical products.",
+      "Because employees do not need professional knowledge."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "What does Empathy refer to?",
+    "options": [
+      "Treating tourists as numbers in the booking system.",
+      "Providing individual attention and understanding tourists' special needs and circumstances.",
+      "Providing services at the agreed time.",
+      "Maintaining the physical appearance of the establishment."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Which of the following demonstrates Empathy?",
+    "options": [
+      "Providing personal attention and carefully listening to tourists.",
+      "Using high-quality furniture.",
+      "Providing accurate booking information.",
+      "Following the advertised travel schedule."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Why is flexibility important in Empathy?",
+    "options": [
+      "Because all tourists have identical needs.",
+      "Because some groups need special arrangements according to their circumstances.",
+      "Because it reduces the importance of customer service.",
+      "Because it eliminates the need for communication."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "Providing special arrangements for older adults and children is an example of:",
+    "options": [
+      "Reliability.",
+      "Responsiveness.",
+      "Assurance.",
+      "Empathy."
+    ],
+    "correct": 3
+  },
+  {
+    "question": "What does Tangibles refer to?",
+    "options": [
+      "The physical indicators that tourists use to form impressions about the service.",
+      "The ability to solve customer complaints quickly.",
+      "The willingness to provide individual attention.",
+      "The ability to perform promised services accurately."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "Which of the following is considered a Tangible element?",
+    "options": [
+      "Employee knowledge.",
+      "Customer trust.",
+      "Cleanliness and quality of furniture.",
+      "Understanding customer needs."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "Which of the following is NOT included in Tangibles?",
+    "options": [
+      "Signs and information materials.",
+      "Tools and technologies used to provide services.",
+      "The appearance of employees.",
+      "Protecting tourists' privacy."
+    ],
+    "correct": 3
+  },
+  {
+    "question": "Why are Tangibles important in tourism services?",
+    "options": [
+      "Because they help tourists form their first impression of the service.",
+      "Because they guarantee that every booking is accurate.",
+      "Because they replace employee training.",
+      "Because they eliminate customer complaints."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "A hotel provides the exact room type that a tourist reserved. Which dimension is demonstrated?",
+    "options": [
+      "Assurance.",
+      "Reliability.",
+      "Empathy.",
+      "Tangibles."
+    ],
+    "correct": 1
+  },
+  {
+    "question": "A hotel employee immediately responds to a tourist's urgent request. Which dimension is demonstrated?",
+    "options": [
+      "Responsiveness.",
+      "Reliability.",
+      "Tangibles.",
+      "Empathy."
+    ],
+    "correct": 0
+  },
+  {
+    "question": "A tour guide provides correct information, answers questions professionally, and makes tourists feel safe. Which dimension is demonstrated?",
+    "options": [
+      "Empathy.",
+      "Tangibles.",
+      "Assurance.",
+      "Reliability."
+    ],
+    "correct": 2
+  },
+  {
+    "question": "A hotel provides special arrangements for a family traveling with young children. Which dimension is demonstrated?",
+    "options": [
+      "Reliability.",
+      "Responsiveness.",
+      "Assurance.",
+      "Empathy."
+    ],
+    "correct": 3
+  },
+  {
+    "question": "A tourist evaluates a hotel's cleanliness, furniture, signs, and employee appearance. Which dimension is being evaluated?",
+    "options": [
+      "Responsiveness.",
+      "Tangibles.",
+      "Reliability.",
+      "Assurance."
+    ],
+    "correct": 1
+  } 
                     ]
                 },
                 {
@@ -1441,6 +1955,35 @@ const platformData = {
                     "title": "المحاضرة 7",
                     "vocabulary": [],
                     "quiz": [
+                        {"question": "What is the main purpose of standardizing performance in tourism organizations?","options": ["Defining the required method and level for performing processes.", "Increasing the number of employees.", "Reducing customer interaction.", "Increasing tourism prices."],"correct": 0},
+                    {"question": "How do quality standards help reduce errors?","options": ["By allowing employees to work without instructions.", "By providing clear procedures that help employees understand what they need to do.", "By eliminating employee training.", "By reducing the number of tourists."],"correct": 1},
+                    {"question": "How do recognized quality standards increase customer confidence?","options": ["By increasing the price of tourism services.", "By reducing the number of available services.", "By making customers feel more confident and secure when providers follow recognized standards.", "By preventing customers from making complaints."],"correct": 2},
+                    {"question": "How do standards make performance evaluation easier?","options": ["By comparing actual performance with the targeted level.", "By comparing employees' salaries.", "By measuring the number of tourists only.", "By eliminating performance measurement."],"correct": 0},
+                    {"question": "How do quality standards improve employee training?","options": ["By reducing the need for professional skills.", "By identifying the skills and knowledge that employees need.", "By preventing employees from gaining experience.", "By focusing only on customer satisfaction."],"correct": 1},
+                    {"question": "What are Operational Standards?","options": ["Standards related to employee salaries.", "Standards related to technical equipment specifications only.", "Standards related to how daily operations are performed.", "Standards related to tourist safety only."],"correct": 2},
+                    {"question": "Which of the following is an example of Operational Standards?","options": ["Booking, reception, cleaning, and handling customer requests.", "Emergency evacuation equipment specifications.", "Employee professional qualifications only.", "Hotel furniture design."],"correct": 0},
+                    {"question": "What do Technical Standards relate to?","options": ["The way employees communicate with tourists.", "The technical specifications of facilities, equipment, and tools used to provide services.", "The procedures for handling customer complaints.", "Employee training and experience only."],"correct": 1},
+                    {"question": "Which of the following is covered by Technical Standards?","options": ["Reception procedures.", "Employee politeness.", "The technical specifications of hotel equipment and facilities.", "Handling customer complaints."],"correct": 2},
+                    {"question": "What is the main aim of Safety and Security Standards?","options": ["Increasing the speed of booking.", "Improving hotel decoration.", "Reducing employee training costs.", "Protecting tourists, employees, and the establishment from potential risks."],"correct": 3},
+                    {"question": "Which of the following is included in Safety and Security Standards?","options": ["Emergency procedures, accident handling, and monitoring safety requirements.", "Booking and reception procedures only.", "Employee experience and professional skills.", "Furniture and equipment appearance."],"correct": 0},
+                    {"question": "What do Human Resource Standards define?","options": ["The technical specifications of hotel facilities.", "Requirements related to employee competence, training, experience, and professional skills.", "Procedures for handling tourist complaints only.", "Emergency procedures for tourists."],"correct": 1},
+                    {"question": "Which of the following is an example of Human Resource Standards?","options": ["Hotel cleaning procedures.", "Emergency evacuation plans.", "Employee training, experience, and professional skills.", "The technical specifications of equipment."],"correct": 2},
+                    {"question": "What do Customer Service Standards relate to?","options": ["The technical design of facilities.", "The physical condition of equipment.", "Emergency and accident procedures.", "How tourists are treated, response speed, and handling requests and complaints."],"correct": 3},
+                    {"question": "What is the first stage of obtaining accreditation?","options": ["Internal Evaluation.", "Identifying Standards and Requirements.", "External Evaluation.", "Accreditation Decision."],"correct": 1},
+                    {"question": "What happens during the stage of Identifying Standards and Requirements?","options": ["The organization receives accreditation immediately.", "The organization reviews customer complaints only.", "The organization identifies the conditions and requirements that must be met.", "The competent body examines the organization."],"correct": 2},
+                    {"question": "What is the purpose of Internal Evaluation?","options": ["To review the organization's own performance and identify strengths and gaps.", "To grant accreditation.", "To examine the organization externally.", "To stop the quality improvement process."],"correct": 0},
+                    {"question": "During which stage does the organization identify its strengths and weaknesses?","options": ["Accreditation Decision.", "External Evaluation.", "Follow-up and Re-evaluation.", "Internal Evaluation."],"correct": 3},
+                    {"question": "What happens during Implementing Improvement Actions?","options": ["The organization receives its accreditation certificate.", "The organization addresses weaknesses before the external evaluation.", "The competent body grants accreditation.", "The organization stops evaluating its performance."],"correct": 1},
+                    {"question": "Why does an organization implement improvement actions before external evaluation?","options": ["To increase the number of employees.", "To avoid identifying weaknesses.", "To address weaknesses and improve performance.", "To eliminate accreditation requirements."],"correct": 2},
+                    {"question": "What happens during External Evaluation or Review?","options": ["The organization reviews its own performance only.", "Employees identify their training needs.", "The organization identifies the required standards.", "The competent body examines the organization's compliance with required standards."],"correct": 3},
+                    {"question": "Who examines the extent to which the organization complies with the required standards?","options": ["The competent body.", "The tourists.", "The organization's customers only.", "The reception employees."],"correct": 0},
+                    {"question": "When is accreditation granted?","options": ["When the organization starts identifying requirements.", "When the organization completes internal evaluation only.", "When the requirements are met according to the applicable rules.", "Before the external evaluation."],"correct": 2},
+                    {"question": "What is the Accreditation Decision stage?","options": ["Identifying strengths and weaknesses.", "Granting accreditation if the requirements are met according to applicable rules.", "Implementing improvement actions.", "Reviewing daily operations."],"correct": 1},
+                    {"question": "What does Follow-up and Re-evaluation mean?","options": ["Ending the quality process after receiving accreditation.", "Avoiding future performance evaluations.", "Repeating the accreditation decision without reviewing performance.", "Continuously monitoring and periodically evaluating the organization's performance."],"correct": 3},
+                    {"question": "Does obtaining accreditation mean that the quality process has ended?","options": ["Yes, accreditation ends all quality activities.", "Yes, no further evaluation is required.", "No, continuous follow-up and periodic re-evaluation may be required.", "No, because accreditation has no value."],"correct": 2},
+                    {"question": "Which of the following represents the correct sequence of accreditation stages?","options": ["Internal Evaluation → Identifying Requirements → Accreditation Decision → External Evaluation.", "External Evaluation → Internal Evaluation → Improvement Actions → Accreditation Decision.", "Identifying Requirements → Accreditation Decision → Internal Evaluation → Follow-up.", "Identifying Requirements → Internal Evaluation → Improvement Actions → External Evaluation → Accreditation Decision → Follow-up and Re-evaluation."],"correct": 3},
+                    {"question": "What is the correct sequence of the continuous quality improvement process?","options": ["Improvement → Clear Standards → Follow-up → Identifying Gaps → Re-evaluation.","Performance Evaluation → Improvement → Clear Standards → Follow-up → Identifying Gaps.","Clear Standards → Performance Evaluation → Identifying Gaps → Improvement → Follow-up → Re-evaluation.", "Clear Standards → Improvement → Re-evaluation → Performance Evaluation → Follow-up."],"correct": 2},
+                    {"question": "Which of the following is an example of Customer Service Standards?","options": ["Receiving and handling tourist requests and complaints.", "Monitoring hotel electrical equipment.", "Employee technical qualifications.", "Emergency evacuation procedures."],"correct": 0},
                     ]
                 },
                 {
@@ -1478,11 +2021,11 @@ const platformData = {
                     {question: "Which of the following criteria should be considered when selecting tourism suppliers?",options: ["Professional competence, punctuality, safety level, responsiveness, service quality, and compliance with agreements.","Lowest price and geographical location only.","Company size and number of employees only.","Advertising and popularity without considering service quality."],correct: 0},
                     {"question": "","options": ["", "", "", ""],"correct": 1},
                     {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
+                    // {"question": "","options": ["", "", "", ""],"correct": 1},
+                    // {"question": "","options": ["", "", "", ""],"correct": 1},
+                    // {"question": "","options": ["", "", "", ""],"correct": 1},
+                    // {"question": "","options": ["", "", "", ""],"correct": 1},
+                    // {"question": "","options": ["", "", "", ""],"correct": 1},
                     ]
                 },
                 {
