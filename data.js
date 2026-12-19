@@ -2399,6 +2399,56 @@ const platformData = {
                     "title": "Smart Phone Applications in Tourism",
                     "vocabulary": [],
                     "quiz": [
+                        {
+  question: "Encouraging more people to travel through easy access to information and booking services is called:",
+  options: ["Developing Tourism Marketing", "Increasing Global Tourism", "Improving Tourism Services", "Providing Data for Tourism Development"],
+  correct: 1
+},
+{
+  question: "Relying on digital advertising by tourism companies and promoting destinations through tourists' shared content is called:",
+  options: ["Increasing Global Tourism", "Improving Tourism Services", "Developing Tourism Marketing", "Providing Data for Tourism Development"],
+  correct: 2
+},
+{
+  question: "Using customer feedback applications by hotels and travel companies to enhance the quality of their services is called:",
+  options: ["Improving Tourism Services", "Increasing Global Tourism", "Developing Tourism Marketing", "Providing Data for Tourism Development"],
+  correct: 0
+},
+{
+  question: "Collecting useful data about tourist behavior through smartphones to help governments and businesses make better decisions is called:",
+  options: ["Developing Tourism Marketing", "Providing Data for Tourism Development", "Increasing Global Tourism", "Improving Tourism Services"],
+  correct: 1
+},
+                        {
+                        question: "Helping travelers search for destinations, hotels, ticket prices, and reviews through applications such as Booking and TripAdvisor is called:",
+                        options: ["Navigation and Maps", "Trip Planning", "Online Booking", "Tourism Promotion"],
+                        correct: 1
+                        },
+                        {
+                        question: "Using applications such as Google Maps to reach any location without the need for tour guides is called:",
+                        options: ["Instant Translation", "Tourism Promotion", "Navigation and Maps", "Trip Planning"],
+                        correct: 2
+                        },
+                        {
+                        question: "Allowing travelers to reserve flights, hotels, and tours directly through their mobile phones is called:",
+                        options: ["Online Booking", "Trip Planning", "Virtual and Augmented Reality", "Instant Translation"],
+                        correct: 0
+                        },
+                        {
+                        question: "Sharing photos and travel experiences on social media to contribute to destination marketing is called:",
+                        options: ["Online Booking", "Navigation and Maps", "Tourism Promotion", "Trip Planning"],
+                        correct: 2
+                        },
+                        {
+                        question: "Using applications such as Google Translate to make communication with local people easier is called:",
+                        options: ["Virtual and Augmented Reality", "Instant Translation", "Tourism Promotion", "Online Booking"],
+                        correct: 1
+                        },
+                        {
+                        question: "Providing virtual previews of tourist attractions to increase tourists' interest in visiting destinations is called:",
+                        options: ["Navigation and Maps", "Trip Planning", "Instant Translation", "Virtual and Augmented Reality"],
+                        correct: 3
+                        },
                     {"question": "The travel application feature that allows users to contact emergency services regardless of time and place and find nearby assistance is called:","options": ["App Service Integration","Location-Based Emergency Services","Washroom Finder","Trip Reviews"],"correct": 1},
                     {"question": "Which feature helps travelers find nearby emergency services based on their current location?","options": ["Integrated Social Feed","Trip Reviews from Other Travelers","Location-Based Emergency Services","App Service Integration"],"correct": 2},
                     {"question": "The travel application feature that integrates vehicle and taxi services to help tourists travel between destinations, hotels, and tourist attractions is called:","options": ["App Service Integration","Washroom Finder","Location-Based Emergency Services","Integrated Social Feed"],"correct": 0},
@@ -5147,7 +5197,7 @@ const platformData = {
             "icon": "fa-solid fa-building",
             "lectures": [
                 {
-                    "id": 7,
+                    "id": 1,
                     "title": "Unit 1",
                     "vocabulary": [],
                     "quiz": [
@@ -5159,7 +5209,7 @@ const platformData = {
                     {"question": "Our schools' curricula urgently .................................... changing.","options": ["needs","need","is needing","were needed"],"correct": 1},
                     {"question": "If you meet anywhere someone whom you don't know, you may be shocked by his nice looking at you. What do you think of this one? Is s/he probably someone who... ?","options": ["knows you, but you don't know him or her","wants to rob you","wants to kill you","looks for help"],"correct": 0},
                     {"question": "When you turn on the shower in your room, the water may come out very..................","options": ["slowly","slow","slowness","quick"],"correct": 0},
-                    {"question": "Whenever anybody does you a favor, he always expects you to.........","options": ["give him some money.","thank him.","talk with him for a while.","thank you."],"correct": 3},
+                    {"question": "Whenever anybody does you a favor, he always expects you to.........","options": ["give him some money.","thank him.","talk with him for a while.","thank you."],"correct": 1},
                     {"question": "Once T. S. Eliot said that \"Every traveler should............................................... \"","options": ["take care of himself or herself.","have much money to give foreigners some tips.","sleep well before leaving home.","take a train, but never take an airplane, as it is safer."],"correct": 0},
                     {"question": "Many farmers use....... fertilizers to improve their crops and make much money, but disregard their impact on man's health.","options": ["useful","expensive","harmful","most recent"],"correct": 2},
                     {"question": "It is the national duty of every citizen in a country to........ to it.","options": ["to have to work hard","take from it and never give","have to sing","have a deep sense of belonging"],"correct": 3},
@@ -5169,7 +5219,7 @@ const platformData = {
                         ]
                         },
                         {
-                    "id": 7,
+                    "id": 2,
                     "title": "Unit 2",
                     "vocabulary": [],
                     "quiz": [
@@ -5193,7 +5243,7 @@ const platformData = {
                         ]
                         },
                         {
-                    "id": 7,
+                    "id": 3,
                     "title": "Unit 3",
                     "vocabulary": [],
                     "quiz": [
@@ -5215,7 +5265,7 @@ const platformData = {
                         ]
                         },
                         {
-                    "id": 7,
+                    "id": 4,
                     "title": "Unit 4",
                     "vocabulary": [],
                     "quiz": [
@@ -5240,7 +5290,7 @@ const platformData = {
                         ]
                         },
                         {
-                    "id": 7,
+                    "id": 5,
                     "title": "Unit 5",
                     "vocabulary": [],
                     "quiz": [
@@ -5262,7 +5312,7 @@ const platformData = {
                         ]
                         },
                         {
-                    "id": 7,
+                    "id": 6,
                     "title": "Unit 6",
                     "vocabulary": [],
                     "quiz": [
@@ -5397,7 +5447,7 @@ const platformData = {
                     {"question": "Our schools' curricula urgently .................................... changing.","options": ["needs","need","is needing","were needed"],"correct": 1},
                     {"question": "If you meet anywhere someone whom you don't know, you may be shocked by his nice looking at you. What do you think of this one? Is s/he probably someone who... ?","options": ["knows you, but you don't know him or her","wants to rob you","wants to kill you","looks for help"],"correct": 0},
                     {"question": "When you turn on the shower in your room, the water may come out very..................","options": ["slowly","slow","slowness","quick"],"correct": 0},
-                    {"question": "Whenever anybody does you a favor, he always expects you to.........","options": ["give him some money.","thank him.","talk with him for a while.","thank you."],"correct": 3},
+                    {"question": "Whenever anybody does you a favor, he always expects you to.........","options": ["give him some money.","thank him.","talk with him for a while.","thank you."],"correct": 1},
                     {"question": "Once T. S. Eliot said that \"Every traveler should............................................... \"","options": ["take care of himself or herself.","have much money to give foreigners some tips.","sleep well before leaving home.","take a train, but never take an airplane, as it is safer."],"correct": 0},
                     {"question": "Many farmers use....... fertilizers to improve their crops and make much money, but disregard their impact on man's health.","options": ["useful","expensive","harmful","most recent"],"correct": 2},
                     {"question": "It is the national duty of every citizen in a country to........ to it.","options": ["to have to work hard","take from it and never give","have to sing","have a deep sense of belonging"],"correct": 3},
