@@ -235,6 +235,38 @@ const platformData = {
                     "title": "المحاضرة 1",
                     "vocabulary": [],
                     "quiz": [
+                        {"question": "Which of the following is an example of a tourism site that requires detailed planning at the Local / Site Level?", "options": ["A particular resort", "An entire country", "An international tourism route", "A continental marketing strategy"], "correct": 0},
+                        {"question": "The Local / Site Level focuses on detailed planning for a specific tourism site, such as a resort, tourism complex, historical village, or natural reserve.", "options": ["True", "False"], "correct": 0},
+                        {"question": "Which of the following locations are included in tourism planning at the Local / Site Level?", "options": ["National ministries and planning authorities", "A historical village and a natural reserve", "The Red Sea Region and South Sinai Region", "International tourism organizations"], "correct": 1},
+                        {"question": "Which of the following is an example of a region targeted by tourism planning at the Regional Level?", "options": ["The United Nations Tourism Organization", "The entire country of Egypt", "The Red Sea Region", "An international tourism route"], "correct": 2},
+                        {"question": "The Regional Level of tourism planning focuses on a specific region or province with distinct geographical or developmental characteristics.", "options": ["True", "False"], "correct": 0},
+                        {"question": "Which two regions are mentioned as examples of tourism planning at the Regional Level?", "options": ["Cairo and Alexandria", "The Red Sea Region and South Sinai Region", "Luxor and Aswan", "France and Spain"], "correct": 1},
+                        {"question": "At which level are tourism policies formulated by ministries of tourism and national planning authorities?", "options": ["International Level", "Regional Level", "Local Level", "National Level"], "correct": 3},
+                        {"question": "Which of the following is an example of a major infrastructure project included in tourism planning at the National Level?", "options": ["Airports and highways", "Local handicraft markets", "Small community festivals", "Individual hotel activities"], "correct": 0},
+                        {"question": "Which of the following are key focuses of tourism planning at the National Level?", "options": ["Defining national tourism policy and legislation", "Allocating budgets and developing macro-marketing strategies", "Planning major infrastructure projects", "All of the above"], "correct": 3},
+                        {"question": "Which international organization is given as an example of cooperation at the International Level?", "options": ["World Travel and Tourism Council (WTTC)", "United Nations Tourism Organization (UN Tourism)", "Egyptian Tourism Development Authority (TDA)", "Pacific Asia Travel Association (PATA)"], "correct": 1},
+                        {"question": "Which tourism route is mentioned as an example of a cross-border regional tourism route?", "options": ["The Nile Valley Route", "The Mediterranean Coastal Route", "The Silk Road Tourism Route", "The European Heritage Route"], "correct": 2},
+                        {"question": "Which of the following are main focuses of tourism planning at the International Level?", "options": ["Facilitating travel procedures and visas", "Global environmental protection", "Continental marketing and cross-border tourism routes", "All of the above"], "correct": 3},
+                        {"question": "Which of the following are examples of direct and indirect employment opportunities created by tourism?", "options": ["Hotels and airlines; agriculture and handicrafts", "Agriculture and handicrafts; hotels and airlines", "Banks and hospitals; schools and factories", "Hotels and airlines; transportation and travel agencies"], "correct": 0},
+                        {"question": "Which natural reserves are mentioned as an example of the basic facilities and reserves organized during Stage One (Pre-World War II)?", "options": ["Wildlife sanctuaries in Africa", "National parks in the United States", "Marine parks in Australia", "Desert reserves in the Middle East"], "correct": 1},
+                        {"question": "Which two European countries are mentioned as examples of places where urban planning for coastal areas and resorts emerged during Stage Two?", "options": ["Italy and Greece", "Germany and Austria", "France and Spain", "Sweden and Norway"], "correct": 2},
+                        {"question": "Which two modes of transportation are mentioned as examples of advancements that drove the travel boom during Stage Two?", "options": ["Civil aviation and automobiles", "Railways and ships", "Buses and bicycles", "Trains and underground systems"], "correct": 0},
+                        {"question": "Which three technologies are mentioned as examples of digital tools integrated into tourism master plans during Stage Four?", "options": ["GPS, social media, and websites", "Civil aviation, automobiles, and railways", "Environmental assessment, urban planning, and regional planning", "Geographic Information Systems (GIS), Artificial Intelligence (AI), and Big Data analytics"], "correct": 3},
+                        {"question": "Which of the following protects tourism destinations from unstructured development that leads to environmental degradation and site congestion?", "options": ["Optimal Resource Utilization", "Operational Flexibility", "Preventing Haphazard Growth", "Enhancing Investment Efficiency"], "correct": 2},
+                        {"question": "Which importance of tourism planning guarantees maximum benefit from scarce tourism assets without depletion or waste?", "options": ["Optimal Resource Utilization", "Economic and Social Balance", "Preventing Haphazard Growth", "Operational Flexibility"], "correct": 0},
+                        {"question": "Which importance of tourism planning distributes tourism revenue fairly across different social segments and investment zones, reducing developmental disparities?", "options": ["Enhancing Investment Efficiency", "Operational Flexibility", "Optimal Resource Utilization", "Economic and Social Balance"], "correct": 3},
+                        {"question": "Which importance of tourism planning equips the tourism sector with the resilience to withstand economic shifts and sudden crises through pre-designed scenarios and alternatives?", "options": ["Preventing Haphazard Growth", "Operational Flexibility", "Economic and Social Balance", "Optimal Resource Utilization"], "correct": 1},
+                        {"question": "Which importance of tourism planning guides public and private investment decisions while minimizing capital risk?", "options": ["Economic and Social Balance", "Preventing Haphazard Growth", "Enhancing Investment Efficiency", "Operational Flexibility"], "correct": 2},
+                        {"question": "During which historical stage did tourism activity rely on individual and spontaneous initiatives without direct government intervention?", "options": ["Stage Two (Post-World War II)", "Stage One (Pre-World War II)", "Stage Three (1970s and 1980s)", "Stage Four (1990s to Present)"], "correct": 1},
+                        {"question": "Which of the following was the main focus of tourism planning during Stage One (Pre-World War II)?", "options": ["Organizing basic facilities and natural reserves", "Developing digital tourism platforms", "Comprehensive environmental and social planning", "Constructing large coastal resorts"], "correct": 0},
+                        {"question": "Which factor contributed to the travel boom during Stage Two (Post-World War II Era)?", "options": ["The development of artificial intelligence", "The introduction of environmental assessments", "Advancements in transportation such as civil aviation and automobiles", "The use of Big Data analytics"], "correct": 2},
+                        {"question": "Why did nations recognize the economic significance of tourism during Stage Two?", "options": ["Because tourism reduced the need for transportation", "Because tourism protected natural reserves only", "Because tourism replaced other economic sectors", "Because tourism generated foreign exchange and created jobs"], "correct": 3},
+                        {"question": "During which historical stage did urban planning for coastal areas and resorts emerge in Europe, particularly in France and Spain?", "options": ["Stage Two (Mid-20th Century – Post-World War II)", "Stage One (Pre-World War II)", "Stage Three (1970s and 1980s)", "Stage Four (1990s to Present)"], "correct": 0},
+                        {"question": "What major transformation occurred during Stage Three (1970s and 1980s)?", "options": ["A return to individual and spontaneous tourism initiatives", "A shift from physical/urban planning to comprehensive tourism planning", "The introduction of digital transformation", "A focus only on constructing basic facilities"], "correct": 1},
+                        {"question": "Which developments characterized Stage Three (1970s and 1980s)? Select all correct answers.", "options": ["Integration of AI and Big Data into master plans", "Emergence of environmental assessment concepts", "Consideration of environmental and social impacts", "Development of regional destination planning"], "correct": [1, 2, 3]},
+                        {"question": "During Stage One (Pre-World War II), tourism development generally involved direct government intervention in tourism activities.", "options": ["True", "False"], "correct": 1},
+                        {"question": "Stage Four (1990s to Present) emphasizes sustainable tourism development and digital transformation.", "options": ["True", "False"], "correct": 0},
+                        {"question": "Which combination of technologies is integrated into tourism master plan formulation during Stage Four?", "options": ["GPS, websites, and social media", "Civil aviation, automobiles, and railways", "Environmental assessment, urban planning, and coastal development", "GIS, Artificial Intelligence (AI), and Big Data analytics"], "correct": 3},
                     ]
                 },
                 {
@@ -1828,6 +1860,26 @@ const platformData = {
                             ],
                             correct: 2
                         },
+                        {
+                        "question": "Which of the following represents the stages of the complete customer journey in tourism?",
+                        "options": [
+                            "Searching for the service → Booking → Payment → Arrival → Receiving the service → Dealing with problems → After-service",
+                            "Booking → Arrival → Searching for the service → Payment → After-service",
+                            "Searching for the service → Payment → Booking → After-service → Arrival",
+                            "Arrival → Receiving the service → Booking → Searching for the service → Payment"
+                        ],
+                        "correct": 0
+                        },
+                        {
+                        "question": "Which of the following helps tourism organizations build continuous relationships with customers and achieve greater customer loyalty?",
+                        "options": [
+                            "Low Prices + Advertising + Discounts + Fast Booking",
+                            "Consistent Quality + Appropriate Value + Trust + Good Communication",
+                            "Customer Satisfaction + Complaints + Payment + Booking",
+                            "Good Communication + Low Quality + High Prices + Advertising"
+                        ],
+                        "correct": 1
+                        },
                     ]
                 },
                 {
@@ -2072,7 +2124,8 @@ const platformData = {
                     "title": "المحاضرة 7",
                     "vocabulary": [],
                     "quiz": [
-                        {"question": "What is the main purpose of standardizing performance in tourism organizations?","options": ["Defining the required method and level for performing processes.", "Increasing the number of employees.", "Reducing customer interaction.", "Increasing tourism prices."],"correct": 0},
+                    {"question": "Which of the following represents the continuous improvement process using standards and accreditation?","options": ["Accreditation → Certificate → Standards → Final Evaluation","Performance Evaluation → Accreditation → Follow-up → Certificate","Clear Standards → Performance Evaluation → Identifying Gaps → Improvement → Follow-up → Re-evaluation","Identifying Gaps → Certificate → Improvement → Accreditation"],"correct": 2},
+                    {"question": "What is the main purpose of standardizing performance in tourism organizations?","options": ["Defining the required method and level for performing processes.", "Increasing the number of employees.", "Reducing customer interaction.", "Increasing tourism prices."],"correct": 0},
                     {"question": "How do quality standards help reduce errors?","options": ["By allowing employees to work without instructions.", "By providing clear procedures that help employees understand what they need to do.", "By eliminating employee training.", "By reducing the number of tourists."],"correct": 1},
                     {"question": "How do recognized quality standards increase customer confidence?","options": ["By increasing the price of tourism services.", "By reducing the number of available services.", "By making customers feel more confident and secure when providers follow recognized standards.", "By preventing customers from making complaints."],"correct": 2},
                     {"question": "How do standards make performance evaluation easier?","options": ["By comparing actual performance with the targeted level.", "By comparing employees' salaries.", "By measuring the number of tourists only.", "By eliminating performance measurement."],"correct": 0},
@@ -2108,6 +2161,7 @@ const platformData = {
                     "title": "المحاضرة 8",
                     "vocabulary": [],
                     "quiz": [
+                    {"question": "Which of the following represents the parties that must coordinate effectively to ensure the success of a tourism program?","options": ["Travel Agency + Transportation Company + Hotel + Tour Guide + Tourism Sites","Travel Agency + Restaurant + Bank + Airport","Hotel + Tourists + Airlines + Shopping Centers","Transportation Company + Hotel + Marketing Department + Banks"],"correct": 0},
                     {"question": "Play an important role in organizing trips and connecting tourists with a range of services, such as accommodation, transportation, visits, and tourism activitieslay an important role in organizing trips and connecting tourists with a range of services, such as accommodation, transportation, visits, and tourism activities.","options": ["Tourism Program Design", "Tourism Information", "Tour Operators",  "Travel Agencies"],"correct": 3},
                     {"question": "The quality of a travel agency is not limited to selling a tourism program. It begins when information is provided to the customer and continues until the trip is completed.","options": ["False", "True",],"correct": 1},
                     {"question": "The main areas of quality in travel agencies include:","options": ["Change and Emergency Management", "Quality of Coordination with Suppliers ", "Quality of Tourism Program Design",  "Quality of Tourism Information", "All of them"],"correct": 4},
@@ -2372,6 +2426,22 @@ const platformData = {
                     {"question": "The integration of GPS-based location services into travel applications is known as:","options": ["Travel Itinerary Generator","Online Booking","Cashless Travel","Geo-Tracking Services"],"correct": 3},
                     {"question": "Which technology allows travel applications to identify the current location of users?","options": ["GPS","Bluetooth","Wi-Fi payment","Digital tickets"],"correct": 0},
                     {"question": "The service that identifies users' current locations and quickly finds the nearest results is called:","options": ["Travel Itinerary Generator","Geo-Tracking Services","Online Transactions","Digital Check-in"],"correct": 1},
+                    {"question": "Which benefit allows tourists to search for flights, hotels, and activities anywhere, anytime?", "options": ["On-the-go navigation", "Digital wallet and payments", "Easy planning and booking", "Personalized experience features"], "correct": 2},
+                    {"question": "Which of the following is an example of an app used to book tickets instantly?", "options": ["WhatsApp", "Google Maps", "Apple Pay", "Expedia"], "correct": 3},
+                    {"question": "What technology lets travelers find directions and locate landmarks without a physical map?", "options": ["NFC and wallet apps", "GPS and map apps", "SMS and call services", "Review and rating sites"], "correct": 1},
+                    {"question": "A tourist checks the opening hours of a local attraction on their phone. Which benefit is this?", "options": ["Communication with family", "Secure digital payment", "Turn-by-turn navigation", "Instant information access"], "correct": 3},
+                    {"question": "Which apps are mentioned as helping tourists stay in touch with family and friends?", "options": ["Expedia and Booking.com", "Apple Pay and Google Wallet", "WhatsApp and Messenger", "Google Maps and Waze"], "correct": 2},
+                    {"question": "What is the main advantage of using Apple Pay or Google Wallet while traveling?", "options": ["Provides cheaper flight tickets", "Reduces the need to carry cash", "Gives accurate weather forecasts", "Translates local languages"], "correct": 1},
+                    {"question": "How do travel apps create a personalized experience for tourists?", "options": ["By showing the same list to every user", "By lowering prices for all hotels", "By replacing tour guides completely", "By suggesting options based on location and interests"], "correct": 3},
+                    {"question": "Which of these is NOT listed as a smartphone benefit for tourism?", "options": ["Navigating with GPS", "Making international calls", "Issuing visas and passports instantly", "Booking tickets instantly"], "correct": 2},
+                    {"question": "Searching for and reserving flights, hotels, and local activities from a phone at any time and place.", "options": ["On-the-go navigation", "Easy planning and booking", "Instant information access", "Communication"], "correct": 1},
+                    {"question": "Using GPS and map apps to find directions, locate landmarks, and discover nearby restaurants without a physical map.", "options": ["Personalized experience", "Digital wallet and payments", "Communication", "On-the-go navigation"], "correct": 3},
+                    {"question": "Quickly checking weather updates, reading reviews of a museum, or finding the opening hours of an attraction.", "options": ["Instant information access", "Easy planning and booking", "On-the-go navigation", "Digital wallet and payments"], "correct": 0},
+                    {"question": "Staying in touch with family and friends through messaging apps and making international calls.", "options": ["Personalized experience", "Instant information access", "Communication", "Easy planning and booking"], "correct": 2},
+                    {"question": "Paying easily and securely with services like Apple Pay or Google Wallet, reducing the need to carry cash.", "options": ["Communication", "Digital wallet and payments", "On-the-go navigation", "Instant information access"], "correct": 1},
+                    {"question": "Travel apps offering suggestions based on a traveler's location and interests, making the trip more personal.", "options": ["Easy planning and booking", "Communication", "Digital wallet and payments", "Personalized experience"], "correct": 3},
+                    {"question": "A smartphone service that stores payment details so travelers can pay without carrying cash.", "options": ["Digital wallet", "Messaging app", "GPS", "Review website"], "correct": 0},
+                    {"question": "A satellite-based technology used by map apps to find a traveler's location and give directions.", "options": ["Wallet", "Booking app", "GPS", "Messenger"], "correct": 2},
                     {"question": "What is the main purpose of geo-tracking services in travel applications?","options": ["To create hotel invoices","To reduce paperwork","To locate users and provide nearby results","To generate custom landmarks"],"correct": 2},   
                     ]
                 }
