@@ -263,7 +263,7 @@ const platformData = {
                         {"question": "Why did nations recognize the economic significance of tourism during Stage Two?", "options": ["Because tourism reduced the need for transportation", "Because tourism protected natural reserves only", "Because tourism replaced other economic sectors", "Because tourism generated foreign exchange and created jobs"], "correct": 3},
                         {"question": "During which historical stage did urban planning for coastal areas and resorts emerge in Europe, particularly in France and Spain?", "options": ["Stage Two (Mid-20th Century – Post-World War II)", "Stage One (Pre-World War II)", "Stage Three (1970s and 1980s)", "Stage Four (1990s to Present)"], "correct": 0},
                         {"question": "What major transformation occurred during Stage Three (1970s and 1980s)?", "options": ["A return to individual and spontaneous tourism initiatives", "A shift from physical/urban planning to comprehensive tourism planning", "The introduction of digital transformation", "A focus only on constructing basic facilities"], "correct": 1},
-                        {"question": "Which developments characterized Stage Three (1970s and 1980s)? Select all correct answers.", "options": ["Integration of AI and Big Data into master plans", "Emergence of environmental assessment concepts", "Consideration of environmental and social impacts", "Development of regional destination planning"], "correct": [1, 2, 3]},
+                        // {"question": "Which developments characterized Stage Three (1970s and 1980s)? Select all correct answers.", "options": ["Integration of AI and Big Data into master plans", "Emergence of environmental assessment concepts", "Consideration of environmental and social impacts", "Development of regional destination planning"], "correct": [1, 2, 3]},
                         {"question": "During Stage One (Pre-World War II), tourism development generally involved direct government intervention in tourism activities.", "options": ["True", "False"], "correct": 1},
                         {"question": "Stage Four (1990s to Present) emphasizes sustainable tourism development and digital transformation.", "options": ["True", "False"], "correct": 0},
                         {"question": "Which combination of technologies is integrated into tourism master plan formulation during Stage Four?", "options": ["GPS, websites, and social media", "Civil aviation, automobiles, and railways", "Environmental assessment, urban planning, and coastal development", "GIS, Artificial Intelligence (AI), and Big Data analytics"], "correct": 3},
@@ -277,10 +277,8 @@ const platformData = {
                     {"question": "What is the typical time horizon of Long-Term Tourism Planning?", "options": ["1 to 2 years", "3 to 5 years", "10 to 20 years", "5 to 8 years"], "correct": 2},
                     {"question": "Which type of tourism planning establishes the grand strategic vision for tourism development across the nation?", "options": ["Short-Term Planning", "Medium-Term Planning", "Annual Operational Planning", "Long-Term Planning"], "correct": 3},
                     {"question": "Which of the following is an example of a mega-project associated with Long-Term Tourism Planning?", "options": ["Constructing a new airport", "Running a seasonal promotional campaign", "Maintaining existing hotel facilities", "Preparing a daily work schedule"], "correct": 0},
-                    {"question": "Which characteristics are associated with Long-Term Tourism Planning?", "options": ["Establishing a national strategic vision", "Developing mega-projects requiring massive capital investment", "Defining day-to-day procedural tasks", "Maintaining flexibility to adapt to global tourism market shifts"], "correct": 0},
                     {"question": "What is the typical time horizon of Medium-Term Tourism Planning?", "options": ["10 to 20 years", "3 to 5 years", "1 to 2 years", "20 to 25 years"], "correct": 1},
                     {"question": "What is the main role of Medium-Term Planning in relation to Long-Term Planning?", "options": ["Replacing the national strategic vision", "Addressing only urgent daily problems", "Breaking long-term plans into manageable phases", "Focusing exclusively on seasonal promotions"], "correct": 2},
-                    {"question": "Which activities are associated with Medium-Term Tourism Planning?", "options": ["Developing marketing plans", "Enhancing human resource capacities", "Constructing medium-scale hotels and resorts", "Preparing daily procedural tasks only"], "correct": 0},
                     {"question": "Which type of tourism planning typically extends from 1 to 2 years and is frequently formulated as annual operational plans?", "options": ["Long-Term Planning", "Medium-Term Planning", "Strategic National Planning", "Short-Term Planning"], "correct": 3},
                     {"question": "A tourism organization launches a seasonal promotional campaign to attract visitors during a slow season. Which planning type does this represent?", "options": ["Long-Term Planning", "Short-Term Planning", "Medium-Term Planning", "National Master Planning"], "correct": 1},
                     {"question": "Medium-Term Planning involves defining precise budgets and target-driven development programs.", "options": ["True", "False"], "correct": 0},   
@@ -306,6 +304,16 @@ const platformData = {
                     "title": "المحاضرة 3",
                     "vocabulary": [],
                     "quiz": [
+                    {"question": "The maximum number of tourists that a natural site can accommodate without causing deterioration of biodiversity, vegetation cover, soil, or water quality.", "options": ["Economic Carrying Capacity", "Environmental Carrying Capacity", "Social & Cultural Carrying Capacity", "Facility & Infrastructure Capacity"], "correct": 1},
+                    {"question": "The level of tourist flow that the local community can accommodate and accept without experiencing excessive pressure or negative impacts on its way of life and cultural identity.", "options": ["Psychological Tourism Experience Carrying Capacity", "Environmental Carrying Capacity", "Social & Cultural Carrying Capacity", "Economic Carrying Capacity"], "correct": 2},
+                    {"question": "The threshold at which an increase in the number of visitors begins to negatively affect the tourist experience due to overcrowding or discomfort, resulting in lower visitor satisfaction.", "options": ["Facility & Infrastructure Capacity", "Environmental Carrying Capacity", "Economic Carrying Capacity", "Psychological Tourism Experience Carrying Capacity"], "correct": 3},
+                    {"question": "The level of tourism activity that can be sustained without negatively affecting other economic sectors or causing an increase in living costs and prices for the local population.", "options": ["Economic Carrying Capacity", "Social & Cultural Carrying Capacity", "Environmental Carrying Capacity", "Psychological Tourism Experience Carrying Capacity"], "correct": 0},
+                    {"question": "The maximum level of demand that facilities and essential infrastructure can accommodate, such as hotel capacity, parking facilities, and sewage networks, without causing excessive pressure that reduces service efficiency or leads to service failure.", "options": ["Environmental Carrying Capacity", "Facility & Infrastructure Capacity", "Economic Carrying Capacity", "Social & Cultural Carrying Capacity"], "correct": 1},
+                    {"question": "Which concept refers to protecting biodiversity, vegetation cover, and soil and water quality from deterioration caused by tourism?", "options": ["Social & Cultural Carrying Capacity", "Economic Carrying Capacity", "Environmental Carrying Capacity", "Facility & Infrastructure Capacity"], "correct": 2},
+                    {"question": "Which concept describes the ability of local communities to accept tourism without negative effects on their lifestyle and cultural identity?", "options": ["Psychological Tourism Experience Carrying Capacity", "Social & Cultural Carrying Capacity", "Environmental Carrying Capacity", "Economic Carrying Capacity"], "correct": 1},
+                    {"question": "Which concept identifies the point at which overcrowding and discomfort begin to reduce tourist satisfaction?", "options": ["Economic Carrying Capacity", "Facility & Infrastructure Capacity", "Environmental Carrying Capacity", "Psychological Tourism Experience Carrying Capacity"], "correct": 3},
+                    {"question": "Which concept ensures that tourism activities do not negatively affect other economic sectors or increase living costs for local residents?", "options": ["Economic Carrying Capacity", "Environmental Carrying Capacity", "Social & Cultural Carrying Capacity", "Facility & Infrastructure Capacity"], "correct": 0},
+                    {"question": "Which concept determines whether hotels, parking areas, and sewage networks can handle tourism demand without service failure?", "options": ["Psychological Tourism Experience Carrying Capacity", "Social & Cultural Carrying Capacity", "Facility & Infrastructure Capacity", "Environmental Carrying Capacity"], "correct": 2},
                     {"question": "Which resources represent natural features and assets that exist without human involvement and strongly influence a tourism destination's identity?", "options": ["Human and Historical Resources", "Natural Resources", "Infrastructure Resources", "Economic Resources"], "correct": 1},
                     {"question": "Which natural resource is the most decisive factor in determining tourism seasonality, including peak and off-peak seasons?", "options": ["Topography & Landforms", "Climate", "Coastal & Water Resources", "Nature Reserves & Biodiversity"], "correct": 1},
                     {"question": "Which parameters are used to describe climate as a tourism resource?", "options": ["Water quality, sand purity, and marine biodiversity", "Mountains, plateaus, plains, and caves", "Traditional music, dances, and handicrafts", "Temperatures, sunshine hours, humidity, and precipitation"], "correct": 3},
@@ -352,26 +360,47 @@ const platformData = {
                     "title": "المحاضرة 4",
                     "vocabulary": [],
                     "quiz": [
-                    {"question": "Evaluates the destination's current position by classifying and analyzing collected data using the SWOT matrix.", "options": ["Preparation Stage", "Analysis and Framing Stage", "Implementation Stage", "Monitoring Stage"], "correct": 1},
-                    {"question": "Represents internal competitive advantages of the destination, such as unique heritage sites, strategic geographical location, moderate climate, and diverse marine environments.", "options": ["Weaknesses", "Opportunities", "Strengths", "Threats"], "correct": 2},
-                    {"question": "Represents internal challenges and shortcomings, such as underdeveloped infrastructure, shortage of trained tourism personnel, and poor hotel service quality.", "options": ["Strengths", "Weaknesses", "Opportunities", "Threats"], "correct": 1},
-                    {"question": "Represents external factors that can be leveraged to drive tourism growth, such as opening new flight routes, rising global demand for ecotourism, and regional stability.", "options": ["Threats", "Strengths", "Weaknesses", "Opportunities"], "correct": 3},
-                    {"question": "Represents uncontrollable external factors that negatively impact the destination, such as global economic crises, climate volatility, and intense competition from neighboring destinations.", "options": ["Opportunities", "Weaknesses", "Threats", "Strengths"], "correct": 2},
-                    {"question": "Leverages internal strengths to capitalize on external market opportunities.", "options": ["Strengths–Opportunities (SO)", "Weaknesses–Opportunities (WO)", "Strengths–Threats (ST)", "Weaknesses–Threats (WT)"], "correct": 0},
-                    {"question": "Overcomes internal weaknesses by exploiting external opportunities.", "options": ["Strengths–Threats (ST)", "Weaknesses–Opportunities (WO)", "Weaknesses–Threats (WT)", "Strengths–Opportunities (SO)"], "correct": 1},
-                    {"question": "Uses internal strengths to mitigate the impacts of external threats.", "options": ["Weaknesses–Threats (WT)", "Strengths–Opportunities (SO)", "Strengths–Threats (ST)", "Weaknesses–Opportunities (WO)"], "correct": 2},
-                    {"question": "Minimizes internal weaknesses and wards off external threats through defensive risk-reduction strategies.", "options": ["Strengths–Opportunities (SO)", "Weaknesses–Opportunities (WO)", "Strengths–Threats (ST)", "Weaknesses–Threats (WT)"], "correct": 3},
-                    {"question": "Analyzes the internal competitive advantages and shortcomings of a tourism destination.", "options": ["External Environment Analysis", "Internal Environment Analysis", "Combined Strategies", "Data Collection"], "correct": 1},
-                    {"question": "Analyzes external factors that can create opportunities or threats for tourism development.", "options": ["Internal Environment Analysis", "Combined Strategies", "External Environment Analysis", "Data Collection"], "correct": 2},
-                    {"question": "The most widely used and effective analytical tool during the Analysis and Framing Stage, consisting of four primary components.", "options": ["PESTEL Analysis", "Benchmarking", "SWOT Analysis", "Market Segmentation"], "correct": 2},
-                    {"question": "Delineates the geographical and administrative boundaries of the planning project, whether at the local, regional, or national level.", "options": ["Multidisciplinary Team", "Scope Definition", "Primary Data", "Tourism Supply Side"], "correct": 1},
-                    {"question": "Assembles an interdisciplinary team comprising tourism experts, urban planners, economists, environmental specialists, and geographers.", "options": ["Multidisciplinary Team", "Local Community Survey", "Scope Definition", "Desk Research"], "correct": 0},
-                    {"question": "Reviews existing laws and regulations, historical statistical reports, urban master plans, climatic studies, and economic studies.", "options": ["Primary Data", "Fieldwork", "Secondary Data (Desk Research)", "Tourism Demand Side"], "correct": 2},
-                    {"question": "Conducts a comprehensive field survey of tourism resources, infrastructure, and superstructure.", "options": ["Secondary Data", "Primary Data (Fieldwork)", "Socio-Economic Data", "Tourism Demand Side"], "correct": 1},
-                    {"question": "Includes natural and historical resources, hotel capacity, and the quality of roads and public utilities.", "options": ["Tourism Demand Side", "Socio-Economic Data", "Tourism Supply Side", "Primary Data"], "correct": 2},
-                    {"question": "Includes visitor arrivals, nationalities, average length of stay, expenditure rates, and seasonality patterns.", "options": ["Tourism Supply Side", "Tourism Demand Side", "Socio-Economic Data", "Secondary Data"], "correct": 1},
-                    {"question": "Includes local community demographics, unemployment rates, employment opportunities, and competing economic activities.", "options": ["Socio-Economic Data", "Tourism Demand Side", "Tourism Supply Side", "Fieldwork"], "correct": 0},
-                    {"question": "Forms the cornerstone of tourism planning by building an accurate and comprehensive database about the current state of a tourism destination.", "options": ["Execution Stage", "Preparation, Orientation, and Data Collection Stage", "Evaluation Stage", "Implementation Stage"], "correct": 1}
+                        
+{"question": "What is the main purpose of a Tourism Vision Statement?", "options": ["To describe the destination's current problems", "To declare what the destination aims to achieve in the future", "To calculate tourist expenditure", "To establish hotel construction costs"], "correct": 1},
+{"question": "A Tourism Vision Statement should be:", "options": ["Detailed and focused on daily activities", "Based only on current tourism statistics", "Concise and future-oriented", "Limited to infrastructure development"], "correct": 2},
+{"question": "A destination aims to become a leading regional hub for sustainable and heritage tourism by 2035. This statement represents:", "options": ["Tourism Vision Statement", "Quantitative Objective", "Tourism Policy", "Infrastructure Master Plan"], "correct": 0},
+{"question": "Which of the following is a characteristic of SMART Objectives?", "options": ["Unrealistic and difficult to measure", "General and without a deadline", "Based only on personal opinions", "Realistic and measurable"], "correct": 3},
+{"question": "Increasing tourist arrivals by 15% over five years is an example of:", "options": ["Qualitative Objective", "Quantitative Objective", "Tourism Vision", "Environmental Policy"], "correct": 1},
+{"question": "Raising the average length of stay from 3 to 6 nights over a specific period is classified as:", "options": ["Qualitative Objective", "Tourism Policy", "Quantitative Objective", "Vision Statement"], "correct": 2},
+{"question": "Which of the following is an example of a Qualitative Objective?", "options": ["Increasing annual tourist arrivals by 15%", "Raising average length of stay to 6 nights", "Increasing hotel capacity by 200 rooms", "Enhancing visitor satisfaction rates"], "correct": 3},
+{"question": "Preserving the architectural identity of a tourism destination is considered a:", "options": ["Qualitative Objective", "Quantitative Objective", "Visitor Arrival Indicator", "Infrastructure Objective"], "correct": 0},
+{"question": "What is the main purpose of formulating Tourism Policies?", "options": ["To measure the average length of stay", "To establish regulatory and legal frameworks that guide tourism development", "To determine the destination's future vision only", "To calculate tourist expenditure rates"], "correct": 1},
+{"question": "Offering incentives to encourage foreign investment in tourism projects is an example of:", "options": ["Quantitative Objective", "Tourism Vision Statement", "Tourism Policy", "Qualitative Objective"], "correct": 2},
+{"question": "Environmental protection policies are examples of regulatory frameworks used to guide tourism development.", "options": ["True", "False"], "correct": 0},
+{"question": "Improving local labor capacity and protecting local workers can be included in Tourism Policies.", "options": ["True", "False"], "correct": 0},
+{"question": "What is the main purpose of Land Use planning?", "options": ["To determine tourists' nationalities", "To designate specific zones for different activities", "To calculate hotel employees' salaries", "To measure tourist satisfaction"], "correct": 1},
+{"question": "Which of the following is an example of Land Use planning?", "options": ["Planning water supply networks", "Designing internal transport corridors", "Establishing architectural regulations", "Designating areas for hotel construction"], "correct": 3},
+{"question": "What does a strictly protected natural reserve mean in Land Use planning?", "options": ["An area where construction is prohibited", "An area designated for hotel development", "An area designed for recreational facilities", "An area reserved for shopping centers"], "correct": 0},
+{"question": "Which component outlines internal transport corridors, water networks, and energy supply?", "options": ["Land Use", "Architectural Guidelines", "Infrastructure Master Plan", "Tourism Demand Analysis"], "correct": 2},
+{"question": "The locations of service centers are determined through the:", "options": ["Tourism Marketing Plan", "Infrastructure Master Plan", "Land Use Analysis only", "Architectural Design Plan"], "correct": 1},
+{"question": "What is the main purpose of Architectural & Urban Guidelines?", "options": ["To determine the number of annual tourist arrivals", "To organize water and electricity networks", "To designate hotel construction zones", "To establish architectural regulations compatible with the local environment and cultural heritage"], "correct": 3},
+{"question": "Which of the following belongs to the Infrastructure Master Plan?", "options": ["Protected natural reserves", "Hotel construction zones", "Water and energy supply networks", "Architectural regulations"], "correct": 2},
+{"question": "Which component determines where hotels and recreational areas can be developed?", "options": ["Infrastructure Master Plan", "Land Use", "Architectural & Urban Guidelines", "Demand Forecasting"], "correct": 1},
+{"question": "The Physical Master Plan includes Land Use, Infrastructure Master Plan, and Architectural & Urban Guidelines.", "options": ["True", "False"], "correct": 0},
+{"question": "A tourism destination has unique heritage sites that attract visitors from different countries. How is this factor classified in SWOT analysis?", "options": ["Weakness", "Threat", "Strength", "Opportunity"], "correct": 2},
+{"question": "A destination has a strategic geographical location that gives it a competitive advantage. Which SWOT factor does this represent?", "options": ["Strength", "Weakness", "Opportunity", "Threat"], "correct": 0},
+{"question": "A tourism destination enjoys a moderate climate throughout the year. How is this factor classified?", "options": ["Threat", "Opportunity", "Strength", "Weakness"], "correct": 2},
+{"question": "A tourism destination suffers from underdeveloped infrastructure. How is this factor classified in SWOT analysis?", "options": ["Opportunity", "Strength", "Weakness", "Threat"], "correct": 2},
+{"question": "A destination has a shortage of trained tourism personnel. Which SWOT factor does this represent?", "options": ["Weakness", "Threat", "Strength", "Opportunity"], "correct": 0},
+{"question": "A destination provides poor hotel service quality. How is this factor classified?", "options": ["Strength", "Opportunity", "Threat", "Weakness"], "correct": 3},
+{"question": "A destination has the opportunity to open new international flight routes. Which SWOT factor does this represent?", "options": ["Weakness", "Threat", "Opportunity", "Strength"], "correct": 2},
+{"question": "Global demand for ecotourism is increasing, creating new possibilities for a destination's tourism growth. How is this factor classified?", "options": ["Threat", "Strength", "Weakness", "Opportunity"], "correct": 3},
+{"question": "A destination is negatively affected by a global economic crisis, climate volatility, or intense competition from neighboring destinations. Which SWOT factor does this represent?", "options": ["Strength", "Threat", "Opportunity", "Weakness"], "correct": 1},
+                    {"question": "The process of determining the geographical and administrative boundaries of a tourism planning project, whether at the local, regional, or national level.", "options": ["Data Collection", "SWOT Analysis", "Strategy Formulation", "Scope Definition"], "correct": 3},
+                    {"question": "An interdisciplinary group comprising tourism experts, urban planners, economists, environmental specialists, and geographers.", "options": ["Local Community", "Tourism Investors", "Tourism Workforce", "Multidisciplinary Team"], "correct": 3},
+                    {"question": "Research that reviews existing laws and regulations, historical statistical reports, urban master plans, and climatic and economic studies.", "options": ["Primary Data (Fieldwork)", "Tourism Demand Analysis", "Secondary Data (Desk Research)", "Socio-Economic Analysis"], "correct": 2},
+                    {"question": "The collection of original information through field surveys, tourist questionnaires, and interviews with local communities and investors.", "options": ["Secondary Data (Desk Research)", "Primary Data (Fieldwork)", "Historical Statistical Reports", "Urban Master Plans"], "correct": 1},
+                    {"question": "The area of data collection that includes natural and historical resources, hotel capacity, and the quality of roads and public utilities.", "options": ["Tourism Demand Side", "Socio-Economic Data", "External Environment Analysis", "Tourism Supply Side"], "correct": 3},
+                    {"question": "The area of data collection that examines visitor arrivals, nationalities, average length of stay, expenditure rates, and seasonality patterns.", "options": ["Tourism Supply Side", "Tourism Demand Side", "Socio-Economic Data", "Internal Environment Analysis"], "correct": 1},
+                    {"question": "Which of the following are examples of Socio-Economic Data collected during tourism planning?", "options": ["Hotel accommodation capacity", "Local community demographics", "Visitor arrivals and nationalities", "All of them"], "correct": 1},
+                    {"question": "The SWOT component that refers to internal competitive advantages of a tourism destination, such as unique heritage sites, a strategic geographical location, and a moderate climate.", "options": ["Weaknesses", "Opportunities", "Threats", "Strengths"], "correct": 3},
+                    {"question": "In SWOT analysis, which component refers to external factors that can be used to support tourism growth, such as rising global demand for ecotourism?", "options": ["Strengths", "Weaknesses", "Opportunities", "Threats"], "correct": 2},
+                    {"question": "Which SWOT strategy minimizes internal weaknesses and protects the destination against external threats through defensive risk-reduction strategies?", "options": ["Strengths–Opportunities (SO)", "Weaknesses–Opportunities (WO)", "Strengths–Threats (ST)", "Weaknesses–Threats (WT)"], "correct": 3}
                     ]
                 },
                 {
@@ -2965,498 +2994,6 @@ const platformData = {
                         // }
                     ]
                 },
-                // {
-                //     "id": 3,
-                //     "title": "المحاضرة 3: الإعلانات الصوتية",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"الإعلانات الصوتية\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture3/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Currency",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "word": "Achieve",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         },
-                //         {
-                //             "word": "Environment",
-                //             "translation": "البيئة",
-                //             "example": "Protecting the environment is important."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-                //         "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Currency",
-                //             "definition": "مصطلح متعلق بموضوع الإعلانات الصوتية يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "term": "Achieve",
-                //             "definition": "مفهوم أساسي ضمن درس الإعلانات الصوتية يساعد على الفهم العميق للموضوع.",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'الإعلانات الصوتية' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الإعلانات الصوتية'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'الإعلانات الصوتية'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الإعلانات الصوتية'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 4,
-                //     "title": "المحاضرة 4: الأخبار المبسطة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"الأخبار المبسطة\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture4/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Opportunity",
-                //             "translation": "فرصة",
-                //             "example": "This job is a great opportunity for growth."
-                //         },
-                //         {
-                //             "word": "Responsible",
-                //             "translation": "مسؤول",
-                //             "example": "He is responsible for the whole project."
-                //         },
-                //         {
-                //             "word": "Communicate",
-                //             "translation": "يتواصل",
-                //             "example": "It's important to communicate clearly."
-                //         }
-                //     ],
-                //     "importantPoints": [],
-                //     "flashcards": [
-                //         {
-                //             "term": "Opportunity",
-                //             "definition": "مصطلح متعلق بموضوع الأخبار المبسطة يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "فرصة",
-                //             "example": "This job is a great opportunity for growth."
-                //         },
-                //         {
-                //             "term": "Responsible",
-                //             "definition": "مفهوم أساسي ضمن درس الأخبار المبسطة يساعد على الفهم العميق للموضوع.",
-                //             "translation": "مسؤول",
-                //             "example": "He is responsible for the whole project."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'الأخبار المبسطة' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الأخبار المبسطة'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'الأخبار المبسطة'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الأخبار المبسطة'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 5,
-                //     "title": "المحاضرة 5: المحاضرات القصيرة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"المحاضرات القصيرة\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture5/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Improve",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "word": "Confidence",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         },
-                //         {
-                //             "word": "Schedule",
-                //             "translation": "جدول زمني",
-                //             "example": "Please check the schedule for the meeting."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "افهم القاعدة أولاً قبل حفظ الأمثلة.",
-                //         "مارس المفردات الجديدة في جمل من إنشائك."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Improve",
-                //             "definition": "مصطلح متعلق بموضوع المحاضرات القصيرة يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يُحسّن",
-                //             "example": "Practice will improve your skills."
-                //         },
-                //         {
-                //             "term": "Confidence",
-                //             "definition": "مفهوم أساسي ضمن درس المحاضرات القصيرة يساعد على الفهم العميق للموضوع.",
-                //             "translation": "الثقة",
-                //             "example": "Confidence comes with practice."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'المحاضرات القصيرة' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المحاضرات القصيرة'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'المحاضرات القصيرة'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'المحاضرات القصيرة'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 6,
-                //     "title": "المحاضرة 6: اللهجة البريطانية والأمريكية",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"اللهجة البريطانية والأمريكية\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture6/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Negotiate",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "word": "Essential",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         },
-                //         {
-                //             "word": "Deadline",
-                //             "translation": "الموعد النهائي",
-                //             "example": "The deadline for the report is Friday."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "مارس المفردات الجديدة في جمل من إنشائك.",
-                //         "استمع للنطق الصحيح قبل التكرار."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Negotiate",
-                //             "definition": "مصطلح متعلق بموضوع اللهجة البريطانية والأمريكية يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "يتفاوض",
-                //             "example": "They negotiated a better price."
-                //         },
-                //         {
-                //             "term": "Essential",
-                //             "definition": "مفهوم أساسي ضمن درس اللهجة البريطانية والأمريكية يساعد على الفهم العميق للموضوع.",
-                //             "translation": "ضروري",
-                //             "example": "Water is essential for life."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'اللهجة البريطانية والأمريكية' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'اللهجة البريطانية والأمريكية'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'اللهجة البريطانية والأمريكية'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'اللهجة البريطانية والأمريكية'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 7,
-                //     "title": "المحاضرة 7: استخراج الأفكار الرئيسية",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"استخراج الأفكار الرئيسية\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture7/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Efficient",
-                //             "translation": "فعّال / كفؤ",
-                //             "example": "This method is more efficient."
-                //         },
-                //         {
-                //             "word": "Destination",
-                //             "translation": "الوجهة",
-                //             "example": "Paris is a popular travel destination."
-                //         },
-                //         {
-                //             "word": "Reservation",
-                //             "translation": "حجز",
-                //             "example": "I made a reservation for two people."
-                //         }
-                //     ],
-                //     "importantPoints": [
-                //         "استمع للنطق الصحيح قبل التكرار.",
-                //         "راجع المحتوى بشكل دوري لتثبيت المعلومة."
-                //     ],
-                //     "flashcards": [
-                //         {
-                //             "term": "Efficient",
-                //             "definition": "مصطلح متعلق بموضوع استخراج الأفكار الرئيسية يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "فعّال / كفؤ",
-                //             "example": "This method is more efficient."
-                //         },
-                //         {
-                //             "term": "Destination",
-                //             "definition": "مفهوم أساسي ضمن درس استخراج الأفكار الرئيسية يساعد على الفهم العميق للموضوع.",
-                //             "translation": "الوجهة",
-                //             "example": "Paris is a popular travel destination."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'استخراج الأفكار الرئيسية' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'استخراج الأفكار الرئيسية'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'استخراج الأفكار الرئيسية'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'استخراج الأفكار الرئيسية'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // },
-                // {
-                //     "id": 8,
-                //     "title": "المحاضرة 8: مراجعة الاستماع",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"مراجعة الاستماع\" ضمن قسم \"مهارات الاستماع\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section5_lecture8/view",
-                //     "vocabulary": [
-                //         {
-                //             "word": "Currency",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "word": "Achieve",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         },
-                //         {
-                //             "word": "Environment",
-                //             "translation": "البيئة",
-                //             "example": "Protecting the environment is important."
-                //         }
-                //     ],
-                //     "importantPoints": [],
-                //     "flashcards": [
-                //         {
-                //             "term": "Currency",
-                //             "definition": "مصطلح متعلق بموضوع مراجعة الاستماع يُستخدم في السياقات التعليمية والعملية.",
-                //             "translation": "العملة",
-                //             "example": "The local currency is the euro."
-                //         },
-                //         {
-                //             "term": "Achieve",
-                //             "definition": "مفهوم أساسي ضمن درس مراجعة الاستماع يساعد على الفهم العميق للموضوع.",
-                //             "translation": "يحقق / ينجز",
-                //             "example": "She worked hard to achieve her goals."
-                //         }
-                //     ],
-                //     "quiz": [
-                //         {
-                //             "question": "ما هو المعنى الأصح لموضوع 'مراجعة الاستماع' في هذا الدرس؟",
-                //             "options": [
-                //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //                 "إجابة غير مرتبطة بالموضوع",
-                //                 "إجابة عامة غير دقيقة",
-                //                 "لا شيء مما سبق"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مراجعة الاستماع'؟",
-                //             "options": [
-                //                 "الاستخدام الصحيح كما ورد في الشرح",
-                //                 "استخدام خاطئ شائع",
-                //                 "استخدام قديم غير مستعمل",
-                //                 "استخدام غير مرتبط"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "عند التطبيق العملي لدرس 'مراجعة الاستماع'، ماذا يجب أن تفعل أولاً؟",
-                //             "options": [
-                //                 "اتباع الخطوات كما وردت في الدرس",
-                //                 "تجاهل القاعدة الأساسية",
-                //                 "البدء بدون فهم الأساسيات",
-                //                 "حفظ الأمثلة فقط دون فهم"
-                //             ],
-                //             "correct": 0
-                //         },
-                //         {
-                //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مراجعة الاستماع'؟",
-                //             "options": [
-                //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-                //                 "جملة تحتوي على خطأ واضح",
-                //                 "جملة غير مكتملة",
-                //                 "جملة بلغة أخرى تمامًا"
-                //             ],
-                //             "correct": 0
-                //         }
-                //     ]
-                // }
             ]
         },
         
@@ -3472,18 +3009,37 @@ const platformData = {
                     "title": "المحاضرة الاولي",
                     "vocabulary": [],
                     "quiz": [
-                    {"question": "Which of the following represents the administrative system of departments introduced in Islamic Civilization?","options": ["Bayt al-Mal", "Diwans", "Public Treasury", "Tax Collection"],"correct": 1},
-                    {"question": "From whose perspective did the Administrative (General) School view management?","options": ["Employees' perspective", "Customers' perspective", "Top management's perspective", "Middle management's perspective"],"correct": 2},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
-
-
-
+                        {"question": "Organizing the work of hundreds of thousands of workers, planning supplies and provisions, dividing labor, and precisely allocating tasks in the construction of the Pyramids exemplifies administrative practice in:","options": ["Babylonian Civilization","Islamic Civilization","Ancient Egyptian Civilization","19th-Century Factory Systems"],"correct": 2},
+                        {"question": "Demonstrating administrative and legal control through the \"Code of Hammurabi\"—establishing minimum wages, defining responsibilities, and setting rules for commercial exchange—is associated with:","options": ["Ancient Egyptian Civilization","Babylonian Civilization","Islamic Civilization","Scientific Management School"],"correct": 1},
+                        {"question": "Organizing the public treasury (Bayt al-Mal), introducing administrative departments (Diwans, such as army and land tax departments), selecting governors by competence and trustworthiness, and applying the market inspection system (Hisbah) represent management in:","options": ["Babylonian Civilization","Ancient Egyptian Civilization","Islamic Civilization","Administrative Management School"],"correct": 2},
+                        {"question": "The emergence of management as an organized science containing classified principles and theories occurred during:","options": ["The Code of Hammurabi era","The Industrial Revolution in the 19th century","The Pyramid construction period","The early Islamic Diwan era"],"correct": 1},
+                        {"question": "The transition from manual, home-based production to large factory systems is one of the reasons behind:","options": ["Rejecting financial incentives","Establishing management as an independent science","Eliminating job specialization","Replacing written rules with personal discretion"],"correct": 1},
+                        {"question": "The emerging need to control large numbers of workers and complex modern machinery contributed to:","options": ["The establishment of management as an independent science","The abolition of hierarchy","Informal social organization only","Ignoring productivity metrics"],"correct": 0},
+                        {"question": "The necessity to reduce financial and time waste in order to increase productivity and achieve profits helped drive:","options": ["The shift toward management as an independent science","Purely home-based craft production","The removal of planning functions","Unregulated commercial exchange"],"correct": 0},
+                        {"question": "Schools that focused on production efficiency, controlling work flow, and physical and clerical aspects while neglecting the psychological and social aspects of the worker are known as:","options": ["Classical (Traditional) Schools of Thought","Open Systems Schools","Behavioral Relations Schools","Contingency Models"],"correct": 0},
+                        {"question": "The classical school that focuses on the workshop/worker level and productivity is the:","options": ["Administrative Management School (Henri Fayol)","Bureaucratic School (Max Weber)","Scientific Management School (Frederick Taylor)","Scalar Chain School"],"correct": 2},
+                        {"question": "The classical school that focuses on the top management level and comprehensive principles is the:","options": ["Scientific Management School (Frederick Taylor)","Administrative Management School (Henri Fayol)","Bureaucratic School (Max Weber)","Piece-Rate School"],"correct": 1},
+                        {"question": "The classical school that focuses on organizational structure and strict rules is the:","options": ["Bureaucratic School (Max Weber)","Scientific Management School (Frederick Taylor)","Administrative Management School (Henri Fayol)","Market Inspection School"],"correct": 0},
+                        {"question": "Focusing on the shop-floor (factory) level to increase worker productivity and reduce time and effort waste characterizes:","options": ["Henri Fayol's Administrative School","Frederick Taylor's Scientific Management School","Max Weber's Bureaucratic School","Ancient Babylonian Law"],"correct": 1},
+                        {"question": "Time and Motion Study to determine the single best way to perform each task represents:","options": ["Replacing rule-of-thumb with scientific methods","Impersonal promotion criteria","Unifying cross-departmental harmony","Forecasting long-term fiscal policy"],"correct": 0},
+                        {"question": "Selecting the right worker for the right job and training them according to specific steps defines:","options": ["Division of responsibility","Financial incentives","Scientific selection and training of workers","Unity of command"],"correct": 2},
+                        {"question": "Linking pay to productivity (the piece-rate system) to drive worker motivation is referred to as:","options": ["Financial incentives","Scalar chain","Written regulations","Parity of authority"],"correct": 0},
+                        {"question": "Separating planning tasks (management responsibility) from execution tasks (workers' responsibility) describes:","options": ["Division of labor","Division of responsibility","Strict hierarchy","Impersonality"],"correct": 1},
+                        {"question": "Viewing management from top to bottom (from top management's perspective) and treating it as a general activity applicable to any institution characterizes the:","options": ["Scientific Management School","Administrative (General) School","Bureaucratic School","Piece-Rate System"],"correct": 1},
+                        {"question": "Forecasting the future and drawing up plans of action is Fayol's function of:","options": ["Organizing","Planning","Coordinating","Controlling"],"correct": 1},
+                        {"question": "Building the physical and human structure of the organization is Fayol's function of:","options": ["Commanding (Directing)","Organizing","Controlling","Planning"],"correct": 1},
+                        {"question": "Guiding and motivating subordinates is Fayol's function of:","options": ["Coordinating","Commanding (Directing)","Organizing","Forecasting"],"correct": 1},
+                        {"question": "Binding together, unifying, and harmonizing all activities is Fayol's function of:","options": ["Controlling","Planning","Coordinating","Commanding"],"correct": 2},
+                        {"question": "Seeing that everything occurs in conformity with established rules and expressed commands is Fayol's function of:","options": ["Controlling","Organizing","Commanding","Selecting"],"correct": 0},
+                        {"question": "A worker receiving orders from only one superior is defined as:","options": ["Division of labor","Unity of Command","Parity of Authority and Responsibility","Impersonality"],"correct": 1},
+                        {"question": "The line of authority/hierarchy running through the organization in Fayol's principles is called:","options": ["Piece-rate system","Chain of Command (Scalar Chain)","Diwan structure","Job specialization"],"correct": 1},
+                        {"question": "Balancing authority and responsibility in management aligns with Fayol's principle of:","options": ["Parity of Authority and Responsibility","Unity of Command","Time and Motion Study","Rule-of-Thumb"],"correct": 0},
+                        {"question": "Distributing work tasks across roles as one of Fayol's key principles is:","options": ["Division of labor","Impersonality","Hisbah","Strict hierarchy"],"correct": 0},
+                        {"question": "A structural model presented by German sociologist Max Weber relying on rational authority and strict rules to achieve maximum discipline and impartiality is the:","options": ["Scientific Management School","Administrative School","Bureaucratic School","Historical Practice Model"],"correct": 2},
+                        {"question": "Clear division of jobs and authority from top to bottom is the bureaucratic characteristic of:","options": ["Strict Hierarchy","Impersonality","Job Specialization","Financial Incentives"],"correct": 0},
+                        {"question": "Reliance on fixed laws governing all decisions, leaving no room for personal discretion, defines:","options": ["Written Rules and Regulations","Unity of Command","Division of Responsibility","Time and Motion Study"],"correct": 0},
+                        {"question": "Dealing with employees and clients based strictly on regulations without bias or personal relationships describes:","options": ["Strict Hierarchy","Impersonality","Planning","Commanding"],"correct": 1},
+                        {"question": "Appointment and promotion based on technical qualifications and credentials rather than personal connections is:","options": ["Controlling","Job Specialization","Scalar Chain","Piece-Rate System"],"correct": 1}
                     ]
                 },
                 {
@@ -3491,1705 +3047,133 @@ const platformData = {
                     "title": "المحاضرة الثانية ",
                     "vocabulary": [],
                     "quiz": [
-                    {"question": "Which of the following are examples of psychological and social factors affecting productivity?","options": ["Physical conditions and equipment", "Recognition and team morale", "Working hours and salaries", "Machines and technology"],"correct": 1},
-                    {"question": "Which of the following are performance metrics that Business Process Reengineering (BPR) aims to improve?","options": ["Cost, quality, and speed", "Marketing, production, and finance", "Planning, organizing, and controlling", "Recognition, motivation, and teamwork"],"correct": 0},
-                    {"question": "Which of the following is an example of a department whose dysfunction can affect other departments?","options": ["Marketing", "Production", "Finance", "Human Resources"],"correct": 0},
-                    {"question": "","options": ["", "", "", ""],"correct": 1},
+                        {"question": "Schools of thought that emerged to address the shortcomings of classical thought—specifically the neglect of the human element and the external environment—are:","options": ["Behavioral School and Modern Trends","Classical (Traditional) Schools of Thought","Scientific Management Schools","Bureaucratic Structural Models"],"correct": 0},
+                        {"question": "Experiments conducted by Elton Mayo at Western Electric's Hawthorne Works (1927–1932) to investigate the effect of physical working conditions on productivity are known as:","options": ["Human Relations Movement (Hawthorne Studies)","Business Process Reengineering (BPR)","Systems Theory","Total Quality Management (TQM)"],"correct": 0},
+                        {"question": "The specific physical working conditions mentioned as investigated in the Hawthorne Studies are:","options": ["Lighting and rest periods","Budgets and loans","Market studies and databases","Tariffs and trade rules"],"correct": 0},
+                        {"question": "The core result stating that psychological and social factors—such as recognition and team morale—affect productivity more than physical conditions is:","options": ["The Worker is Not Just a Machine","Informal Organization","Leadership Style","Interdependence"],"correct": 0},
+                        {"question": "The specific examples of psychological and social factors mentioned under \"The Worker is Not Just a Machine\" are:","options": ["Recognition and team morale","Lighting and rest periods","Buildings and machinery","Capital and liquidity"],"correct": 0},
+                        {"question": "A network of informal social relationships among workers inside a factory that shapes their behavior and production output is called:","options": ["Informal Organization","Transformation Processes","Contingency Theory","Digital Management"],"correct": 0},
+                        {"question": "The finding that democratic leadership and genuine care for workers increase employee loyalty and productivity refers to:","options": ["Leadership Style","Feedback","Inputs","Outputs"],"correct": 0},
+                        {"question": "A theoretical perspective that views the organization as an integrated whole made up of interrelated parts, functioning as an \"open system\" that continuously interacts with the external environment, is:","options": ["Systems Theory","Human Relations Movement","Contingency Theory","Digital Management"],"correct": 0},
+                        {"question": "The system element consisting of human, physical, financial, and informational resources is:","options": ["Inputs","Transformation Processes","Outputs","Feedback"],"correct": 0},
+                        {"question": "The system element consisting of administrative and technical activities that transform inputs into outputs is:","options": ["Transformation Processes","Inputs","Feedback","Interdependence"],"correct": 0},
+                        {"question": "The system element consisting of products, services, and profits is:","options": ["Outputs","Inputs","Transformation Processes","Feedback"],"correct": 0},
+                        {"question": "The system element that evaluates outputs to modify and enhance inputs and processes is:","options": ["Feedback","Outputs","Interdependence","Inputs"],"correct": 0},
+                        {"question": "The system property stating that any dysfunction in one department affects the remaining departments is:","options": ["Interdependence","Feedback","Transformation Processes","Contingency Theory"],"correct": 0},
+                        {"question": "The examples of departments mentioned in the lecture's explanation of Interdependence are:","options": ["Marketing (dysfunction) affecting production and finance","Human resources affecting loans and revenues","Lighting affecting databases and research","Customers affecting machinery maintenance"],"correct": 0},
+                        {"question": "The drivers that caused management to evolve into contemporary trends are:","options": ["Technological changes and globalization","Lighting and rest periods","Paper-based transactions and speculation","Isolated workshops and loans"],"correct": 0},
+                        {"question": "The modern trend stating that there is no single \"best\" way to manage suitable for all times and places, and that decisions depend on the specific situation and surrounding environment, is:","options": ["Contingency Theory","Total Quality Management (TQM)","Business Process Reengineering (BPR)","Digital Management"],"correct": 0},
+                        {"question": "The modern trend focused on continuous improvement of processes and products aimed at customer satisfaction, involving all members of the organization, is:","options": ["Total Quality Management (TQM)","Business Process Reengineering (BPR)","Contingency Theory","Digital Management"],"correct": 0},
+                        {"question": "The modern trend defined as radical rethinking and fundamental redesign of organizational processes to achieve dramatic improvements in performance metrics is:","options": ["Business Process Reengineering (BPR)","Total Quality Management (TQM)","Systems Theory","Digital Management"],"correct": 0},
+                        {"question": "The specific performance metrics listed as improved by Business Process Reengineering (BPR) are:","options": ["Cost, quality, and speed","Liquidity, loans, and revenues","Lighting, morale, and recognition","Databases, tariffs, and wages"],"correct": 0},
+                        {"question": "The modern trend that relies on artificial intelligence technologies and data analytics in administrative decision-making, moving away from traditional paper-based transactions, is:","options": ["Digital Management","Contingency Theory","Human Relations Movement","Total Quality Management (TQM)"],"correct": 0},
+                        {"question": "The process of planning, organizing, leading (directing), and controlling available resources in an organization—utilizing them with the highest possible degree of efficiency and effectiveness to achieve specific, predetermined goals—is:","options": ["Comprehensive Definition of Management","Systems Theory","Business Process Reengineering (BPR)","Informal Organization"],"correct": 0},
+                        {"question": "The element of the definition indicating that management is not a single, isolated event, but a continuous, interconnected set of activities and stages where each stage directly influences the others, is:","options": ["Process","Feedback","Interdependence","Controlling"],"correct": 0},
+                        {"question": "The core administrative function of setting goals and outlining paths and action plans to achieve them is:","options": ["Planning","Organizing","Directing (Leading)","Controlling"],"correct": 0},
+                        {"question": "The core administrative function of allocating tasks, defining responsibilities, and establishing the administrative structure is:","options": ["Organizing","Planning","Directing (Leading)","Controlling"],"correct": 0},
+                        {"question": "The core administrative function of motivating individuals, leading them, and facilitating communication to ensure work execution is:","options": ["Directing (Leading)","Planning","Organizing","Controlling"],"correct": 0},
+                        {"question": "The core administrative function of measuring actual performance, comparing it against the plan, and correcting deviations if any exist is:","options": ["Controlling","Planning","Organizing","Directing (Leading)"],"correct": 0},
+                        {"question": "The outputs mentioned as the target of investing the four main types of organizational resources (inputs) are:","options": ["Products or services","Loans and tariffs","Lighting and rest periods","Speculation and bias"],"correct": 0},
+                        {"question": "The resource element considered the most vital, including individuals across all organizational levels (workers, engineers, managers), is:","options": ["Human Resources","Financial Resources","Physical Resources","Informational Resources"],"correct": 0},
+                        {"question": "Attracting talent, training, motivating, and directing mental and physical capabilities toward the organization's goals describes management's role for:","options": ["Human Resources","Financial Resources","Physical Resources","Informational Resources"],"correct": 0},
+                        {"question": "The resource element that includes capital, liquidity, loans, and revenues is:","options": ["Financial Resources","Human Resources","Physical Resources","Informational Resources"],"correct": 0},
+                        {"question": "Budget management, securing financing, and allocating capital to operational and investment initiatives at the lowest cost and highest return describes management's role for:","options": ["Financial Resources","Human Resources","Physical Resources","Informational Resources"],"correct": 0},
+                        {"question": "The resource element that includes tangible assets such as buildings, equipment, machinery, raw materials, and technological setups is:","options": ["Physical Resources","Financial Resources","Human Resources","Informational Resources"],"correct": 0},
+                        {"question": "Purchasing management, maintenance, preventive maintenance, and ensuring uninterrupted production lines describes management's role for:","options": ["Physical Resources","Financial Resources","Human Resources","Informational Resources"],"correct": 0},
+                        {"question": "The resource element that includes data, research, market studies, customer databases, and organizational knowledge is:","options": ["Informational Resources","Physical Resources","Financial Resources","Human Resources"],"correct": 0},
+                        {"question": "Accurately gathering and analyzing information to make strategic decisions based on facts rather than speculation describes management's role for:","options": ["Informational Resources","Financial Resources","Physical Resources","Human Resources"],"correct": 0}
                     ]
                 },
-                // {
-                //     "id": 3,
-                //     "title": "المحاضرة الثالثة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"الاجتماعات\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-fQMsCCykwQIpA4Xbl3Tv9d9YeuVZhgW/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 4,
-                //     "title": "المحاضرة الرابعة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"العروض التقديمية\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-WMpS64OrzPfhmAi2QUXKWjexynnoQay/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 5,
-                //     "title": "المحاضرة الخامسة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"التفاوض\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-cIdSQT38YvYOQRw7MoABEIpp45j76u6/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 6,
-                //     "title": "المحاضرة السادسة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"المراسلات التجارية\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-_nVGjhaa3onUX7XgmL5rTdvJsSoMitp/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 7,
-                //     "title": "المحاضرة السابعة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"التسويق والمبيعات\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-_uPTUvKzYpb4HBLm-Ahiy-j4R3NHt8y/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 8,
-                //     "title": "المحاضرة الثامنة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"مراجعة الأعمال\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-TZiTtBZgyWEPXHjeBCo-RvS2zM1Ccwj/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 9,
-                //     "title": "المحاضرة التاسعة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"التسويق والمبيعات\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-o_vZy8dHxB8Ml5JGMViSWmOAjoAb-Ad/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
-                //     ]
-                // },
-                // {
-                //     "id": 10,
-                //     "title": "المحاضرة العاشرة",
-                //     "content": "في هذه المحاضرة سنتناول موضوع \"التسويق والمبيعات\" ضمن قسم \"اللغة الإنجليزية للأعمال\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-                //     "pdfUrl": "https://docs.google.com/presentation/d/1-m3tQh_jWypRo2kmRyyHC708w86OLBJK/edit?usp=drive_link&ouid=103688394259662958672&rtpof=true&sd=true",
-                //     "vocabulary": [
-        
-                //     ],
-                //     "importantPoints": [
-                //     ],
-                //     "flashcards": [
-
-                //     ],
-                //     "quiz": [
-                //         // {
-                //         //     "question": "ما هو المعنى الأصح لموضوع 'المقابلات الشخصية' في هذا الدرس؟",
-                //         //     "options": [
-                //         //         "الإجابة الصحيحة والمرتبطة بالموضوع",
-                //         //         "إجابة غير مرتبطة بالموضوع",
-                //         //         "إجابة عامة غير دقيقة",
-                //         //         "لا شيء مما سبق"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الاستخدام الصحيح كما ورد في الشرح",
-                //         //         "استخدام خاطئ شائع",
-                //         //         "استخدام قديم غير مستعمل",
-                //         //         "استخدام غير مرتبط"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "عند التطبيق العملي لدرس 'المقابلات الشخصية'، ماذا يجب أن تفعل أولاً؟",
-                //         //     "options": [
-                //         //         "اتباع الخطوات كما وردت في الدرس",
-                //         //         "تجاهل القاعدة الأساسية",
-                //         //         "البدء بدون فهم الأساسيات",
-                //         //         "حفظ الأمثلة فقط دون فهم"
-                //         //     ],
-                //         //     "correct": 0
-                //         // },
-                //         // {
-                //         //     "question": "أي جملة تعكس بشكل صحيح فكرة 'المقابلات الشخصية'؟",
-                //         //     "options": [
-                //         //         "الجملة التي تطبق القاعدة بشكل صحيح",
-                //         //         "جملة تحتوي على خطأ واضح",
-                //         //         "جملة غير مكتملة",
-                //         //         "جملة بلغة أخرى تمامًا"
-                //         //     ],
-                //         //     "correct": 0
-                //         // }
+                {
+                    "id": 3,
+                    "title": "المحاضرة الثالثة",
+                    "vocabulary": [],
+                    "quiz": [
+                        {"question": "Which concept describes the established consensus in management thought that management is an integrated blend of both science and art?","options": ["Synthesis of Science and Art","Classical Efficiency Doctrine","Bureaucratic Rationalism","Open Systems Feedback"],"correct": 0},
+                        {"question": "Which aspect of management relies on a systematic scientific approach based on objective principles, laws, and theories?","options": ["Management as a \"Science\"","Management as an \"Art\"","Informal Organization","Contingency Intuition"],"correct": 0},
+                        {"question": "Which feature explains that management is grounded in scientific research, systematic data collection, observation, and experimentation?","options": ["Reference and Methodology","Individual Differences","Flexibility and Context","Leadership Intuition"],"correct": 0},
+                        {"question": "Which examples illustrate scientific research and experimentation in management?","options": ["Time and Motion studies or behavioral theories","Persuading subordinates and handling crises","Reaching target market share and sales targets","Actual inputs used divided by standard inputs planned"],"correct": 0},
+                        {"question": "Which characteristic means management's core principles can be taught in universities and institutes?","options": ["Teachable Nature","Reliance on Personal Skill","Individual Differences","Workplace Context"],"correct": 0},
+                        {"question": "Which examples illustrate the teachable core principles of management?","options": ["Planning, controlling functions, and financial management rules","Leadership intuition and personal persuasion","Handling emerging crises and innovating decisions","Unique workplace context and personal touch"],"correct": 0},
+                        {"question": "Which feature enables managers to forecast outcomes when applying specific procedures under controlled conditions?","options": ["Predictability","Personal Touch","Crisis Improvisation","Informal Norms"],"correct": 0},
+                        {"question": "Which aspect of management requires personal skill and practical experience to apply scientific principles to a dynamic workplace reality?","options": ["Management as an \"Art\"","Management as a \"Science\"","Standard Inputs Planned","Written Rules and Regulations"],"correct": 0},
+                        {"question": "Which artistic element appears when a manager handles emerging crises, persuades subordinates, and innovates in decision-making?","options": ["Reliance on Personal Skill","Reference and Methodology","Teachable Nature","Predictability"],"correct": 0},
+                        {"question": "Which concept explains why two managers can study the same curriculum at the same university yet one succeeds while the other struggles due to \"art,\" practical application, and leadership intuition?","options": ["Individual Differences","Objective Laws","Controlled Experimentation","Efficiency Formula"],"correct": 0},
+                        {"question": "Which characteristic states that off-the-shelf theories cannot be rigidly applied to every situation and require a personal touch and understanding of each case's unique context?","options": ["Flexibility and Context","Predictability","Teachable Nature","Target Market Share"],"correct": 0},
+                        {"question": "Which half of the Science-and-Art synthesis provides foundational knowledge, principles, and analytical tools?","options": ["Science","Art","Effectiveness Formula","Informal Organization"],"correct": 0},
+                        {"question": "Which half of the Science-and-Art synthesis gives the ability and skill to execute tools and principles efficiently and wisely across various situations?","options": ["Art","Science","Controlled Observation","Budget Forecasting"],"correct": 0},
+                        {"question": "Which management concept is summarized by the phrase \"Doing Things Right\"?","options": ["Efficiency","Effectiveness","Synthesis","Predictability"],"correct": 0},
+                        {"question": "Which concept focuses on inputs and processes (the execution method)?","options": ["Efficiency","Effectiveness","Targeted Goals Planned","Actual Results Achieved"],"correct": 0},
+                        {"question": "Which goal defines minimizing resource waste (time, money, effort, raw materials) while achieving the required level of output?","options": ["Efficiency Goal","Effectiveness Goal","Scientific Methodology","Individual Differences"],"correct": 0},
+                        {"question": "Which resources are listed as waste to minimize under Efficiency?","options": ["Time, money, effort, and raw materials","Market share, sales targets, and profits","Planning, controlling, and financial rules","Data, intuition, and personal touch"],"correct": 0},
+                        {"question": "Which formula measures Efficiency as Actual Inputs Used divided by Standard Inputs Planned?","options": ["Efficiency = Actual Inputs Used / Standard Inputs Planned","Effectiveness = Actual Results Achieved / Targeted Goals Planned","Efficiency = Standard Inputs Planned / Actual Inputs Used","Effectiveness = Targeted Goals Planned / Actual Results Achieved"],"correct": 0},
+                        {"question": "Which key question corresponds to Efficiency (asking how the work is being done, whether costs were reduced, and whether time and assets were used without waste)?","options": ["How is the work being done?","What work was accomplished?","Did we reach our target market share?","Did we hit our specific sales targets?"],"correct": 0},
+                        {"question": "Which management concept is summarized by the phrase \"Doing the Right Things\"?","options": ["Effectiveness","Efficiency","Teachable Nature","Flexibility and Context"],"correct": 0},
+                        {"question": "Which concept focuses on outputs and ends (achieving goals)?","options": ["Effectiveness","Efficiency","Standard Inputs Planned","Resource Waste"],"correct": 0},
+                        {"question": "Which goal defines the degree to which predetermined and planned goals are accomplished, regardless of the volume of resources consumed?","options": ["Effectiveness Goal","Efficiency Goal","Time and Motion Study","Personal Skill"],"correct": 0},
+                        {"question": "Which formula measures Effectiveness as Actual Results Achieved divided by Targeted Goals Planned?","options": ["Effectiveness = Actual Results Achieved / Targeted Goals Planned","Efficiency = Actual Inputs Used / Standard Inputs Planned","Effectiveness = Targeted Goals Planned / Actual Results Achieved","Efficiency = Standard Inputs Planned / Actual Results Achieved"],"correct": 0},
+                        {"question": "Which key question corresponds to Effectiveness (asking what work was accomplished, such as reaching target market share or specific sales targets)?","options": ["What work was accomplished?","How is the work being done?","Did we reduce costs?","Did we utilize time and assets without waste?"],"correct": 0}
+                    ]
+                },
+                {
+                    "id": 4,
+                    "title": "المحاضرة الرابعة",
+                    "vocabulary": [],
+                    "quiz": [
+                    ]
+                },
+                {
+                    "id": 5,
+                    "title": "المحاضرة الخامسة",
+                    "vocabulary": [],
+                    "quiz": [
+                    ]
+                },
+                {
+                    "id": 6,
+                    "title": "المحاضرة السادسة",
+                    "vocabulary": [],
+                    "quiz": [
+                    {"question": "The number of direct subordinates a manager or supervisor can efficiently and effectively direct and manage is known as:","options": ["Chain of Command","Work Specialization","Span of Control","Unity of Command"],"correct": 2},
+                    {"question": "A manager supervising a small group of employees (approximately 3–5), resulting in many managerial levels, is an example of:","options": ["Wide Span of Control","Narrow Span of Control","Flat Structure","Unity of Command"],"correct": 1},
+                    {"question": "A structure characterized by many managerial levels, close supervision, slower communication, and higher administrative costs is called:","options": ["Flat Structure","Network Structure","Functional Structure","Tall Structure"],"correct": 3},
+                    {"question": "A manager supervising a large group of employees (approximately 10–15 or more) is an example of:","options": ["Wide Span of Control","Narrow Span of Control","Tall Structure","Chain of Command"],"correct": 0},
+                    {"question": "A structure with few managerial levels that promotes delegation, rapid decision-making, and reduced direct supervision is known as:","options": ["Tall Structure","Flat Structure","Matrix Structure","Divisional Structure"],"correct": 1},
+                    {"question": "The continuous, unbroken line of authority extending from top management down to the lowest operational level is known as:","options": ["Span of Control","Work Specialization","Unity of Command","Chain of Command / Line of Authority"],"correct": 3},
+                    {"question": "The principle stating that each employee should receive orders and guidance from only one direct supervisor is called:","options": ["Unity of Command","Chain of Command","Wide Span of Control","Division of Labor"],"correct": 0},
+                    {"question": "Organizational Structure is best defined as:","options": ["An informal system that allows employees to perform tasks without supervision.","A formal, planned framework that defines the allocation of tasks and responsibilities, communication coordination, and flow of authority.","A visual representation of employees' personal relationships within an organization.","A system concerned only with distributing authority among managers."],"correct": 1},                        
+                    {"question": "Breaking down the organization's total activity into small, specific tasks, with each employee or department specializing in a distinct portion is known as:","options": ["Work Specialization / Division of Labor","Span of Control","Chain of Command","Departmentalization"],"correct": 0},
+                    {"question": "Boosting efficiency and productivity through repetition and skill mastery is an administrative impact of:","options": ["Unity of Command","Work Specialization / Division of Labor","Geographic Structure","Span of Control"],"correct": 1},
+                    {"question": "Boredom, monotony, and reduced employee motivation may result from:","options": ["Effective communication","Skill mastery","Excessive Work Specialization","Increased delegation"],"correct": 2},
+                    {"question": "The process of assigning each employee or department a distinct portion of the organization's total activity is called:","options": ["Chain of Command","Span of Control","Unity of Command","Division of Labor"],"correct": 3},
+                    {"question": "Which of the following is a major advantage of the Functional Structure?","options": ["Rapid responsiveness to local markets", "Maximizes the benefits of specialization and enhances operational efficiency", "Exceptional flexibility through outsourcing", "Effective coordination for complex projects"],"correct": 1},
+                    {"question": "Weak coordination between departments, known as the 'silos' phenomenon, is a disadvantage of which structure?","options": ["Geographic Structure", "Network Structure", "Functional Structure", "Matrix Structure"],"correct": 2},
+                    {"question": "Which of the following is an advantage of the Divisional / Product Structure?","options": ["Dedicated focus on each product line and its specific customer needs", "Avoids all duplication of resources", "Reduces dependence on separate departments", "Eliminates administrative overhead"],"correct": 0},
+                    {"question": "Maintaining separate marketing departments for each division, increasing administrative overhead, is a disadvantage of which structure?","options": ["Functional Structure", "Geographic Structure", "Network Structure", "Divisional / Product Structure"],"correct": 3},
+                    {"question": "Rapid responsiveness to local market requirements and regional environmental changes is an advantage of which structure?","options": ["Matrix Structure", "Geographic Structure", "Functional Structure", "Network Structure"],"correct": 1},
+                    {"question": "Potential policy inconsistency across different regions and increased operational costs are disadvantages of which structure?","options": ["Geographic Structure", "Divisional / Product Structure", "Matrix Structure", "Functional Structure"],"correct": 0},
+                    {"question": "Which of the following represents the main advantages of the Network Structure?","options": ["Specialization and avoiding resource duplication", "Dedicated product focus and easier performance evaluation", "Exceptional flexibility, low fixed overhead costs, and adaptability to market shifts", "Close supervision and centralized authority"],"correct": 2},
+                    {"question": "Reduced direct control over external quality standards and heavy reliance on third-party suppliers are disadvantages of which structure?","options": ["Functional Structure", "Matrix Structure", "Geographic Structure", "Network Structure"],"correct": 3},
+                    {"question": "Which organizational structure offers optimal utilization of human resources and specialized skills?","options": ["Geographic Structure", "Matrix Structure", "Network Structure", "Divisional / Product Structure"],"correct": 1},
+                    {"question": "Dual chain of command that may cause employee confusion and organizational conflict is a disadvantage of which structure?","options": ["Divisional / Product Structure", "Functional Structure", "Geographic Structure", "Matrix Structure"],"correct": 3},
+                    {"question": "Which structure has the advantage of simplifying performance evaluation for individual divisions?","options": ["Divisional / Product Structure", "Network Structure", "Functional Structure", "Geographic Structure"],"correct": 0},
+                    {"question": "Difficulty in assigning overall profit or loss accountability to a single department is a disadvantage of which structure?","options": ["Matrix Structure", "Geographic Structure", "Functional Structure", "Network Structure"],"correct": 2},
+                    {"question": "Effective coordination for complex projects is considered an advantage of which structure?","options": ["Network Structure", "Functional Structure", "Matrix Structure", "Geographic Structure"],"correct": 2},
+                    {"question": "Which structure may increase overall operational costs because of organizing activities across different geographic regions?","options": ["Geographic Structure", "Functional Structure", "Network Structure", "Matrix Structure"],"correct": 0},
+                    {"question": "Which of the following is NOT an advantage of the Functional Structure?","options": ["Maximizes specialization", "Enhances operational efficiency", "Avoids resource duplication", "Rapid responsiveness to local market requirements"],"correct": 3},
+                    ]
+                },
+                {
+                    "id": 7,
+                    "title": "المحاضرة السابعة",
+                    "vocabulary": [],
+                    "quiz": [
+                    ]
+                },
                 //     ]
                 // }
             ]
         },
-        // {
-        //     "id": 7,
-        //     "key": "section7",
-        //     "title": "التشريعات في السياحة والضيافة",
-        //     "icon": "fa-solid fa-hotel",
-        //     "lectures": [
-        //         // {
-        //         //     "id": 1,
-        //         //     "title": "المحاضرة 1: في المطار",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"في المطار\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture1/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Schedule",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         },
-        //         //         {
-        //         //             "word": "Negotiate",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         },
-        //         //         {
-        //         //             "word": "Essential",
-        //         //             "translation": "ضروري",
-        //         //             "example": "Water is essential for life."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Schedule",
-        //         //             "definition": "مصطلح متعلق بموضوع في المطار يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         },
-        //         //         {
-        //         //             "term": "Negotiate",
-        //         //             "definition": "مفهوم أساسي ضمن درس في المطار يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'في المطار' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'في المطار'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'في المطار'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'في المطار'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 2,
-        //         //     "title": "المحاضرة 2: حجز الفنادق",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"حجز الفنادق\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture2/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Deadline",
-        //         //             "translation": "الموعد النهائي",
-        //         //             "example": "The deadline for the report is Friday."
-        //         //         },
-        //         //         {
-        //         //             "word": "Efficient",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         },
-        //         //         {
-        //         //             "word": "Destination",
-        //         //             "translation": "الوجهة",
-        //         //             "example": "Paris is a popular travel destination."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب.",
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Deadline",
-        //         //             "definition": "مصطلح متعلق بموضوع حجز الفنادق يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "الموعد النهائي",
-        //         //             "example": "The deadline for the report is Friday."
-        //         //         },
-        //         //         {
-        //         //             "term": "Efficient",
-        //         //             "definition": "مفهوم أساسي ضمن درس حجز الفنادق يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'حجز الفنادق' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'حجز الفنادق'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'حجز الفنادق'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'حجز الفنادق'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 3,
-        //         //     "title": "المحاضرة 3: وسائل المواصلات",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"وسائل المواصلات\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture3/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Reservation",
-        //         //             "translation": "حجز",
-        //         //             "example": "I made a reservation for two people."
-        //         //         },
-        //         //         {
-        //         //             "word": "Currency",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         },
-        //         //         {
-        //         //             "word": "Achieve",
-        //         //             "translation": "يحقق / ينجز",
-        //         //             "example": "She worked hard to achieve her goals."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة.",
-        //         //         "مارس المفردات الجديدة في جمل من إنشائك."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Reservation",
-        //         //             "definition": "مصطلح متعلق بموضوع وسائل المواصلات يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "حجز",
-        //         //             "example": "I made a reservation for two people."
-        //         //         },
-        //         //         {
-        //         //             "term": "Currency",
-        //         //             "definition": "مفهوم أساسي ضمن درس وسائل المواصلات يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'وسائل المواصلات' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'وسائل المواصلات'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'وسائل المواصلات'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'وسائل المواصلات'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 4,
-        //         //     "title": "المحاضرة 4: الاستفسار السياحي",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"الاستفسار السياحي\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture4/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Environment",
-        //         //             "translation": "البيئة",
-        //         //             "example": "Protecting the environment is important."
-        //         //         },
-        //         //         {
-        //         //             "word": "Opportunity",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         },
-        //         //         {
-        //         //             "word": "Responsible",
-        //         //             "translation": "مسؤول",
-        //         //             "example": "He is responsible for the whole project."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Environment",
-        //         //             "definition": "مصطلح متعلق بموضوع الاستفسار السياحي يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "البيئة",
-        //         //             "example": "Protecting the environment is important."
-        //         //         },
-        //         //         {
-        //         //             "term": "Opportunity",
-        //         //             "definition": "مفهوم أساسي ضمن درس الاستفسار السياحي يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'الاستفسار السياحي' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الاستفسار السياحي'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'الاستفسار السياحي'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الاستفسار السياحي'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 5,
-        //         //     "title": "المحاضرة 5: الطوارئ أثناء السفر",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"الطوارئ أثناء السفر\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture5/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Communicate",
-        //         //             "translation": "يتواصل",
-        //         //             "example": "It's important to communicate clearly."
-        //         //         },
-        //         //         {
-        //         //             "word": "Improve",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         },
-        //         //         {
-        //         //             "word": "Confidence",
-        //         //             "translation": "الثقة",
-        //         //             "example": "Confidence comes with practice."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "استمع للنطق الصحيح قبل التكرار.",
-        //         //         "راجع المحتوى بشكل دوري لتثبيت المعلومة."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Communicate",
-        //         //             "definition": "مصطلح متعلق بموضوع الطوارئ أثناء السفر يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "يتواصل",
-        //         //             "example": "It's important to communicate clearly."
-        //         //         },
-        //         //         {
-        //         //             "term": "Improve",
-        //         //             "definition": "مفهوم أساسي ضمن درس الطوارئ أثناء السفر يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'الطوارئ أثناء السفر' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الطوارئ أثناء السفر'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'الطوارئ أثناء السفر'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الطوارئ أثناء السفر'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 6,
-        //         //     "title": "المحاضرة 6: الجمارك والهجرة",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"الجمارك والهجرة\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture6/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Schedule",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         },
-        //         //         {
-        //         //             "word": "Negotiate",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         },
-        //         //         {
-        //         //             "word": "Essential",
-        //         //             "translation": "ضروري",
-        //         //             "example": "Water is essential for life."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Schedule",
-        //         //             "definition": "مصطلح متعلق بموضوع الجمارك والهجرة يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         },
-        //         //         {
-        //         //             "term": "Negotiate",
-        //         //             "definition": "مفهوم أساسي ضمن درس الجمارك والهجرة يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'الجمارك والهجرة' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الجمارك والهجرة'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'الجمارك والهجرة'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الجمارك والهجرة'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 7,
-        //         //     "title": "المحاضرة 7: استئجار سيارة",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"استئجار سيارة\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture7/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Deadline",
-        //         //             "translation": "الموعد النهائي",
-        //         //             "example": "The deadline for the report is Friday."
-        //         //         },
-        //         //         {
-        //         //             "word": "Efficient",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         },
-        //         //         {
-        //         //             "word": "Destination",
-        //         //             "translation": "الوجهة",
-        //         //             "example": "Paris is a popular travel destination."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب.",
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Deadline",
-        //         //             "definition": "مصطلح متعلق بموضوع استئجار سيارة يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "الموعد النهائي",
-        //         //             "example": "The deadline for the report is Friday."
-        //         //         },
-        //         //         {
-        //         //             "term": "Efficient",
-        //         //             "definition": "مفهوم أساسي ضمن درس استئجار سيارة يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'استئجار سيارة' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'استئجار سيارة'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'استئجار سيارة'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'استئجار سيارة'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 8,
-        //         //     "title": "المحاضرة 8: مراجعة السفر",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"مراجعة السفر\" ضمن قسم \"السفر والسياحة\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section7_lecture8/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Reservation",
-        //         //             "translation": "حجز",
-        //         //             "example": "I made a reservation for two people."
-        //         //         },
-        //         //         {
-        //         //             "word": "Currency",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         },
-        //         //         {
-        //         //             "word": "Achieve",
-        //         //             "translation": "يحقق / ينجز",
-        //         //             "example": "She worked hard to achieve her goals."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Reservation",
-        //         //             "definition": "مصطلح متعلق بموضوع مراجعة السفر يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "حجز",
-        //         //             "example": "I made a reservation for two people."
-        //         //         },
-        //         //         {
-        //         //             "term": "Currency",
-        //         //             "definition": "مفهوم أساسي ضمن درس مراجعة السفر يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'مراجعة السفر' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مراجعة السفر'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'مراجعة السفر'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مراجعة السفر'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // }
-        //     ]
-        // },
-
-        //         //     "id": 2,
-        //         //     "title": "المحاضرة 2: المفردات الأكاديمية",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"المفردات الأكاديمية\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture2/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Opportunity",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         },
-        //         //         {
-        //         //             "word": "Responsible",
-        //         //             "translation": "مسؤول",
-        //         //             "example": "He is responsible for the whole project."
-        //         //         },
-        //         //         {
-        //         //             "word": "Communicate",
-        //         //             "translation": "يتواصل",
-        //         //             "example": "It's important to communicate clearly."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة.",
-        //         //         "مارس المفردات الجديدة في جمل من إنشائك."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Opportunity",
-        //         //             "definition": "مصطلح متعلق بموضوع المفردات الأكاديمية يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         },
-        //         //         {
-        //         //             "term": "Responsible",
-        //         //             "definition": "مفهوم أساسي ضمن درس المفردات الأكاديمية يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "مسؤول",
-        //         //             "example": "He is responsible for the whole project."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'المفردات الأكاديمية' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'المفردات الأكاديمية'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'المفردات الأكاديمية'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'المفردات الأكاديمية'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 3,
-        //         //     "title": "المحاضرة 3: التعبيرات الاصطلاحية",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"التعبيرات الاصطلاحية\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture3/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Improve",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         },
-        //         //         {
-        //         //             "word": "Confidence",
-        //         //             "translation": "الثقة",
-        //         //             "example": "Confidence comes with practice."
-        //         //         },
-        //         //         {
-        //         //             "word": "Schedule",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "مارس المفردات الجديدة في جمل من إنشائك.",
-        //         //         "استمع للنطق الصحيح قبل التكرار."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Improve",
-        //         //             "definition": "مصطلح متعلق بموضوع التعبيرات الاصطلاحية يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         },
-        //         //         {
-        //         //             "term": "Confidence",
-        //         //             "definition": "مفهوم أساسي ضمن درس التعبيرات الاصطلاحية يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "الثقة",
-        //         //             "example": "Confidence comes with practice."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'التعبيرات الاصطلاحية' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'التعبيرات الاصطلاحية'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'التعبيرات الاصطلاحية'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'التعبيرات الاصطلاحية'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 4,
-        //         //     "title": "المحاضرة 4: الأفعال المركبة",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"الأفعال المركبة\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture4/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Negotiate",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         },
-        //         //         {
-        //         //             "word": "Essential",
-        //         //             "translation": "ضروري",
-        //         //             "example": "Water is essential for life."
-        //         //         },
-        //         //         {
-        //         //             "word": "Deadline",
-        //         //             "translation": "الموعد النهائي",
-        //         //             "example": "The deadline for the report is Friday."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Negotiate",
-        //         //             "definition": "مصطلح متعلق بموضوع الأفعال المركبة يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "يتفاوض",
-        //         //             "example": "They negotiated a better price."
-        //         //         },
-        //         //         {
-        //         //             "term": "Essential",
-        //         //             "definition": "مفهوم أساسي ضمن درس الأفعال المركبة يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "ضروري",
-        //         //             "example": "Water is essential for life."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'الأفعال المركبة' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'الأفعال المركبة'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'الأفعال المركبة'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'الأفعال المركبة'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 5,
-        //         //     "title": "المحاضرة 5: مفردات التكنولوجيا",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"مفردات التكنولوجيا\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture5/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Efficient",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         },
-        //         //         {
-        //         //             "word": "Destination",
-        //         //             "translation": "الوجهة",
-        //         //             "example": "Paris is a popular travel destination."
-        //         //         },
-        //         //         {
-        //         //             "word": "Reservation",
-        //         //             "translation": "حجز",
-        //         //             "example": "I made a reservation for two people."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "راجع المحتوى بشكل دوري لتثبيت المعلومة.",
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Efficient",
-        //         //             "definition": "مصطلح متعلق بموضوع مفردات التكنولوجيا يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "فعّال / كفؤ",
-        //         //             "example": "This method is more efficient."
-        //         //         },
-        //         //         {
-        //         //             "term": "Destination",
-        //         //             "definition": "مفهوم أساسي ضمن درس مفردات التكنولوجيا يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "الوجهة",
-        //         //             "example": "Paris is a popular travel destination."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'مفردات التكنولوجيا' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مفردات التكنولوجيا'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'مفردات التكنولوجيا'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مفردات التكنولوجيا'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 6,
-        //         //     "title": "المحاضرة 6: مفردات البيئة",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"مفردات البيئة\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture6/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Currency",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         },
-        //         //         {
-        //         //             "word": "Achieve",
-        //         //             "translation": "يحقق / ينجز",
-        //         //             "example": "She worked hard to achieve her goals."
-        //         //         },
-        //         //         {
-        //         //             "word": "Environment",
-        //         //             "translation": "البيئة",
-        //         //             "example": "Protecting the environment is important."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "لا تخف من ارتكاب الأخطاء أثناء التدرب.",
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Currency",
-        //         //             "definition": "مصطلح متعلق بموضوع مفردات البيئة يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "العملة",
-        //         //             "example": "The local currency is the euro."
-        //         //         },
-        //         //         {
-        //         //             "term": "Achieve",
-        //         //             "definition": "مفهوم أساسي ضمن درس مفردات البيئة يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "يحقق / ينجز",
-        //         //             "example": "She worked hard to achieve her goals."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'مفردات البيئة' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مفردات البيئة'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'مفردات البيئة'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مفردات البيئة'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 7,
-        //         //     "title": "المحاضرة 7: مفردات الاقتصاد",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"مفردات الاقتصاد\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture7/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Opportunity",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         },
-        //         //         {
-        //         //             "word": "Responsible",
-        //         //             "translation": "مسؤول",
-        //         //             "example": "He is responsible for the whole project."
-        //         //         },
-        //         //         {
-        //         //             "word": "Communicate",
-        //         //             "translation": "يتواصل",
-        //         //             "example": "It's important to communicate clearly."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [
-        //         //         "افهم القاعدة أولاً قبل حفظ الأمثلة.",
-        //         //         "مارس المفردات الجديدة في جمل من إنشائك."
-        //         //     ],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Opportunity",
-        //         //             "definition": "مصطلح متعلق بموضوع مفردات الاقتصاد يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "فرصة",
-        //         //             "example": "This job is a great opportunity for growth."
-        //         //         },
-        //         //         {
-        //         //             "term": "Responsible",
-        //         //             "definition": "مفهوم أساسي ضمن درس مفردات الاقتصاد يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "مسؤول",
-        //         //             "example": "He is responsible for the whole project."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'مفردات الاقتصاد' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مفردات الاقتصاد'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'مفردات الاقتصاد'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مفردات الاقتصاد'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // },
-        //         // {
-        //         //     "id": 8,
-        //         //     "title": "المحاضرة 8: مراجعة المفردات",
-        //         //     "content": "في هذه المحاضرة سنتناول موضوع \"مراجعة المفردات\" ضمن قسم \"تطوير المفردات\". سنستعرض المفاهيم الأساسية، أمثلة تطبيقية، وتمارين عملية تساعدك على إتقان هذا الجزء من المنهج. يُنصح بمراجعة المفردات والنقاط المهمة قبل الانتقال إلى الاختبار الخاص بالمحاضرة.",
-        //         //     "pdfUrl": "https://drive.google.com/file/d/PLACEHOLDER_section8_lecture8/view",
-        //         //     "vocabulary": [
-        //         //         {
-        //         //             "word": "Improve",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         },
-        //         //         {
-        //         //             "word": "Confidence",
-        //         //             "translation": "الثقة",
-        //         //             "example": "Confidence comes with practice."
-        //         //         },
-        //         //         {
-        //         //             "word": "Schedule",
-        //         //             "translation": "جدول زمني",
-        //         //             "example": "Please check the schedule for the meeting."
-        //         //         }
-        //         //     ],
-        //         //     "importantPoints": [],
-        //         //     "flashcards": [
-        //         //         {
-        //         //             "term": "Improve",
-        //         //             "definition": "مصطلح متعلق بموضوع مراجعة المفردات يُستخدم في السياقات التعليمية والعملية.",
-        //         //             "translation": "يُحسّن",
-        //         //             "example": "Practice will improve your skills."
-        //         //         },
-        //         //         {
-        //         //             "term": "Confidence",
-        //         //             "definition": "مفهوم أساسي ضمن درس مراجعة المفردات يساعد على الفهم العميق للموضوع.",
-        //         //             "translation": "الثقة",
-        //         //             "example": "Confidence comes with practice."
-        //         //         }
-        //         //     ],
-        //         //     "quiz": [
-        //         //         {
-        //         //             "question": "ما هو المعنى الأصح لموضوع 'مراجعة المفردات' في هذا الدرس؟",
-        //         //             "options": [
-        //         //                 "الإجابة الصحيحة والمرتبطة بالموضوع",
-        //         //                 "إجابة غير مرتبطة بالموضوع",
-        //         //                 "إجابة عامة غير دقيقة",
-        //         //                 "لا شيء مما سبق"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي مما يلي يُعد استخدامًا صحيحًا لما تم شرحه في 'مراجعة المفردات'؟",
-        //         //             "options": [
-        //         //                 "الاستخدام الصحيح كما ورد في الشرح",
-        //         //                 "استخدام خاطئ شائع",
-        //         //                 "استخدام قديم غير مستعمل",
-        //         //                 "استخدام غير مرتبط"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "عند التطبيق العملي لدرس 'مراجعة المفردات'، ماذا يجب أن تفعل أولاً؟",
-        //         //             "options": [
-        //         //                 "اتباع الخطوات كما وردت في الدرس",
-        //         //                 "تجاهل القاعدة الأساسية",
-        //         //                 "البدء بدون فهم الأساسيات",
-        //         //                 "حفظ الأمثلة فقط دون فهم"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         },
-        //         //         {
-        //         //             "question": "أي جملة تعكس بشكل صحيح فكرة 'مراجعة المفردات'؟",
-        //         //             "options": [
-        //         //                 "الجملة التي تطبق القاعدة بشكل صحيح",
-        //         //                 "جملة تحتوي على خطأ واضح",
-        //         //                 "جملة غير مكتملة",
-        //         //                 "جملة بلغة أخرى تمامًا"
-        //         //             ],
-        //         //             "correct": 0
-        //         //         }
-        //         //     ]
-        //         // }
-        //     ]
-        // }
                 {
             "id": 7,
             "key": "section1",
